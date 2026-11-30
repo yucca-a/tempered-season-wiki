@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.40",
-  "sourceHash": "3f10c4f868cd2e3e82ddda8b60a98cb6b93cf158f9c35e8575151ef9f07de53a",
+  "version": "2.8.15.1.43",
+  "sourceHash": "ce7db3fe77e8b52afa3c823b4838c9362c16959acb7a5cd0978ec732c64d7128",
   "total": 461,
   "configs": [
     {
@@ -510,7 +510,7 @@
         },
         {
           "file": "content/common/common.lua",
-          "line": 141
+          "line": 155
         },
         {
           "file": "content/modworldgenmain.lua",
@@ -2611,11 +2611,11 @@
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4900
+          "line": 4909
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 5128
+          "line": 5137
         }
       ]
     },
@@ -2885,7 +2885,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4102
+          "line": 4111
         }
       ]
     },
@@ -2974,7 +2974,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4961
+          "line": 4970
         }
       ]
     },
@@ -3328,7 +3328,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3987
+          "line": 3996
         }
       ]
     },
@@ -3356,7 +3356,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4399
+          "line": 4408
         }
       ]
     },
@@ -3384,7 +3384,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4671
+          "line": 4680
         }
       ]
     },
@@ -3581,7 +3581,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4729
+          "line": 4738
         },
         {
           "file": "content/init/assets.lua",
@@ -3981,7 +3981,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4885
+          "line": 4894
         }
       ]
     },
@@ -12071,7 +12071,7 @@
         },
         {
           "file": "content/weather/seasons.lua",
-          "line": 530
+          "line": 624
         }
       ]
     },
@@ -12433,7 +12433,7 @@
       "references": [
         {
           "file": "content/common/common.lua",
-          "line": 141
+          "line": 155
         },
         {
           "file": "content/modmain.lua",
@@ -12717,7 +12717,7 @@
       "references": [
         {
           "file": "content/common/common.lua",
-          "line": 141
+          "line": 155
         },
         {
           "file": "content/modworldgenmain.lua",
@@ -16816,11 +16816,11 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 5166
+          "line": 5175
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 5166
+          "line": 5175
         },
         {
           "file": "content/modmain.lua",

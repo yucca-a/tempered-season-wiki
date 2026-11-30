@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.40",
+  "version": "2.8.15.1.43",
   "checkedAt": "2026-11-30",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.40 source. Each article retains its own review version.",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.43 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -1474,8 +1474,8 @@
       "bytes": 3955
     },
     "content/common/common.lua": {
-      "sha256": "66949a8e4111655bba62be9a6277b0331bba906c7705a9103efc7aafc6c8cc67",
-      "bytes": 66360
+      "sha256": "9964c784cd6a6ad1cfa128706258f8badc6d1ee26aa23bf8e038199e91d5ad58",
+      "bytes": 67044
     },
     "content/common/curse.lua": {
       "sha256": "ae21938ad0f54c7260b5cf8def2de1e081ea705a758e7c8b3bbdb3fc13b9719a",
@@ -1526,8 +1526,8 @@
       "bytes": 233860
     },
     "content/easy_other/easy_equipments.lua": {
-      "sha256": "7f0aade4f829a403261c81eabf2c2d70c1d2b7a5884e1a3d7fb051c90c3ab9b1",
-      "bytes": 313159
+      "sha256": "b588eae225cea33106d4309f2e897329d818d7483f06efdff215a98358174d6a",
+      "bytes": 313706
     },
     "content/easy_other/easy_items.lua": {
       "sha256": "12aadbfc56f22ee52bc424d927a9afc00cb3c681d58a35bdbd524f20345b2f01",
@@ -1702,8 +1702,8 @@
       "bytes": 11994
     },
     "content/food/beefalo.lua": {
-      "sha256": "8da81681e456bef1506cc69284a2cc4b2ab2f2c9537f174c5d9d5032bc5b4876",
-      "bytes": 13968
+      "sha256": "150ab429a521f7150f9f5fde989ba40a782f5b15c2a3138611d416cb059ae9c5",
+      "bytes": 14086
     },
     "content/food/cooking.lua": {
       "sha256": "cd4085b3c8e89020e8a8cdf2a787ced3d0d77f83aba9a69b339d227247e8d4ff",
@@ -1718,7 +1718,7 @@
       "bytes": 17636
     },
     "content/modinfo.lua": {
-      "sha256": "3f10c4f868cd2e3e82ddda8b60a98cb6b93cf158f9c35e8575151ef9f07de53a",
+      "sha256": "ce7db3fe77e8b52afa3c823b4838c9362c16959acb7a5cd0978ec732c64d7128",
       "bytes": 160017
     },
     "content/modmain.lua": {
@@ -1758,8 +1758,8 @@
       "bytes": 1861
     },
     "content/ray/suijishengwuapi.lua": {
-      "sha256": "1c90ee81fd81495c5add7015774b702715bf6cb039cf416ecc9d9aead811cb81",
-      "bytes": 37722
+      "sha256": "4c8bd11624fd95543191da3cb4e4bdda730070103e8e53a5ae4a45ba34796b3d",
+      "bytes": 37995
     },
     "content/role/clock_peril.lua": {
       "sha256": "d2c2b4d0b2eec73a6fa6096a7bdb57eac631c65ae0532c4ad51e2e9b6f459fa5",
