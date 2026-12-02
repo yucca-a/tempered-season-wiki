@@ -31189,6 +31189,7 @@
         150,
         162,
         167,
+        173,
         175,
         184,
         188,
@@ -35839,6 +35840,8 @@
       "sha256": "b8d5ec990d434bb956f7c20b5f262e3e7162ac18aec1cf9b7612562de0a3a984",
       "lines": 320,
       "citations": [
+        43,
+        86,
         108,
         184,
         205
@@ -35846,7 +35849,10 @@
     },
     "beta/scripts/prefabs/webbedcreaturespawner.lua": {
       "sha256": "b7878e81f2b15dbcda768d9beffdc561dad3283ef4ee2e5739270fcf769968fc",
-      "lines": 29
+      "lines": 29,
+      "citations": [
+        23
+      ]
     },
     "beta/scripts/prefabs/wicker_tentacle.lua": {
       "sha256": "a6d10fff774ef3930196cd835161facb08a56f8f12f6783fc866da7b3c8abbeb",
@@ -36176,9 +36182,11 @@
       "lines": 1394,
       "citations": [
         404,
+        414,
         515,
         615,
-        713
+        713,
+        791
       ]
     },
     "beta/scripts/widgets/snowover.lua": {
@@ -36465,6 +36473,7 @@
       "sha256": "a11b146f43c77b19655dc9acca8aa39643f9c758d37a602821b01448d42a6476",
       "lines": 136,
       "citations": [
+        38,
         126
       ]
     },
@@ -36481,6 +36490,16 @@
     },
     "dst/chinese_s.po": {
       "sha256": "69b470eaf30f2c0eb15afe2b488bda5eb6896546fd6aaf673a7121264d22b8f2"
+    },
+    "beta/scripts/components/um_nightterrors.lua": {
+      "sha256": "c3b0c1bcdc600fa49ef723a5cbe9f1daf8d177d20197955ba3ec4824307e0a14",
+      "lines": 918,
+      "citations": [
+        720,
+        792,
+        847,
+        887
+      ]
     }
   }
 }

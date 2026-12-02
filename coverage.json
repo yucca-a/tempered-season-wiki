@@ -1,9 +1,9 @@
 {
-  "articles": 353,
+  "articles": 367,
   "configs": 461,
   "choices": 3400,
   "targetedRefresh": {
-    "version": "2.8.15.1.43",
+    "version": "2.8.15.1.52",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -83,30 +83,47 @@
       "mechanic-extra-stats",
       "role-wurt",
       "role-wes",
-      "role-willow"
+      "role-willow",
+      "bearger-plush",
+      "freeze-dried-food",
+      "dried-veggie-porridge",
+      "role-wixie",
+      "enlightened-crown",
+      "dried-vegetables",
+      "role-wormwood",
+      "role-wickerbottom",
+      "boss-celestial-champion",
+      "world-seasons",
+      "leafy-meat-dried",
+      "honey-jerky",
+      "dried-veggie-meat-pie",
+      "vortex-sword",
+      "alchemy-engine"
     ],
-    "count": 79
+    "count": 94
   },
   "sourceAuditVersions": {
-    "2.8.15.0.34": 26,
-    "2.8.15.1.26": 2,
-    "2.8.15.0.23": 23,
-    "2.8.15.0.25": 19,
-    "2.8.14.97.4": 132,
-    "2.8.15.0.46": 5,
-    "2.8.15.1.19": 4,
+    "2.8.15.0.34": 21,
+    "2.8.15.1.26": 1,
+    "2.8.15.0.23": 20,
+    "2.8.15.0.25": 17,
+    "2.8.14.97.4": 124,
+    "2.8.15.1.45": 15,
+    "2.8.15.1.52": 13,
+    "2.8.15.1.19": 3,
+    "2.8.15.0.46": 4,
     "2.8.14.98.6": 1
   },
   "groups": 19,
   "images": 528,
   "itemAudit": {
-    "version": "2.8.15.1.43",
-    "articles": 64,
-    "items": 62,
+    "version": "2.8.15.1.52",
+    "articles": 65,
+    "items": 63,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.43",
+    "version": "2.8.15.1.52",
     "articles": 67,
     "characters": 25,
     "buildings": 22,
@@ -114,9 +131,9 @@
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.43",
-    "articles": 51,
-    "food": 18,
+    "version": "2.8.15.1.52",
+    "articles": 56,
+    "food": 23,
     "creatures": 33,
     "missing": []
   },

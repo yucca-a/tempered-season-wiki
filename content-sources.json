@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.43",
-  "checkedAt": "2026-11-30",
+  "version": "2.8.15.1.52",
+  "checkedAt": "2026-12-02",
   "targetedRefresh": [
     "role-winona",
     "winona-toolbox",
@@ -80,7 +80,22 @@
     "mechanic-extra-stats",
     "role-wurt",
     "role-wes",
-    "role-willow"
+    "role-willow",
+    "bearger-plush",
+    "freeze-dried-food",
+    "dried-veggie-porridge",
+    "role-wixie",
+    "enlightened-crown",
+    "dried-vegetables",
+    "role-wormwood",
+    "role-wickerbottom",
+    "boss-celestial-champion",
+    "world-seasons",
+    "leafy-meat-dried",
+    "honey-jerky",
+    "dried-veggie-meat-pie",
+    "vortex-sword",
+    "alchemy-engine"
   ],
   "articles": [
     {
@@ -440,7 +455,7 @@
         "ignore client error",
         "UI Dragging"
       ],
-      "auditedVersion": "2.8.15.0.46"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "frost-core",
@@ -485,7 +500,7 @@
         "monster_change",
         "sharkboi"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "eternal-boots",
@@ -664,7 +679,7 @@
         "Construction Amulet Repair Equip",
         "Nightsword Infused"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "celestial-onion",
@@ -783,7 +798,7 @@
         "fooddata_change",
         "cooking_change"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "science-machine",
@@ -817,7 +832,7 @@
         "other_change",
         "Harder Prototyper Recipe"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "prestihatitator",
@@ -1043,7 +1058,7 @@
         "Turf-Raiser Helm Plant Tree Cone",
         "antlion"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "infused-glass-cutter",
@@ -1149,7 +1164,7 @@
         "enable easy mode",
         "Enlightened Crown Benefit From Spore"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "advanced-torches",
@@ -1254,7 +1269,7 @@
         "Eyebrella Swell Shade",
         "enable hard mode"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "terror-shield",
@@ -1870,7 +1885,7 @@
         "fooddata_change",
         "Tackle Receptacle Use Fish Redeem"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "living-container",
@@ -1938,7 +1953,7 @@
         "Willow Ember Burn",
         "Willow Wet Bernie"
       ],
-      "auditedVersion": "2.8.15.1.26"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wolfgang",
@@ -2024,7 +2039,7 @@
         "WX-78 Circuit Synergy",
         "WX-78 Moongleam Chassis"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "role-wickerbottom",
@@ -2056,7 +2071,7 @@
         "plant_change",
         "animal_change"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-woodie",
@@ -2163,7 +2178,7 @@
         "Wilson Right Dodge",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-webber",
@@ -2287,7 +2302,7 @@
         "walter",
         "ctrl disable right"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wortox",
@@ -2343,7 +2358,7 @@
         "wormwood",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wurt",
@@ -2469,7 +2484,7 @@
         "Wixie No Claustrophobia",
         "wixie"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "survival-danger",
@@ -2861,7 +2876,8 @@
       "configKeys": [
         "random_seasons",
         "weather_change"
-      ]
+      ],
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "world-long-night",
@@ -3734,7 +3750,7 @@
         "moonisland",
         "Shadow World"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "boss-celestial-descendant",
@@ -4125,7 +4141,7 @@
         "food_change",
         "beefalo"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "creature-koalefant-herds",
@@ -4234,7 +4250,7 @@
         "Winona Electrical Upgrades",
         "Winona Generator Ground Charging"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "walter-moonglass-rounds",
@@ -4349,7 +4365,7 @@
       "configKeys": [
         "autumn_change"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "knobbly-tree",
@@ -4367,7 +4383,7 @@
         "wall_destroy",
         "knobbly_tree"
       ],
-      "auditedVersion": "2.8.15.1.19"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "environment-temperature-sources",
@@ -4486,6 +4502,125 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.0.34"
+    },
+    {
+      "id": "bearger-plush",
+      "source": [
+        "content/common/plush_toys.lua",
+        "content/scripts/prefabs/bearger_plush2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "freeze-dried-food",
+      "source": [
+        "content/scripts/prefabs/freezedried2hm.lua",
+        "content/scripts/frostshrine_freezedry2hm.lua",
+        "content/common/frostshrine_freezedry.lua"
+      ],
+      "configKeys": [
+        "meatrack_dry"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "dried-veggie-porridge",
+      "source": [
+        "content/scripts/foodsdata2hm.lua"
+      ],
+      "configKeys": [
+        "meatrack_dry"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "leafy-meat-dried",
+      "source": [
+        "content/scripts/prefabs/leafymeat2hm.lua",
+        "content/common/food_util.lua",
+        "content/easy_other/easy_structures.lua"
+      ],
+      "configKeys": [
+        "Alchemy Engine Redeem Gold Nugget"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "honey-jerky",
+      "source": [
+        "content/scripts/foodsdata2hm.lua",
+        "content/common/food_util.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "dried-veggie-meat-pie",
+      "source": [
+        "content/scripts/foodsdata2hm.lua",
+        "content/common/food_util.lua"
+      ],
+      "configKeys": [
+        "meatrack_dry"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "update-2-8-15-1-52",
+      "source": [
+        "workshop/update-notes-2.8.15.1.52.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-51",
+      "source": [
+        "workshop/update-notes-2.8.15.1.51.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-50",
+      "source": [
+        "workshop/update-notes-2.8.15.1.50.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-48",
+      "source": [
+        "workshop/update-notes-2.8.15.1.48.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-47",
+      "source": [
+        "workshop/update-notes-2.8.15.1.47.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-46",
+      "source": [
+        "workshop/update-notes-2.8.15.1.46.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-45",
+      "source": [
+        "workshop/update-notes-2.8.15.1.45.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-44",
+      "source": [
+        "workshop/update-notes-2.8.15.1.44.txt"
+      ],
+      "configKeys": []
     },
     {
       "id": "update-2-8-15-1-43",

@@ -74,4 +74,23 @@ export const mechanicsExpansionArticles=[
   ],
   sources:[cfg(131),cfg(132),cfg(134),cfg(147),cfg(148),cfg(1432),cfg(1435),cfg(1509),cfg(1511),cfg(1530),cfg(1531),cfg(1532),cfg(1533),cfg(1534),beta('init/init_showmultiproducts.lua',7),beta('init/init_loadingtips.lua',26),beta('postinit/components/weather.lua',44),beta('postinit/prefabs/sacred_chest.lua',26),beta('init/init_character_changes/winona.lua',227),beta('postinit/components/health.lua',263)],
  },
+ {
+  id:'night-terrors',category:'mechanics',icon:'nightmarefuel',title:'暗夜惊魂与随机夜晚事件',aliases:['Night Terrors','RNE','随机夜晚事件','新月事件','骷髅克里','斯皮茨女士','暗影漩涡','心灵编织者','神经蜱','燃料搜寻器'],
+  summary:'开启开发中的「暗夜惊魂」后，第 5 天之后的新月会将夜晚拉长至 8 格并按理智分段触发各类诡异夜晚事件。',
+  configs:['nightterrors'],
+  sections:[
+   ['触发条件与节奏','默认关闭（位于开发中分类）。开启后，第 5 天之后每逢新月夜都会触发暗夜惊魂：当晚夜晚长度强制拉长为 8 格，若近期 5 天内有猎犬袭击则会顺延。入夜 6 秒后开始周期抽取一名存活玩家触发事件，间隔从前期 40 秒随天数缓慢缩短至 35 秒（100 天封顶）。'],
+   ['五档理智事件池','每次抽到玩家时，根据其当前理智比例决定事件池；理智低于 40% 会同时加抽中理智池，低于 20% 则三层敌对池全部叠加抽取。',{
+    headers:['理智区间','可能触发的夜晚事件'],
+    rows:[
+     ['≥80%','暗影惊鸿、无事发生、低概率出现骷髅克里（Stanton，每晚限一次）'],
+     ['60%～80%','暗影之手、随机闹鬼、骷髅克里'],
+     ['40%～60%','暗影之手、随机闹鬼、暗影抓手、神经蜱／夜行虫群、燃料搜寻器'],
+     ['20%～40%（同时抽 40%～60% 池）','常规影怪、心灵编织者、斯皮茨女士（Heckler）、暗影威尔逊分身'],
+     ['<20%（同时抽中／中低／低三池）','暗影漩涡（高权重）、梦魇裂隙、常规影怪'],
+    ],
+   }],
+  ],
+  sources:[cfg(173),beta('scripts/components/um_nightterrors.lua',720),beta('scripts/components/um_nightterrors.lua',792),beta('scripts/components/um_nightterrors.lua',847),beta('scripts/components/um_nightterrors.lua',887)],
+ },
 ];

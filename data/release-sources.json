@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.43",
-  "checkedAt": "2026-11-30",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.43 source. Each article retains its own review version.",
+  "version": "2.8.15.1.52",
+  "checkedAt": "2026-12-02",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.52 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -235,7 +235,7 @@
         "ignore client error",
         "UI Dragging"
       ],
-      "auditedVersion": "2.8.15.0.46"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "frost-shrine",
@@ -254,7 +254,7 @@
         "monster_change",
         "sharkboi"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "eternal-boots",
@@ -330,6 +330,23 @@
       "auditedVersion": "2.8.15.0.23"
     },
     {
+      "id": "vortex-sword",
+      "source": [
+        "content/easy_other/easy_equipments.lua",
+        "content/scripts/prefabs/sword_vortex2hm.lua",
+        "content/scripts/components/repairable2hm.lua",
+        "content/modmain.lua",
+        "原版 scripts.zip：scripts/tuning.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "sword_vortex2hm",
+        "Construction Amulet Repair Equip",
+        "Nightsword Infused"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
       "id": "celestial-onion",
       "source": [
         "content/scripts/prefabs/onion_celestial2hm.lua",
@@ -349,6 +366,44 @@
         "fooddata_change"
       ],
       "auditedVersion": "2.8.15.0.34"
+    },
+    {
+      "id": "dried-vegetables",
+      "source": [
+        "content/easy_other/easy_structures.lua",
+        "content/scripts/prefabs/dryplants2hm.lua",
+        "content/modmain.lua",
+        "content/food/fooddata.lua",
+        "content/food/cooking.lua",
+        "原版 scripts.zip：scripts/tuning.lua",
+        "原版 scripts.zip：scripts/components/stackable.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "meatrack_dry",
+        "enable hard mode",
+        "food_change",
+        "fooddata_change",
+        "cooking_change"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "alchemy-engine",
+      "source": [
+        "content/easy_other/easy_structures.lua",
+        "content/tech/prototyper.lua",
+        "content/modmain.lua",
+        "原版 scripts.zip：scripts/recipes.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "Alchemy Engine Redeem Gold Nugget",
+        "enable hard mode",
+        "other_change",
+        "Harder Prototyper Recipe"
+      ],
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "shadow-manipulator",
@@ -429,7 +484,7 @@
         "Turf-Raiser Helm Plant Tree Cone",
         "antlion"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "infused-glass-cutter",
@@ -465,6 +520,19 @@
       "auditedVersion": "2.8.15.0.23"
     },
     {
+      "id": "enlightened-crown",
+      "source": [
+        "content/easy_other/easy_equipments.lua",
+        "原版 scripts.zip：scripts/recipes.lua、scripts/tuning.lua",
+        "原版 scripts.zip：scripts/prefabs/alterguardian_phase3dead.lua、scripts/containers.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "Enlightened Crown Benefit From Spore"
+      ],
+      "auditedVersion": "2.8.15.1.45"
+    },
+    {
       "id": "eyebrella",
       "source": [
         "content/easy_other/easy_equipments.lua",
@@ -476,7 +544,7 @@
         "Eyebrella Swell Shade",
         "enable hard mode"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "upgraded-beefalo-bell",
@@ -571,7 +639,7 @@
         "fooddata_change",
         "Tackle Receptacle Use Fish Redeem"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-willow",
@@ -598,7 +666,7 @@
         "Willow Ember Burn",
         "Willow Wet Bernie"
       ],
-      "auditedVersion": "2.8.15.1.26"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wendy",
@@ -662,7 +730,39 @@
         "WX-78 Circuit Synergy",
         "WX-78 Moongleam Chassis"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "role-wickerbottom",
+      "source": [
+        "content/modinfo.lua",
+        "content/modmain.lua",
+        "content/easy_role/wickerbottom_easy.lua",
+        "content/role/wickerbottom.lua",
+        "content/easy_role/rightselfaction.lua",
+        "content/scripts/prefabs/book_temperature_buff2hm.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "role_easy",
+        "enable hard mode",
+        "role_nerf",
+        "wickerbottom_easy",
+        "Wickerbottom Is Not Insomniac",
+        "Wickerbottom No Sanity Dapperness",
+        "Wickerbottom Read Book Less Use",
+        "Wickerbottom Use Staff",
+        "Wickerbottom Daily Book",
+        "Wickerbottom Temperature Book",
+        "Knowledge is power",
+        "Wickerbottom Repair Book With Papyrus",
+        "Wickerbottom Touch Astral Altar Unlock Celestial",
+        "wickerbottom",
+        "right self need ctrl",
+        "plant_change",
+        "animal_change"
+      ],
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wes",
@@ -719,7 +819,7 @@
         "Wilson Right Dodge",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-webber",
@@ -817,7 +917,7 @@
         "walter",
         "ctrl disable right"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wortox",
@@ -843,6 +943,37 @@
         "wortox"
       ],
       "auditedVersion": "2.8.15.0.34"
+    },
+    {
+      "id": "role-wormwood",
+      "source": [
+        "content/modinfo.lua",
+        "content/modmain.lua",
+        "content/easy_role/wormwood_easy.lua",
+        "content/role/wormwood.lua",
+        "content/scripts/components/tempequip2hm.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "role_easy",
+        "enable hard mode",
+        "role_nerf",
+        "wormwood_easy",
+        "Wormwood Eat Food Normal",
+        "Wormwood Right Self To Hide",
+        "Wormwood Regrow Farm Plant",
+        "Wormwood TendTo Farm Plant Reduce Grow Time",
+        "Wormwood Soul Heal Soil",
+        "Wormwood Photosynthesis",
+        "Wormwood Eat Rewards Equip",
+        "Wormwood Eat Seeds Debuff",
+        "Wormwood Thorns Generate Spiny Bindweed",
+        "armor_bramble damage",
+        "wormwood_eat_fire",
+        "wormwood",
+        "right self need ctrl"
+      ],
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "role-wurt",
@@ -934,6 +1065,26 @@
       "auditedVersion": "2.8.15.0.25"
     },
     {
+      "id": "role-wixie",
+      "source": [
+        "content/modinfo.lua",
+        "content/modmain.lua",
+        "content/easy_role/wixie_easy.lua",
+        "content/role/walter.lua",
+        "development/维希独立配置与幽闭恐惧兼容.md",
+        "content/common/walter_wixie_slingshot.lua"
+      ],
+      "configKeys": [
+        "enable easy mode",
+        "role_easy",
+        "enable hard mode",
+        "role_nerf",
+        "Wixie No Claustrophobia",
+        "wixie"
+      ],
+      "auditedVersion": "2.8.15.1.45"
+    },
+    {
       "id": "clock-danger",
       "source": [
         "content/modinfo.lua",
@@ -1023,6 +1174,20 @@
       "auditedVersion": "2.8.15.1.19"
     },
     {
+      "id": "world-seasons",
+      "source": [
+        "content/modinfo.lua",
+        "content/modmain.lua",
+        "content/weather/seasons.lua",
+        "content/weather/weather.lua"
+      ],
+      "configKeys": [
+        "random_seasons",
+        "weather_change"
+      ],
+      "auditedVersion": "2.8.15.1.45"
+    },
+    {
       "id": "world-moon-island",
       "source": [
         "content/modinfo.lua",
@@ -1058,6 +1223,27 @@
         "wall_destroy"
       ],
       "auditedVersion": "2.8.15.0.25"
+    },
+    {
+      "id": "boss-celestial-champion",
+      "source": [
+        "content/epic/alterguardian.lua",
+        "原版 scripts.zip：scripts/prefabs/alterguardian_phase1.lua",
+        "原版 scripts.zip：scripts/prefabs/alterguardian_phase2.lua",
+        "原版 scripts.zip：scripts/prefabs/alterguardian_phase3.lua",
+        "原版 scripts.zip：scripts/prefabs/alterguardian_phase3dead.lua",
+        "原版 scripts.zip：scripts/tuning.lua"
+      ],
+      "configKeys": [
+        "enable hard mode",
+        "monster_change",
+        "alterguardian",
+        "old_alterguardian",
+        "banicetiles",
+        "moonisland",
+        "Shadow World"
+      ],
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "boss-ancient-guardian",
@@ -1168,7 +1354,7 @@
         "food_change",
         "beefalo"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "winona-toolbox",
@@ -1202,7 +1388,7 @@
         "Winona Electrical Upgrades",
         "Winona Generator Ground Charging"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.52"
     },
     {
       "id": "walter-moonglass-rounds",
@@ -1317,7 +1503,7 @@
       "configKeys": [
         "autumn_change"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "knobbly-tree",
@@ -1335,7 +1521,7 @@
         "wall_destroy",
         "knobbly_tree"
       ],
-      "auditedVersion": "2.8.15.1.19"
+      "auditedVersion": "2.8.15.1.45"
     },
     {
       "id": "environment-temperature-sources",
@@ -1454,6 +1640,69 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.0.34"
+    },
+    {
+      "id": "bearger-plush",
+      "source": [
+        "content/common/plush_toys.lua",
+        "content/scripts/prefabs/bearger_plush2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "freeze-dried-food",
+      "source": [
+        "content/scripts/prefabs/freezedried2hm.lua",
+        "content/scripts/frostshrine_freezedry2hm.lua",
+        "content/common/frostshrine_freezedry.lua"
+      ],
+      "configKeys": [
+        "meatrack_dry"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "dried-veggie-porridge",
+      "source": [
+        "content/scripts/foodsdata2hm.lua"
+      ],
+      "configKeys": [
+        "meatrack_dry"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "leafy-meat-dried",
+      "source": [
+        "content/scripts/prefabs/leafymeat2hm.lua",
+        "content/common/food_util.lua",
+        "content/easy_other/easy_structures.lua"
+      ],
+      "configKeys": [
+        "Alchemy Engine Redeem Gold Nugget"
+      ],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "honey-jerky",
+      "source": [
+        "content/scripts/foodsdata2hm.lua",
+        "content/common/food_util.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.52"
+    },
+    {
+      "id": "dried-veggie-meat-pie",
+      "source": [
+        "content/scripts/foodsdata2hm.lua",
+        "content/common/food_util.lua"
+      ],
+      "configKeys": [
+        "meatrack_dry"
+      ],
+      "auditedVersion": "2.8.15.1.52"
     }
   ],
   "files": {
@@ -1462,8 +1711,8 @@
       "bytes": 2956
     },
     "content/common/beef_bell_pack.lua": {
-      "sha256": "b13baa2aed883036b671a8be3e04170fb28ff2ccf118a5e80fa7db580b5e7ccc",
-      "bytes": 5425
+      "sha256": "313b89ea0173899a1b0d85ab831d986470170836e79d2e8afd6fd6554bbcd29b",
+      "bytes": 10755
     },
     "content/common/bugfix.lua": {
       "sha256": "b91047ee840351d624ccb41c6649145bc6caf98d28b3490ddc6159426592c953",
@@ -1474,8 +1723,8 @@
       "bytes": 3955
     },
     "content/common/common.lua": {
-      "sha256": "9964c784cd6a6ad1cfa128706258f8badc6d1ee26aa23bf8e038199e91d5ad58",
-      "bytes": 67044
+      "sha256": "1ab969e7ff961c5dc5f209724cb2ee095ad88a653010c1b785a679094daf0ced",
+      "bytes": 72360
     },
     "content/common/curse.lua": {
       "sha256": "ae21938ad0f54c7260b5cf8def2de1e081ea705a758e7c8b3bbdb3fc13b9719a",
@@ -1490,12 +1739,16 @@
       "bytes": 3679
     },
     "content/common/food_util.lua": {
-      "sha256": "66d2b404ed93773c52e4ba30b2b0628249d5690d99616dc06ccedbdfac00bb43",
-      "bytes": 14574
+      "sha256": "349730807c94b17b3547b7994a3b7fe76cb491bb9a4781607d00c766529049a5",
+      "bytes": 15977
+    },
+    "content/common/frostshrine_freezedry.lua": {
+      "sha256": "b2c3f1eee73b6602099248b0258c58ac665f8c1c0b3f5eb7b240bc8bb27d7596",
+      "bytes": 8015
     },
     "content/common/frostshrine_skin.lua": {
-      "sha256": "a27c6f7608233d7e624090662ffcffdcdbc48b4e5819feb7fea8137fb86d9a13",
-      "bytes": 9951
+      "sha256": "17483955d2a31f9e9a77fce989c67b874f5e1dbd73fafaa770fc38e760d4f2e3",
+      "bytes": 11611
     },
     "content/common/monster_nightvision.lua": {
       "sha256": "2f87c6b762d908c7b2471367b58d0a57733214d300799ffbd4b9ec8b12d65512",
@@ -1505,9 +1758,13 @@
       "sha256": "8f50f2b6611b397d0ffb5a79fe9d01979551dc986ce8976845611b7d3efbe2bb",
       "bytes": 43401
     },
+    "content/common/plush_toys.lua": {
+      "sha256": "b8389cb64f54ba5c83173098003bb6c5a58e5ae614355d6c8d7b2ba10ffbc48b",
+      "bytes": 11557
+    },
     "content/common/um_compat_fixes.lua": {
-      "sha256": "33797e16ec3beb43658c0c2096bc1960753d0be6f6f196ff7c0ef4eda8c38ee0",
-      "bytes": 14196
+      "sha256": "d2bf54198e22960ab98114d6fc1d9dd695440fb5904ee28a547eeda4bb253233",
+      "bytes": 14069
     },
     "content/common/walter_wixie_slingshot.lua": {
       "sha256": "36616b23448bc3661de3031d6283985a726f46857c4949bc88f9737bae2b672f",
@@ -1518,32 +1775,32 @@
       "bytes": 881
     },
     "content/common/wx78_recovery.lua": {
-      "sha256": "24ffa764822db47269f67771528b8984cfef5b2353aa130a9322a9b1d80d6421",
-      "bytes": 12060
+      "sha256": "f9638e2a6f458d61c7b151750bbdb79d1dd9e3f300dfc4ca314d1acab247bcb2",
+      "bytes": 13271
     },
     "content/easy_other/containersort.lua": {
       "sha256": "84e3e20ec4e6ca88e06e36a6e2ab96f97379b1259e8d79e6549072b1656aa3d4",
       "bytes": 233860
     },
     "content/easy_other/easy_equipments.lua": {
-      "sha256": "b588eae225cea33106d4309f2e897329d818d7483f06efdff215a98358174d6a",
-      "bytes": 313706
+      "sha256": "17b2cf38a558d3b42fc68f6008fb8eb5ca76728daecd3931394d03342cc510e8",
+      "bytes": 311472
     },
     "content/easy_other/easy_items.lua": {
-      "sha256": "12aadbfc56f22ee52bc424d927a9afc00cb3c681d58a35bdbd524f20345b2f01",
-      "bytes": 79923
+      "sha256": "101670d474f0fac1f73435c12db99e4e2ff53b3cb0ae6242a7f5eb70ef9f6a8a",
+      "bytes": 80776
     },
     "content/easy_other/easy_mechanics.lua": {
-      "sha256": "e5088c19563ab01c6577423e3d3a16795d8b15a9032d446a79f12ce708570529",
-      "bytes": 37844
+      "sha256": "9ee34fcdbfcfaefc599cc6444977e8d9ce14e7cb35b0cf0aa6c808d8e69ddd6a",
+      "bytes": 37771
     },
     "content/easy_other/easy_structures.lua": {
-      "sha256": "2907b3bfad31dea7d0f9669f8be9d02aa03858f8f7ffaec56ee2537d0df69097",
-      "bytes": 171004
+      "sha256": "7fb4876c6342551a3ec7bfc2317d3007eb9893f7ad6172bdaef4cbca50333058",
+      "bytes": 172778
     },
     "content/easy_other/exchangeclassic2hm.lua": {
-      "sha256": "ca87658bccc2461f8a62fce9b71ebe5250d5c83ffa7a8c43094cb284996fbb03",
-      "bytes": 10073
+      "sha256": "0c926b11ddcf51291682ee4a715e4f490e22a056ea99516c4e06112fd0d409e9",
+      "bytes": 10604
     },
     "content/easy_other/exchangemodes2hm.lua": {
       "sha256": "e64de3b1721bff50958af578717575ee28822e19e3eadaf5f52d623cf94e1c08",
@@ -1554,8 +1811,8 @@
       "bytes": 27125
     },
     "content/easy_other/lunar_shadow_items.lua": {
-      "sha256": "46f73b0039a16bf7b6653d9a767b90ba1626eefe36503f228ad212dd36cf86e9",
-      "bytes": 63424
+      "sha256": "f4fc3d15e8ad0523b4c899a751fb1d2abfae3803de4b87632b4e5a3d98238c0f",
+      "bytes": 63848
     },
     "content/easy_other/magician_private2hm.lua": {
       "sha256": "b74e3f0a18fdca3563073e966dfd7ebd2135b4ae74810b83c90c8b883a15a82f",
@@ -1621,6 +1878,10 @@
       "sha256": "278e18cee6c1c8b856fd954bcede7b07d68e4b7eea06e6d7aefe2bb12008210f",
       "bytes": 34898
     },
+    "content/easy_role/wickerbottom_easy.lua": {
+      "sha256": "3c7a8dbcef1be1acf43bc02eeefe150754054bb7250c5e0672f210d2cfe23c01",
+      "bytes": 35905
+    },
     "content/easy_role/wigfrid_easy.lua": {
       "sha256": "f0f22d8c3d984121f1bbea3cd7df6b6c8d845a1967962bc1e9557fe5f695a451",
       "bytes": 73659
@@ -1634,16 +1895,24 @@
       "bytes": 8689
     },
     "content/easy_role/winona_electrical.lua": {
-      "sha256": "b314a0d174d95f366f4fb9b7585ab195368d79dbfae9d5940d4b963b2cfd0f35",
-      "bytes": 12061
+      "sha256": "80b5d9547b336ac6b8b205031217a00107448abb77572b4ffb1bffb764cbbf48",
+      "bytes": 12246
     },
     "content/easy_role/winona_toolbox.lua": {
       "sha256": "5425de5b9afb30a69bbb70ec88994b1849281be394368b13a7e6808d12b502f6",
       "bytes": 3853
     },
+    "content/easy_role/wixie_easy.lua": {
+      "sha256": "b969bff00e35a1434d39ea871d308fc70599efb6571cc0f690f3a4cccf1f4258",
+      "bytes": 3276
+    },
     "content/easy_role/wonkey_easy.lua": {
       "sha256": "9e33f84eb3a9bf3b0afe43dc510b4186aac17cfedd7fad90b9ab50a01433c141",
       "bytes": 21175
+    },
+    "content/easy_role/wormwood_easy.lua": {
+      "sha256": "94429e9ca162ff15975ba7157fe282cb36dd578423c879196aed70d44e32e471",
+      "bytes": 61841
     },
     "content/easy_role/wortox_easy.lua": {
       "sha256": "2008c67b4266139a0627ddb2e02182c624fa535ff606e264c60b029a3a41a87e",
@@ -1702,12 +1971,12 @@
       "bytes": 11994
     },
     "content/food/beefalo.lua": {
-      "sha256": "150ab429a521f7150f9f5fde989ba40a782f5b15c2a3138611d416cb059ae9c5",
-      "bytes": 14086
+      "sha256": "4a59232ceae35d1de9568a217c0e1f8cc9083218c72ed32e345cad693f190f22",
+      "bytes": 14300
     },
     "content/food/cooking.lua": {
-      "sha256": "cd4085b3c8e89020e8a8cdf2a787ced3d0d77f83aba9a69b339d227247e8d4ff",
-      "bytes": 17122
+      "sha256": "2ee0318d6ef63415c827409f8d7ce040c60cb3a6f41ffbdeef4f072c4ed3bf72",
+      "bytes": 17156
     },
     "content/food/fooddata.lua": {
       "sha256": "f94321d71f2e1eecec771d05819c4fe4aa3e062e6a9b2c005be7106719604b2c",
@@ -1718,12 +1987,12 @@
       "bytes": 17636
     },
     "content/modinfo.lua": {
-      "sha256": "ce7db3fe77e8b52afa3c823b4838c9362c16959acb7a5cd0978ec732c64d7128",
-      "bytes": 160017
+      "sha256": "55f0b8ac29b222b645d400b42482f6ffda040bcab2349f127eab988c2c0fd4da",
+      "bytes": 160156
     },
     "content/modmain.lua": {
-      "sha256": "293db7f93d581ecd8abbfa22d7b5e6833b211a9fa2c526e7f751badc8414733e",
-      "bytes": 28428
+      "sha256": "bf610085417aeceebe1247ab017dd59eb1eb66bdf13a7eac17cab56105aba497",
+      "bytes": 30319
     },
     "content/modservercreationmain.lua": {
       "sha256": "fe53410eced1c8127800fb8e80a7e59bfafde0acacf8d77b77654494ecc4d6f5",
@@ -1758,8 +2027,8 @@
       "bytes": 1861
     },
     "content/ray/suijishengwuapi.lua": {
-      "sha256": "4c8bd11624fd95543191da3cb4e4bdda730070103e8e53a5ae4a45ba34796b3d",
-      "bytes": 37995
+      "sha256": "cb6f60c0b98ab863cb3622137c26f354bd287c50f85c8d5ed268e7bb34f39d33",
+      "bytes": 38196
     },
     "content/role/clock_peril.lua": {
       "sha256": "d2c2b4d0b2eec73a6fa6096a7bdb57eac631c65ae0532c4ad51e2e9b6f459fa5",
@@ -1801,6 +2070,10 @@
       "sha256": "0ce9809b6d1ce384a7b3eebe25fbcc5f61732b062f252c6505164304eca7097a",
       "bytes": 21885
     },
+    "content/role/wickerbottom.lua": {
+      "sha256": "15b10dd3cba83a4b7e887a4dc834e83348e014f727228f3417f170bec41f0c44",
+      "bytes": 21945
+    },
     "content/role/wigfrid.lua": {
       "sha256": "2be95bcd56b881cf890f05a861d49d656cd03f00b0df754421c200002883720a",
       "bytes": 9101
@@ -1808,6 +2081,10 @@
     "content/role/willow.lua": {
       "sha256": "c6237ee0c37dfa039fd2190786ba78c3b3d866164f1f5faf47be4e12f39d7f5f",
       "bytes": 18285
+    },
+    "content/role/wormwood.lua": {
+      "sha256": "612d9bb9ab80ca5bb1a1065e8de13923e9bf2c55f3dddabd8db7af3ade805e13",
+      "bytes": 4798
     },
     "content/role/wortox.lua": {
       "sha256": "860997fe14a304ebdfa0be763aef865794cff73028a8fa532e182fbf7514ce91",
@@ -1881,6 +2158,10 @@
       "sha256": "be41273e06a94eafbf57cad11a9bd8fb33eedf91445fb767cb77a0668604e769",
       "bytes": 27321
     },
+    "content/scripts/components/tempequip2hm.lua": {
+      "sha256": "37f1347dea549c4b5e9812ea60c45336b6612fbabf7f9145797c760a2b518f0e",
+      "bytes": 1176
+    },
     "content/scripts/components/wildernesshayfever2hm.lua": {
       "sha256": "7f8d785a6a4637130ce52431aeabf51749fbe9641bb7673caee22f368d1a40c3",
       "bytes": 6553
@@ -1910,16 +2191,24 @@
       "bytes": 4272
     },
     "content/scripts/eyebrellashade2hm.lua": {
-      "sha256": "a60043cc6c2ac31d3069405fb78bc843eb1008854f2d1fc35c0363493c74f865",
-      "bytes": 4843
+      "sha256": "60d65ed7cd7de447809fe5dffc8ca63e42b938d8ebb62981647ec0c11d2778e6",
+      "bytes": 5176
     },
     "content/scripts/fiveslotcookers2hm.lua": {
       "sha256": "914b68fc6d39c1421009ced0d71582dafabb8a3420cfcefcb1d7691608bd0a49",
       "bytes": 19126
     },
+    "content/scripts/foodsdata2hm.lua": {
+      "sha256": "354eecfc092e7ea45d776bbc2d5d9926dd10a829f0f4de2b587fb0e489bfb0fc",
+      "bytes": 14256
+    },
+    "content/scripts/frostshrine_freezedry2hm.lua": {
+      "sha256": "26e523c1b9fc2be63e270d4a44315998f126a94cff125ff79c284371564c61e1",
+      "bytes": 6163
+    },
     "content/scripts/frostshrinefx2hm.lua": {
-      "sha256": "5ec4e043179a74d27dbad2dc4391d881e6593b2b0fb3538ae4bd8321adc2cc44",
-      "bytes": 7154
+      "sha256": "66ddf2e1fefb3bc12b402d96716c3f462a51a0cabef153cfbe1f4569cf28e3f0",
+      "bytes": 8615
     },
     "content/scripts/hambatweightedskins2hm.lua": {
       "sha256": "83b623ebe98fc220052e5354362e68672e9366a96be1c3ab7b2f9cb7d443a112",
@@ -1957,6 +2246,14 @@
       "sha256": "512fc77e4af9eef466b019ea882c8ed6b7589e94fdc75dca8b7ee9f7b36ea645",
       "bytes": 6323
     },
+    "content/scripts/prefabs/bearger_plush2hm.lua": {
+      "sha256": "0a5f78559c07434a750f508a62aec4a2c989ad63f0428d0efd31238f6cc8a24c",
+      "bytes": 15662
+    },
+    "content/scripts/prefabs/book_temperature_buff2hm.lua": {
+      "sha256": "7e9a7ae121969dd59c5258a26ca06d904a3582aa6fa2a7da69c87808f89aa831",
+      "bytes": 2643
+    },
     "content/scripts/prefabs/bootleg2hm.lua": {
       "sha256": "3f4830b932b55b288d4f779d1e16ac7f8c4a8f6ce121080049a2ec46ea03a8b1",
       "bytes": 12292
@@ -1977,6 +2274,10 @@
       "sha256": "f8c10aa27876ff9ddd2ccab90c97002bbfbd6c638ad3c89299a0fca73ecbbfa7",
       "bytes": 3142
     },
+    "content/scripts/prefabs/dryplants2hm.lua": {
+      "sha256": "b87eb18b41665caec39907a0de47da17f47c57297cf8365baad3c291e54be626",
+      "bytes": 5488
+    },
     "content/scripts/prefabs/dynamicarmor_indicator2hm.lua": {
       "sha256": "eb892bd0199fda67d72517794be59aa3a75723d03f1731e94c36e56ffd05d8c5",
       "bytes": 2171
@@ -1989,9 +2290,17 @@
       "sha256": "fec4fa428ffcc54e45d4c0507d65bf582ffe67862e7930227662b61e5a3be768",
       "bytes": 3163
     },
+    "content/scripts/prefabs/freezedried2hm.lua": {
+      "sha256": "33ed4b76f95a18d43f3d1f7322ce2b7441e54e0f4fd4bcd7869854c204b7f601",
+      "bytes": 2236
+    },
     "content/scripts/prefabs/frostshrine2hm.lua": {
-      "sha256": "fe655b02c42f777952293908dca57f0f6f15b5e8fe3be55c4aa4a766c51c192d",
-      "bytes": 11900
+      "sha256": "7419dc21724e69f5b2aeeab66a4e19a4107317c88b45ba679e31ca0517dbb32d",
+      "bytes": 17720
+    },
+    "content/scripts/prefabs/leafymeat2hm.lua": {
+      "sha256": "5b20fc811a77e3779412f1edb781e561b9c05483a70dd5bf1ad32b77357c69be",
+      "bytes": 5540
     },
     "content/scripts/prefabs/magician_private_container2hm.lua": {
       "sha256": "17d79da29f43777de6ca63dec0615531a057cd3fa542e00eeeb459f348a627f2",
@@ -2025,6 +2334,10 @@
       "sha256": "bd585e42b033d30d576e436f4eda3b8e5a079f766e918d0d440379e4edad3dfd",
       "bytes": 1828
     },
+    "content/scripts/prefabs/sword_vortex2hm.lua": {
+      "sha256": "3f2f4a6b306b35176ffc62cde687c8209c487ace75a39350c752f62fcb755c3f",
+      "bytes": 10892
+    },
     "content/scripts/prefabs/watch_weapon_horn2hm.lua": {
       "sha256": "e0363608d4cf8a2d397355759ef66b3b60ee3029de7e2a2874a1b15dc41bd973",
       "bytes": 8271
@@ -2038,16 +2351,16 @@
       "bytes": 3387
     },
     "content/scripts/prefabs2hm.lua": {
-      "sha256": "1eb326d2126eaf9097a9cdc5bcdd1e4e1f1858dbc9b6fe1bc1f32301c44aeceb",
-      "bytes": 4584
+      "sha256": "fdbb47b37c32d62a3e29f25bb4267a2d315cf2dd9b83edd8e20e965445cf8a9d",
+      "bytes": 4671
     },
     "content/scripts/progressivecombat2hm.lua": {
       "sha256": "784fc7f56ebbc35afc1ab1addbc062a3529c35e2e4a6328246bf33012e2f93bb",
       "bytes": 9346
     },
     "content/scripts/recipes2hm.lua": {
-      "sha256": "49f99a77be8e3c1a96f00c2b47daac716e687218b7b7666d1510e5e3f390ff9b",
-      "bytes": 3228
+      "sha256": "1dd87210735a4c326429fb623bc8aa518ed522027025cbc1918481fa9b9b88ab",
+      "bytes": 3258
     },
     "content/scripts/seasonwiki2hm.lua": {
       "sha256": "315ae9211a3c2c7b9cd73536f3ec4057bc3459c8f4d9ce305130e6fa5f732ab0",
@@ -2094,8 +2407,8 @@
       "bytes": 2395
     },
     "content/scripts/winonaelectrical2hm.lua": {
-      "sha256": "b5c7fa810057703c14070f85df11bdf26d040bc7148248e1d227cb2987d6b84c",
-      "bytes": 11774
+      "sha256": "b545db711dac1556adda89f8c78976333aa15676e2c82da3138c5cafe4e8e3c0",
+      "bytes": 11992
     },
     "content/scripts/winonatoolboxart2hm.lua": {
       "sha256": "319933e093564bdcca7b9c63539e59b873095f590f3dc57b20ca74f97571fe78",
@@ -2110,16 +2423,16 @@
       "bytes": 2115
     },
     "content/scripts/wx78draft2hm.lua": {
-      "sha256": "2c948d867b4dd567c044d6fad64fe7c551e746d1267f1858c8253239f62990d5",
-      "bytes": 12321
+      "sha256": "8b35623ab397f18eea69d349cb8c50fe0525a9b635fb291c62f5e559de5d88c9",
+      "bytes": 12379
     },
     "content/scripts/wx78draftmotion2hm.lua": {
       "sha256": "c11c0e9f6b155d2728d5b3fabbc5cba3711db5bd74389464ab1bfbb0ebd34953",
       "bytes": 22266
     },
     "content/scripts/wx78draftpower2hm.lua": {
-      "sha256": "6dbf6a50e93ca528c59be5be3aa146373c6cd532e725e0245798582fee3ae0a9",
-      "bytes": 19506
+      "sha256": "665cd228e59a8663d7805c5660ce4c510ab6acc153f6db942188c83e0c674a96",
+      "bytes": 19427
     },
     "content/shadowworld.lua": {
       "sha256": "fa4b67b973d4f4a61aed2d4942434884b263b8217f2b3e30f80f4888cda9b728",
@@ -2161,9 +2474,17 @@
       "sha256": "763015c38aa9c21d7110936a7f74a4c60b29390269286bbaab352c5d8078daf1",
       "bytes": 22363
     },
+    "content/weather/seasons.lua": {
+      "sha256": "f2edacd17f125500c2ef321126fe2100f45dfff3252c8e55c3adcc217ab9ac10",
+      "bytes": 45963
+    },
     "content/weather/temperature.lua": {
       "sha256": "6dcdebb24c08b55c7b548b8a8e543badd381bcf60c7bd6b0daa396b4a84f7f7a",
       "bytes": 20371
+    },
+    "content/weather/weather.lua": {
+      "sha256": "9595ee2bb9da4365ad53d77736d5c54615b3c77fc3d9d02726539471c26667bd",
+      "bytes": 850
     }
   }
 }

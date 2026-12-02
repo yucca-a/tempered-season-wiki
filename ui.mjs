@@ -45,6 +45,8 @@ export function createUI({articles,configs,groups,categories,meta,esc,icon,artic
   'eternal-bearger-bin':'beargerfur_sack','rift-bearger-bin':'beargerfur_sack',
   'mannequin-followers':'sewing_mannequin','possessed-magician-hat':'tophat',
   'dried-vegetables':'carrot','dried-berries':'berries','mushroom-lights':'mushroom_light',
+  'bearger-plush':'bearger_fur','freeze-dried-food':'ice','dried-veggie-porridge':'cookpot',
+  'leafy-meat-dried':'plantmeat','honey-jerky':'meat_dried','dried-veggie-meat-pie':'cookpot',
   'infused-glass-cutter':'glasscutter','infused-nightsword':'nightsword','thulecite-club':'ruins_bat',
   'enlightened-crown':'alterguardianhat','advanced-torches':'torch','moongleam-weapons':'moonglassaxe',
   'clean-sweeper':'reskin_tool','terror-shield':'shieldofterror','upgraded-beefalo-bell':'beef_bell',
