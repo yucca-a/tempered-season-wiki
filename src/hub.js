@@ -19,7 +19,7 @@
  const recentBox=document.querySelector('#hub-recent');
  const recentList=document.querySelector('#hub-recent-list');
  if(recentBox&&recentList){
-  const wikiNames={tempered:'淬炼之季','um-beta':'永不妥协测试版'};
+  const wikiNames={tempered:'淬炼之季','um-beta':'永不妥协测试版','black-death':'黑死病'};
   let items=[];
   try{items=JSON.parse(localStorage.getItem('dst-wiki-recent')||'[]');}catch{}
   if(Array.isArray(items)&&items.length){

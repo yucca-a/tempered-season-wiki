@@ -167,10 +167,6 @@
     "path": "assets/icons/beefalofeed.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
-  "deerclopseyeball_sentryward": {
-    "path": "assets/icons/deerclopseyeball_sentryward.png",
-    "source": "DST images.zip/images/inventoryimages1.tex"
-  },
   "armorruins": {
     "path": "assets/icons/armorruins.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
@@ -209,10 +205,6 @@
   },
   "compost": {
     "path": "assets/icons/compost.png",
-    "source": "DST images.zip/images/inventoryimages1.tex"
-  },
-  "deserthat": {
-    "path": "assets/icons/deserthat.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
   "armormarble": {
@@ -311,10 +303,6 @@
     "path": "assets/icons/bedroll_furry.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
-  "deerclopseyeball_sentryward_kit": {
-    "path": "assets/icons/deerclopseyeball_sentryward_kit.png",
-    "source": "DST images.zip/images/inventoryimages1.tex"
-  },
   "chesspiece_wagboss_lunar_sketch": {
     "path": "assets/icons/chesspiece_wagboss_lunar_sketch.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
@@ -329,10 +317,6 @@
   },
   "bundlewrap": {
     "path": "assets/icons/bundlewrap.png",
-    "source": "DST images.zip/images/inventoryimages1.tex"
-  },
-  "deerclops_eyeball": {
-    "path": "assets/icons/deerclops_eyeball.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
   "book_moon": {
@@ -527,10 +511,6 @@
     "path": "assets/icons/mastupgrade_lamp_item.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "fossil_piece": {
-    "path": "assets/icons/fossil_piece.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "goldenpitchfork": {
     "path": "assets/icons/goldenpitchfork.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -607,10 +587,6 @@
     "path": "assets/icons/ghostlyelixir_attack.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "papyrus": {
-    "path": "assets/icons/papyrus.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "minerhat": {
     "path": "assets/icons/minerhat.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -629,10 +605,6 @@
   },
   "livinglog": {
     "path": "assets/icons/livinglog.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "goatmilk": {
-    "path": "assets/icons/goatmilk.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "dragonflychest": {
@@ -679,6 +651,10 @@
     "path": "assets/icons/malbatross_feather.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "ghostlyelixir_slowregen": {
+    "path": "assets/icons/ghostlyelixir_slowregen.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "oceanfish_medium_7_inv": {
     "path": "assets/icons/oceanfish_medium_7_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -687,8 +663,8 @@
     "path": "assets/icons/nightsword.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "ghostlyelixir_revive": {
-    "path": "assets/icons/ghostlyelixir_revive.png",
+  "fossil_piece": {
+    "path": "assets/icons/fossil_piece.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "kelphat": {
@@ -701,10 +677,6 @@
   },
   "lunarplant_husk": {
     "path": "assets/icons/lunarplant_husk.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "panflute": {
-    "path": "assets/icons/panflute.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "moon_tree_blossom": {
@@ -721,6 +693,10 @@
   },
   "houndstooth": {
     "path": "assets/icons/houndstooth.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "deerclopseyeball_sentryward": {
+    "path": "assets/icons/deerclopseyeball_sentryward.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "oceanfish_small_3_inv": {
@@ -775,16 +751,12 @@
     "path": "assets/icons/orangegem.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "guacamole": {
-    "path": "assets/icons/guacamole.png",
+  "deserthat": {
+    "path": "assets/icons/deserthat.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "greengem": {
     "path": "assets/icons/greengem.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "mushroom_light2": {
-    "path": "assets/icons/mushroom_light2.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "opalpreciousgem": {
@@ -797,10 +769,6 @@
   },
   "dragonflyfurnace": {
     "path": "assets/icons/dragonflyfurnace.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "petals": {
-    "path": "assets/icons/petals.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "honey": {
@@ -825,6 +793,10 @@
   },
   "icehat": {
     "path": "assets/icons/icehat.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "ghostlyelixir_revive": {
+    "path": "assets/icons/ghostlyelixir_revive.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "meatrack": {
@@ -855,20 +827,12 @@
     "path": "assets/icons/eyemaskhat.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "pepper_seeds": {
-    "path": "assets/icons/pepper_seeds.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "oceanfishingrod": {
     "path": "assets/icons/oceanfishingrod.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "nightmarepie": {
     "path": "assets/icons/nightmarepie.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "palmcone_scale": {
-    "path": "assets/icons/palmcone_scale.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "ghostlyelixir_fastregen": {
@@ -931,16 +895,20 @@
     "path": "assets/icons/hawaiianshirt.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "fertilizer": {
+    "path": "assets/icons/fertilizer.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "frogfishbowl": {
     "path": "assets/icons/frogfishbowl.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "houndstooth_blowpipe": {
-    "path": "assets/icons/houndstooth_blowpipe.png",
+  "deerclops_eyeball": {
+    "path": "assets/icons/deerclops_eyeball.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "pickaxe_lunarplant": {
-    "path": "assets/icons/pickaxe_lunarplant.png",
+  "houndstooth_blowpipe": {
+    "path": "assets/icons/houndstooth_blowpipe.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "oceanfish_medium_5_inv": {
@@ -995,8 +963,8 @@
     "path": "assets/icons/marble.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "pepper": {
-    "path": "assets/icons/pepper.png",
+  "guacamole": {
+    "path": "assets/icons/guacamole.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "molehat": {
@@ -1087,10 +1055,6 @@
     "path": "assets/icons/ice.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "ghostlyelixir_slowregen": {
-    "path": "assets/icons/ghostlyelixir_slowregen.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "multitool_axe_pickaxe": {
     "path": "assets/icons/multitool_axe_pickaxe.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -1103,16 +1067,12 @@
     "path": "assets/icons/goldenpickaxe.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "mushroom_light2": {
+    "path": "assets/icons/mushroom_light2.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "icebox": {
     "path": "assets/icons/icebox.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "phlegm": {
-    "path": "assets/icons/phlegm.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "pickaxe": {
-    "path": "assets/icons/pickaxe.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "dug_rock_avocado_bush": {
@@ -1123,8 +1083,8 @@
     "path": "assets/icons/fig.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "fertilizer": {
-    "path": "assets/icons/fertilizer.png",
+  "deerclopseyeball_sentryward_kit": {
+    "path": "assets/icons/deerclopseyeball_sentryward_kit.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "goldenaxe": {
@@ -1153,6 +1113,10 @@
   },
   "orangemooneye": {
     "path": "assets/icons/orangemooneye.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "goatmilk": {
+    "path": "assets/icons/goatmilk.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "krampus_sack": {
@@ -1193,18 +1157,6 @@
   },
   "sewing_mannequin": {
     "path": "assets/icons/sewing_mannequin.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "walrushat": {
-    "path": "assets/icons/walrushat.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "spicepack": {
-    "path": "assets/icons/spicepack.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "wall_stone_item": {
-    "path": "assets/icons/wall_stone_item.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "quagmire_onion": {
@@ -1279,6 +1231,10 @@
     "path": "assets/icons/seeds_cooked.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "sword_lunarplant": {
+    "path": "assets/icons/sword_lunarplant.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "spear_wathgrithr_lightning_charged": {
     "path": "assets/icons/spear_wathgrithr_lightning_charged.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1287,12 +1243,8 @@
     "path": "assets/icons/researchlab4.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "walrus_tusk": {
-    "path": "assets/icons/walrus_tusk.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "plantmeat": {
-    "path": "assets/icons/plantmeat.png",
+  "pinecone": {
+    "path": "assets/icons/pinecone.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "ruinshat": {
@@ -1305,6 +1257,10 @@
   },
   "tillweed": {
     "path": "assets/icons/tillweed.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "pepper_seeds": {
+    "path": "assets/icons/pepper_seeds.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "trap": {
@@ -1331,6 +1287,10 @@
     "path": "assets/icons/saltrock.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "spicepack": {
+    "path": "assets/icons/spicepack.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "raincoat": {
     "path": "assets/icons/raincoat.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1345,6 +1305,10 @@
   },
   "trinket_6": {
     "path": "assets/icons/trinket_6.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "panflute": {
+    "path": "assets/icons/panflute.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "pocketwatch_portal": {
@@ -1443,16 +1407,12 @@
     "path": "assets/icons/slurtleslime.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "spider_warrior": {
-    "path": "assets/icons/spider_warrior.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
   "saddle_basic": {
     "path": "assets/icons/saddle_basic.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "sword_lunarplant": {
-    "path": "assets/icons/sword_lunarplant.png",
+  "palmcone_scale": {
+    "path": "assets/icons/palmcone_scale.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "potato_cooked": {
@@ -1471,6 +1431,10 @@
     "path": "assets/icons/staff_lunarplant.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "petals": {
+    "path": "assets/icons/petals.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "shadowheart": {
     "path": "assets/icons/shadowheart.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1483,8 +1447,12 @@
     "path": "assets/icons/scandata.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "pinecone": {
-    "path": "assets/icons/pinecone.png",
+  "plantmeat": {
+    "path": "assets/icons/plantmeat.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "papyrus": {
+    "path": "assets/icons/papyrus.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "townportaltalisman": {
@@ -1503,12 +1471,12 @@
     "path": "assets/icons/tent.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "purplegem": {
-    "path": "assets/icons/purplegem.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
   "tentaclespike": {
     "path": "assets/icons/tentaclespike.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "spider_warrior": {
+    "path": "assets/icons/spider_warrior.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "smallmeat": {
@@ -1547,6 +1515,10 @@
     "path": "assets/icons/trunk_winter.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "purplegem": {
+    "path": "assets/icons/purplegem.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "robin": {
     "path": "assets/icons/robin.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1565,6 +1537,10 @@
   },
   "umbrella": {
     "path": "assets/icons/umbrella.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "pickaxe_lunarplant": {
+    "path": "assets/icons/pickaxe_lunarplant.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "shadowheart_infused": {
@@ -1613,6 +1589,10 @@
   },
   "shieldofterror": {
     "path": "assets/icons/shieldofterror.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "pepper": {
+    "path": "assets/icons/pepper.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "quagmire_tomato": {
@@ -1675,6 +1655,14 @@
     "path": "assets/icons/slurtle_shellpieces.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "phlegm": {
+    "path": "assets/icons/phlegm.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "pickaxe": {
+    "path": "assets/icons/pickaxe.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "trunk_summer": {
     "path": "assets/icons/trunk_summer.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1727,72 +1715,28 @@
     "path": "assets/icons/scrap_monoclehat.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "watermelon": {
-    "path": "assets/icons/watermelon.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_cold": {
-    "path": "assets/icons/wx78module_cold.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "yellowamulet": {
-    "path": "assets/icons/yellowamulet.png",
+  "walrushat": {
+    "path": "assets/icons/walrushat.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "waterplant_planter": {
     "path": "assets/icons/waterplant_planter.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
-  "wx78module_bee": {
-    "path": "assets/icons/wx78module_bee.png",
+  "wall_stone_item": {
+    "path": "assets/icons/wall_stone_item.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
-  "wx78module_maxhealth": {
-    "path": "assets/icons/wx78module_maxhealth.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_movespeed2": {
-    "path": "assets/icons/wx78module_movespeed2.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "yellowstaff": {
-    "path": "assets/icons/yellowstaff.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_heat": {
-    "path": "assets/icons/wx78module_heat.png",
+  "yellowamulet": {
+    "path": "assets/icons/yellowamulet.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "wx78module_maxhunger": {
     "path": "assets/icons/wx78module_maxhunger.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
-  "wx78_moduleremover": {
-    "path": "assets/icons/wx78_moduleremover.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "waxpaper": {
-    "path": "assets/icons/waxpaper.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_taser": {
-    "path": "assets/icons/wx78module_taser.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_movespeed": {
-    "path": "assets/icons/wx78module_movespeed.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "woodcarvedhat": {
-    "path": "assets/icons/woodcarvedhat.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wormlight": {
-    "path": "assets/icons/wormlight.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78_shadowdrone_debuffer": {
-    "path": "assets/icons/wx78_shadowdrone_debuffer.png",
+  "wx78module_movespeed2": {
+    "path": "assets/icons/wx78module_movespeed2.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "watermelonhat": {
@@ -1803,12 +1747,84 @@
     "path": "assets/icons/wormlight_lesser.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
-  "wx78module_maxsanity1": {
-    "path": "assets/icons/wx78module_maxsanity1.png",
+  "watermelon": {
+    "path": "assets/icons/watermelon.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_cold": {
+    "path": "assets/icons/wx78module_cold.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_taser": {
+    "path": "assets/icons/wx78module_taser.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "woodcarvedhat": {
+    "path": "assets/icons/woodcarvedhat.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wormlight": {
+    "path": "assets/icons/wormlight.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "wx78module_maxhealth2": {
     "path": "assets/icons/wx78module_maxhealth2.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_maxhunger1": {
+    "path": "assets/icons/wx78module_maxhunger1.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_nightvision": {
+    "path": "assets/icons/wx78module_nightvision.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "yellowgem": {
+    "path": "assets/icons/yellowgem.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78_shadowdrone_debuffer": {
+    "path": "assets/icons/wx78_shadowdrone_debuffer.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_bee": {
+    "path": "assets/icons/wx78module_bee.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wetgoop": {
+    "path": "assets/icons/wetgoop.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "yellowstaff": {
+    "path": "assets/icons/yellowstaff.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_maxhealth": {
+    "path": "assets/icons/wx78module_maxhealth.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_heat": {
+    "path": "assets/icons/wx78module_heat.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78_moduleremover": {
+    "path": "assets/icons/wx78_moduleremover.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "waxpaper": {
+    "path": "assets/icons/waxpaper.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "walrus_tusk": {
+    "path": "assets/icons/walrus_tusk.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_movespeed": {
+    "path": "assets/icons/wx78module_movespeed.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wx78module_maxsanity1": {
+    "path": "assets/icons/wx78module_maxsanity1.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "waxwelljournal": {
@@ -1817,22 +1833,6 @@
   },
   "wx78module_light2": {
     "path": "assets/icons/wx78module_light2.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "yellowgem": {
-    "path": "assets/icons/yellowgem.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_maxhunger1": {
-    "path": "assets/icons/wx78module_maxhunger1.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wetgoop": {
-    "path": "assets/icons/wetgoop.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wx78module_nightvision": {
-    "path": "assets/icons/wx78module_nightvision.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "winona_battery_high": {
@@ -2019,6 +2019,22 @@
     "path": "assets/icons/sb_shark.png",
     "source": "DST images.zip/images/scrapbook_icons3.tex"
   },
+  "bearger_plush2hm": {
+    "path": "assets/icons/bearger_plush2hm.png",
+    "source": "content/images/inventoryimages/bearger_plush2hm.tex"
+  },
+  "bernie_bearger2hm": {
+    "path": "assets/icons/bernie_bearger2hm.png",
+    "source": "content/images/inventoryimages/bernie_bearger2hm.tex"
+  },
+  "bernie_bearger2hm_dead": {
+    "path": "assets/icons/bernie_bearger2hm_dead.png",
+    "source": "content/images/inventoryimages/bernie_bearger2hm_dead.tex"
+  },
+  "blue_cap_dryplants2hm": {
+    "path": "assets/icons/blue_cap_dryplants2hm.png",
+    "source": "content/images/inventoryimages/blue_cap_dryplants2hm.tex"
+  },
   "bootleg2hm": {
     "path": "assets/icons/bootleg2hm.png",
     "source": "content/images/inventoryimages/bootleg2hm.tex"
@@ -2039,37 +2055,113 @@
     "path": "assets/icons/carrotcake2hm.png",
     "source": "content/images/inventoryimages/carrotcake2hm.tex"
   },
+  "carrot_dryplants2hm": {
+    "path": "assets/icons/carrot_dryplants2hm.png",
+    "source": "content/images/inventoryimages/carrot_dryplants2hm.tex"
+  },
+  "corn_dryplants2hm": {
+    "path": "assets/icons/corn_dryplants2hm.png",
+    "source": "content/images/inventoryimages/corn_dryplants2hm.tex"
+  },
   "crabking_kit2hm": {
     "path": "assets/icons/crabking_kit2hm.png",
     "source": "content/images/inventoryimages/crabking_kit2hm.tex"
   },
-  "nightberry_fuelweaver2hm": {
-    "path": "assets/icons/nightberry_fuelweaver2hm.png",
-    "source": "content/images/inventoryimages/nightberry_fuelweaver2hm.tex"
+  "devil_heart2hm": {
+    "path": "assets/icons/devil_heart2hm.png",
+    "source": "content/images/inventoryimages/devil_heart2hm.tex"
+  },
+  "driedveggiemeatpie2hm": {
+    "path": "assets/icons/driedveggiemeatpie2hm.png",
+    "source": "content/images/inventoryimages/driedveggiemeatpie2hm.tex"
+  },
+  "driedveggieporridge2hm": {
+    "path": "assets/icons/driedveggieporridge2hm.png",
+    "source": "content/images/inventoryimages/driedveggieporridge2hm.tex"
+  },
+  "eggplant_dryplants2hm": {
+    "path": "assets/icons/eggplant_dryplants2hm.png",
+    "source": "content/images/inventoryimages/eggplant_dryplants2hm.tex"
+  },
+  "freezedried2hm": {
+    "path": "assets/icons/freezedried2hm.png",
+    "source": "content/images/inventoryimages/freezedried2hm.tex"
   },
   "frostcore2hm": {
     "path": "assets/icons/frostcore2hm.png",
     "source": "content/images/inventoryimages/frostcore2hm.tex"
   },
+  "green_cap_dryplants2hm": {
+    "path": "assets/icons/green_cap_dryplants2hm.png",
+    "source": "content/images/inventoryimages/green_cap_dryplants2hm.tex"
+  },
+  "honeyjerky2hm": {
+    "path": "assets/icons/honeyjerky2hm.png",
+    "source": "content/images/inventoryimages/honeyjerky2hm.tex"
+  },
+  "minotaurhorn_shadow2hm": {
+    "path": "assets/icons/minotaurhorn_shadow2hm.png",
+    "source": "content/images/inventoryimages/minotaurhorn_shadow2hm.tex"
+  },
+  "moon_cap_dryplants2hm": {
+    "path": "assets/icons/moon_cap_dryplants2hm.png",
+    "source": "content/images/inventoryimages/moon_cap_dryplants2hm.tex"
+  },
+  "nightberry_fuelweaver2hm": {
+    "path": "assets/icons/nightberry_fuelweaver2hm.png",
+    "source": "content/images/inventoryimages/nightberry_fuelweaver2hm.tex"
+  },
   "onion_celestial2hm": {
     "path": "assets/icons/onion_celestial2hm.png",
     "source": "content/images/inventoryimages/onion_celestial2hm.tex"
+  },
+  "pepper_dryplants2hm": {
+    "path": "assets/icons/pepper_dryplants2hm.png",
+    "source": "content/images/inventoryimages/pepper_dryplants2hm.tex"
+  },
+  "plantmeat_dried2hm": {
+    "path": "assets/icons/plantmeat_dried2hm.png",
+    "source": "content/images/inventoryimages/plantmeat_dried2hm.tex"
   },
   "pocketwatch_heal2hm": {
     "path": "assets/icons/pocketwatch_heal2hm.png",
     "source": "content/images/inventoryimages/pocketwatch_heal2hm.tex"
   },
+  "pumpkin_dryplants2hm": {
+    "path": "assets/icons/pumpkin_dryplants2hm.png",
+    "source": "content/images/inventoryimages/pumpkin_dryplants2hm.tex"
+  },
+  "red_cap_dryplants2hm": {
+    "path": "assets/icons/red_cap_dryplants2hm.png",
+    "source": "content/images/inventoryimages/red_cap_dryplants2hm.tex"
+  },
   "smallcandy2hm": {
     "path": "assets/icons/smallcandy2hm.png",
     "source": "content/images/inventoryimages/smallcandy2hm.tex"
+  },
+  "smallplantmeat2hm": {
+    "path": "assets/icons/smallplantmeat2hm.png",
+    "source": "content/images/inventoryimages/smallplantmeat2hm.tex"
+  },
+  "smallplantmeat_cooked2hm": {
+    "path": "assets/icons/smallplantmeat_cooked2hm.png",
+    "source": "content/images/inventoryimages/smallplantmeat_cooked2hm.tex"
+  },
+  "smallplantmeat_dried2hm": {
+    "path": "assets/icons/smallplantmeat_dried2hm.png",
+    "source": "content/images/inventoryimages/smallplantmeat_dried2hm.tex"
   },
   "sword_vortex2hm": {
     "path": "assets/icons/sword_vortex2hm.png",
     "source": "content/images/inventoryimages/sword_vortex2hm.tex"
   },
-  "tropicalbouillabaisse": {
-    "path": "assets/icons/tropicalbouillabaisse.png",
-    "source": "content/images/inventoryimages/tropicalbouillabaisse.tex"
+  "sword_vortex_demonking2hm": {
+    "path": "assets/icons/sword_vortex_demonking2hm.png",
+    "source": "content/images/inventoryimages/sword_vortex_demonking2hm.tex"
+  },
+  "sword_vortex_meowmere2hm": {
+    "path": "assets/icons/sword_vortex_meowmere2hm.png",
+    "source": "content/images/inventoryimages/sword_vortex_meowmere2hm.tex"
   },
   "tropicalbouillabaisse2hm": {
     "path": "assets/icons/tropicalbouillabaisse2hm.png",

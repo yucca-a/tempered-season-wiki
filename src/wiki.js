@@ -28,7 +28,7 @@
  const articleTitle=document.body.dataset.articleTitle;
  if(articleTitle){
   const pageFile=location.pathname.split('/').pop()||'';
-  const relHref=wikiId==='um-beta'?'um-beta/'+pageFile:pageFile;
+  const relHref=wikiId==='um-beta'?'um-beta/'+pageFile:wikiId==='black-death'?'black-death/'+pageFile:pageFile;
   const recent=read('dst-wiki-recent',[]);
   const next=[{href:relHref,title:articleTitle,wiki:wikiId},...(Array.isArray(recent)?recent.filter(r=>r.href!==relHref):[])].slice(0,8);
   save('dst-wiki-recent',next);

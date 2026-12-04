@@ -1,9 +1,9 @@
 {
-  "articles": 367,
+  "articles": 368,
   "configs": 461,
-  "choices": 3400,
+  "choices": 3401,
   "targetedRefresh": {
-    "version": "2.8.15.1.52",
+    "version": "2.8.15.1.53",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -115,15 +115,15 @@
     "2.8.14.98.6": 1
   },
   "groups": 19,
-  "images": 528,
+  "images": 551,
   "itemAudit": {
-    "version": "2.8.15.1.52",
+    "version": "2.8.15.1.53",
     "articles": 65,
     "items": 63,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.52",
+    "version": "2.8.15.1.53",
     "articles": 67,
     "characters": 25,
     "buildings": 22,
@@ -131,7 +131,7 @@
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.52",
+    "version": "2.8.15.1.53",
     "articles": 56,
     "food": 23,
     "creatures": 33,

@@ -1243,6 +1243,14 @@ dialog::backdrop {
  background: rgba(56, 189, 248, 0.16);
  color: #38bdf8;
 }
+.result-wiki-pill[data-wiki-tag="black-death"] {
+ background: rgba(77, 124, 15, 0.1);
+ color: #4d7c0f;
+}
+:root[data-theme="dark"] .result-wiki-pill[data-wiki-tag="black-death"] {
+ background: rgba(163, 230, 53, 0.16);
+ color: #a3e635;
+}
 .result-kind-pill {
  background: var(--surface);
  color: var(--text-secondary);

@@ -3,6 +3,7 @@ import path from 'node:path';
 import {createUI} from '../ui.mjs';
 import {canonicalText,localizedName} from '../terminology.mjs';
 import {buildPortal} from '../portal.mjs';
+import {buildBlackDeath} from '../black-death/build.mjs';
 import {betaTopics,betaSubtopic} from '../topics.mjs';
 import {articles,auditedVersion,auditedCnVersion} from './articles.mjs';
 import {configName,groupName,techName,extraNames} from './labels.mjs';
@@ -192,6 +193,7 @@ export async function buildHub(out,tempered,icon,temperedIndex){
  for(const file of await fs.readdir(dir,{withFileTypes:true})){
   if(file.isFile()&&file.name.endsWith('.html'))await fs.unlink(path.join(dir,file.name));
  }
+ const bd = await buildBlackDeath(out, icon);
  await buildPortal(out,[
   {id:'tempered',name:'淬炼之季',href:'tempered-home.html',cover:'assets/workshop-cover.png',version:'v'+tempered.version,
    summary:'暗影世界、战斗险境与角色改动。',source:'about.html',
@@ -199,6 +201,7 @@ export async function buildHub(out,tempered,icon,temperedIndex){
   {id:'beta',name:'永不妥协测试版',href:'um-beta/index.html',cover:artwork.cover.path,version:'Public Beta · v'+betaVersion,
    summary:'测试版角色、宝石学、季节、首领与全配方。',source:'um-beta/sources.html',
    links:[['um-beta/directory.html','分类索引'],['um-beta/configs.html','配置大全'],['um-beta/recipes.html','制作与兑换']]},
+  bd.portalCard,
  ],icon);
 
  const meta={version:betaVersion,workshop};
@@ -311,6 +314,7 @@ export async function buildHub(out,tempered,icon,temperedIndex){
  const globalIndex=[
   ...temperedIndex.map(a=>({...a,wiki:'tempered'})),
   ...[...jumps,...index].map(a=>({...a,wiki:'um-beta',href:'um-beta/'+a.href,image:a.image?.slice(3)})),
+  ...bd.globalIndex,
  ];
  await fs.writeFile(path.join(out,'global-search-index.js'),`window.WIKI_GLOBAL_INDEX=${JSON.stringify(globalIndex).replaceAll('<','\\u003c')};\n`);
  await fs.writeFile(path.join(dir,'search-index.js'),`window.WIKI_INDEX=${JSON.stringify(index).replaceAll('<','\\u003c')};\n`);

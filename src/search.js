@@ -452,7 +452,7 @@
  const branch=dialog.querySelector('#search-wiki');
  const kinds=[...dialog.querySelectorAll('[data-kind]')];
  const indexUrl=new URL(dialog.dataset.index,location.href);
- const wikiNames={tempered:'淬炼之季','um-beta':'永不妥协测试版'};
+ const wikiNames={tempered:'淬炼之季','um-beta':'永不妥协测试版','black-death':'黑死病'};
  const kindNames={article:'词条',config:'配置',recipe:'配方',item:'新增物品',entity:'实体图鉴',materials:'材料改动'};
  const escape=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const escapeRegex=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

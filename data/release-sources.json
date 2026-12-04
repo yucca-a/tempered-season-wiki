@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.52",
-  "checkedAt": "2026-12-02",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.52 source. Each article retains its own review version.",
+  "version": "2.8.15.1.53",
+  "checkedAt": "2026-12-04",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.53 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -1751,8 +1751,8 @@
       "bytes": 11611
     },
     "content/common/monster_nightvision.lua": {
-      "sha256": "2f87c6b762d908c7b2471367b58d0a57733214d300799ffbd4b9ec8b12d65512",
-      "bytes": 12439
+      "sha256": "6191b2e338963747f97ff27fe71b3549dea93ec273c55cf6ec1f804343e4eb11",
+      "bytes": 12490
     },
     "content/common/patch.lua": {
       "sha256": "8f50f2b6611b397d0ffb5a79fe9d01979551dc986ce8976845611b7d3efbe2bb",
@@ -1987,8 +1987,8 @@
       "bytes": 17636
     },
     "content/modinfo.lua": {
-      "sha256": "55f0b8ac29b222b645d400b42482f6ffda040bcab2349f127eab988c2c0fd4da",
-      "bytes": 160156
+      "sha256": "99c4d10ac3b25de5d0b99c1eb4f7576bda43ba59e90c11c73df85239ced50a23",
+      "bytes": 169891
     },
     "content/modmain.lua": {
       "sha256": "bf610085417aeceebe1247ab017dd59eb1eb66bdf13a7eac17cab56105aba497",

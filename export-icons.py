@@ -248,7 +248,42 @@ for plant in dry_plants:
     art=dry_overrides.get(plant,plant)
     if plant in localized_by_prefab and art in manifest:
         labels[localized_by_prefab[plant]+'干']=art
-labels.update({'霜冻核心':'frostcore2hm','寒霜之祠':'frostshrine2hm','灵魂瓶':'bottle_soul','涡流':'sword_vortex2hm','裂开的不老表':'pocketwatch_heal2hm','永恒-出逃腿靴':'bootleg2hm','小糖豆':'smallcandy2hm','猪鼻胡萝卜蛋糕':'carrotcake2hm','四季鱼汤':'tropicalbouillabaisse2hm','哀悼之穴':'tomb_repair','眼球炮塔':'eyeturret_item','沃特':'wurt'})
+labels.update({
+    '霜冻核心': 'frostcore2hm',
+    '寒霜之祠': 'frostshrine2hm',
+    '灵魂瓶': 'bottle_soul',
+    '涡流': 'sword_vortex2hm',
+    '彩虹喵之刃': 'sword_vortex_meowmere2hm',
+    '破灭魔王剑': 'sword_vortex_demonking2hm',
+    '裂开的不老表': 'pocketwatch_heal2hm',
+    '永恒-出逃腿靴': 'bootleg2hm',
+    '小糖豆': 'smallcandy2hm',
+    '猪鼻胡萝卜蛋糕': 'carrotcake2hm',
+    '四季鱼汤': 'tropicalbouillabaisse2hm',
+    '哀悼之穴': 'tomb_repair',
+    '眼球炮塔': 'eyeturret_item',
+    '沃特': 'wurt',
+    '蜜渍肉干': 'honeyjerky2hm',
+    '菜干杂烩粥': 'driedveggieporridge2hm',
+    '梅干菜肉馅饼': 'driedveggiemeatpie2hm',
+    '大叶肉干': 'plantmeat_dried2hm',
+    '大叶肉干与小叶肉': 'plantmeat_dried2hm',
+    '小叶肉': 'smallplantmeat2hm',
+    '熟小叶肉': 'smallplantmeat_cooked2hm',
+    '小叶肉干': 'smallplantmeat_dried2hm',
+    '冻干': 'freezedried2hm',
+    '熊獾玩偶': 'bearger_plush2hm',
+    '暗影犀牛角': 'minotaurhorn_shadow2hm',
+    '南瓜干': 'pumpkin_dryplants2hm',
+    '茄子干': 'eggplant_dryplants2hm',
+    '辣椒干': 'pepper_dryplants2hm',
+    '玉米干': 'corn_dryplants2hm',
+    '胡萝卜干': 'carrot_dryplants2hm',
+    '蓝蘑菇干': 'blue_cap_dryplants2hm',
+    '红蘑菇干': 'red_cap_dryplants2hm',
+    '绿蘑菇干': 'green_cap_dryplants2hm',
+    '月亮蘑菇干': 'moon_cap_dryplants2hm',
+})
 labels.update(aliases)
 labels.update({'恐惧-警告表':'pocketwatch_weapon','织影夜莓':'devil_heart2hm','天体洋葱':'onion_celestial2hm','防滑·出逃腿靴':'bootleg_2hm','永恒·出逃腿靴':'bootleg2hm','薇诺娜的器械箱':'winona_toolbox2hm'})
 for label, name in {'闪电蓝莓': 'zaspberry', '暗影蓝莓': 'viperfruit', '薇格弗德': 'wathgrithr', '薇希': 'wixie', '沃托姆': 'wathom', '黄油蝴蝶': 'um_buttery_fly'}.items():

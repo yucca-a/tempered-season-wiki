@@ -37,6 +37,7 @@ const notFound=`<!doctype html>
    <a href="/tempered.html#encyclopedia">淬炼之季全部词条</a>
    <a href="/settings.html">淬炼之季配置大全</a>
    <a href="/um-beta/index.html">永不妥协测试版</a>
+   <a href="/black-death/index.html">黑死病</a>
   </nav>
  </main>
 </body>

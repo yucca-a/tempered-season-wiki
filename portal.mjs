@@ -27,7 +27,7 @@ export async function buildPortal(out,libraries,icon){
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <meta name="color-scheme" content="light dark">
- <meta name="description" content="淬炼之季与永不妥协测试版的中文 Wiki 入口。">
+ <meta name="description" content="淬炼之季、永不妥协测试版与黑死病的中文 Wiki 入口。">
  <title>饥荒联机版模组 Wiki</title>
  <link rel="icon" type="image/svg+xml" href="assets/wiki-favicon.svg">
  <link rel="stylesheet" href="${wikiStylesFilename}">
@@ -43,10 +43,10 @@ export async function buildPortal(out,libraries,icon){
    <a class="hub-brand" href="index.html" aria-label="模组 Wiki 总览">
     <span class="hub-brand-mark">${icon('book',20)}</span><span><strong>模组 Wiki</strong><small>饥荒联机版</small></span>
    </a>
-   <div class="search-box hub-search" role="search" aria-label="搜索两套 Wiki">
-    ${icon('search',16)}<label class="sr-only" for="header-search">搜索两个 Wiki</label>
+   <div class="search-box hub-search" role="search" aria-label="搜索全部 Wiki">
+    ${icon('search',16)}<label class="sr-only" for="header-search">搜索全部 Wiki</label>
     <input id="header-search" type="search" placeholder="搜索词条、物品、配方或配置…" autocomplete="off">
-    <button type="button" data-search aria-label="搜索两个 Wiki" title="打开全站搜索 (Ctrl+K)"><kbd>Ctrl K</kbd><span class="hub-search-text">搜索</span></button>
+    <button type="button" data-search aria-label="搜索全部 Wiki" title="打开全站搜索 (Ctrl+K)"><kbd>Ctrl K</kbd><span class="hub-search-text">搜索</span></button>
    </div>
    <button type="button" class="hub-theme" data-hub-theme aria-label="切换到深色模式" title="切换主题">${moon}${sun}</button>
   </div>

@@ -297,8 +297,10 @@
 }
 .hub-recent-wiki[data-wiki-tag="tempered"] { color: #4338ca; }
 .hub-recent-wiki[data-wiki-tag="um-beta"] { color: #0e7490; }
+.hub-recent-wiki[data-wiki-tag="black-death"] { color: #4d7c0f; }
 :root[data-theme="dark"] .hub-recent-wiki[data-wiki-tag="tempered"] { color: #a5b4fc; }
 :root[data-theme="dark"] .hub-recent-wiki[data-wiki-tag="um-beta"] { color: #38bdf8; }
+:root[data-theme="dark"] .hub-recent-wiki[data-wiki-tag="black-death"] { color: #a3e635; }
 .hub-recent-item strong { font-weight: 600; color: var(--text); }
 
 .hub-footer {
