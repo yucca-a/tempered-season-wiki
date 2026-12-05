@@ -80,6 +80,7 @@ const newTemperedItems=new Set([
  'winona-toolbox','winona-electrical-upgrades','walter-moonglass-rounds','dried-berries',
  'bearger-plush','freeze-dried-food','dried-veggie-porridge',
  'leafy-meat-dried','honey-jerky','dried-veggie-meat-pie',
+ 'winged-backpack','fried-yogurt','fruit-bowl',
 ]);
 const temperedOverrides={
  'frostjaw':'creatures','containers':'mechanics','luck-adjustment':'mechanics','quick-transfer-hunger':'mechanics',
@@ -130,9 +131,9 @@ const creatureMechanics=new Set([
  'creature-elites','creature-walls','creature-boss-truce','creature-combat-calm',
  'creature-moving-attack','creature-flying','creature-poor-armor',
 ]);
-const newEquipment=new Set(['eternal-boots','anti-slip-boots','vortex-sword','dread-alarming-clock']);
+const newEquipment=new Set(['eternal-boots','anti-slip-boots','vortex-sword','dread-alarming-clock','winged-backpack']);
 const newBuildings=new Set(['frost-shrine','mourning-tomb','winona-electrical-upgrades']);
-const newFood=new Set(['celestial-onion','small-candy','carrot-cake','four-season-fish-soup','dried-vegetables','shadowweaver-nightberry','dried-berries','devil-fruit','freeze-dried-food','dried-veggie-porridge','leafy-meat-dried','honey-jerky','dried-veggie-meat-pie']);
+const newFood=new Set(['celestial-onion','small-candy','carrot-cake','four-season-fish-soup','dried-vegetables','shadowweaver-nightberry','dried-berries','devil-fruit','freeze-dried-food','dried-veggie-porridge','leafy-meat-dried','honey-jerky','dried-veggie-meat-pie','fried-yogurt','fruit-bowl']);
 
 export function temperedTopic(article){
  if(newTemperedItems.has(article.id)||article.id==='devil-fruit')return 'new-items';

@@ -1,9 +1,9 @@
 {
-  "articles": 368,
-  "configs": 461,
-  "choices": 3401,
+  "articles": 377,
+  "configs": 462,
+  "choices": 3404,
   "targetedRefresh": {
-    "version": "2.8.15.1.53",
+    "version": "2.8.15.1.60",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -98,32 +98,39 @@
       "honey-jerky",
       "dried-veggie-meat-pie",
       "vortex-sword",
-      "alchemy-engine"
+      "alchemy-engine",
+      "zenith-world",
+      "winged-backpack",
+      "fried-yogurt",
+      "fruit-bowl",
+      "night-vision",
+      "horn-enchant"
     ],
-    "count": 94
+    "count": 100
   },
   "sourceAuditVersions": {
     "2.8.15.0.34": 21,
     "2.8.15.1.26": 1,
-    "2.8.15.0.23": 20,
-    "2.8.15.0.25": 17,
-    "2.8.14.97.4": 124,
-    "2.8.15.1.45": 15,
-    "2.8.15.1.52": 13,
+    "2.8.15.0.23": 19,
+    "2.8.15.0.25": 16,
+    "2.8.15.1.60": 13,
+    "2.8.14.97.4": 122,
+    "2.8.15.1.45": 13,
+    "2.8.15.1.52": 10,
     "2.8.15.1.19": 3,
     "2.8.15.0.46": 4,
     "2.8.14.98.6": 1
   },
-  "groups": 19,
-  "images": 551,
+  "groups": 20,
+  "images": 556,
   "itemAudit": {
-    "version": "2.8.15.1.53",
-    "articles": 65,
-    "items": 63,
+    "version": "2.8.15.1.60",
+    "articles": 66,
+    "items": 64,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.53",
+    "version": "2.8.15.1.60",
     "articles": 67,
     "characters": 25,
     "buildings": 22,
@@ -131,13 +138,13 @@
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.53",
-    "articles": 56,
-    "food": 23,
+    "version": "2.8.15.1.60",
+    "articles": 58,
+    "food": 25,
     "creatures": 33,
     "missing": []
   },
-  "notedSettings": 461,
+  "notedSettings": 462,
   "implementationDifferences": [
     {
       "key": "Portable Crock Pot Multi",

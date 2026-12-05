@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.53",
-  "sourceHash": "99c4d10ac3b25de5d0b99c1eb4f7576bda43ba59e90c11c73df85239ced50a23",
-  "total": 461,
+  "version": "2.8.15.1.60",
+  "sourceHash": "079b6d5fda455ce8885b532b2dbf29f3abfebab04ac2c142419d9145da4df74e",
+  "total": 462,
   "configs": [
     {
       "key": "Language In Game",
@@ -68,7 +68,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 270
+          "line": 304
         }
       ]
     },
@@ -105,7 +105,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 275
+          "line": 309
         }
       ]
     },
@@ -267,7 +267,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 279
+          "line": 313
         }
       ]
     },
@@ -406,7 +406,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 279
+          "line": 313
         }
       ]
     },
@@ -442,7 +442,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 268
+          "line": 302
         }
       ]
     },
@@ -474,11 +474,11 @@
         },
         {
           "file": "content/init/assets.lua",
-          "line": 36
+          "line": 38
         },
         {
           "file": "content/init/assets.lua",
-          "line": 55
+          "line": 57
         }
       ]
     },
@@ -514,11 +514,11 @@
         },
         {
           "file": "content/modworldgenmain.lua",
-          "line": 11
+          "line": 12
         },
         {
           "file": "content/modworldgenmain.lua",
-          "line": 15
+          "line": 16
         }
       ]
     },
@@ -546,7 +546,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 509
+          "line": 578
         }
       ]
     },
@@ -583,7 +583,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 190
+          "line": 224
         }
       ]
     },
@@ -611,7 +611,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 499
+          "line": 568
         }
       ]
     },
@@ -639,7 +639,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 501
+          "line": 570
         },
         {
           "file": "content/ray/beye_actions.lua",
@@ -963,7 +963,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 504
+          "line": 573
         }
       ]
     },
@@ -991,7 +991,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 506
+          "line": 575
         }
       ]
     },
@@ -1024,6 +1024,74 @@
       ]
     },
     {
+      "key": "zenith_world",
+      "label": "天顶世界总开关",
+      "description": "独立难度，默认关闭。新建带洞穴的世界时生成全新的洞穴路线，选角后从洞穴出生区的绚丽之门旁开始。与其他设置冲突时优先采用天顶世界。",
+      "default": false,
+      "options": [
+        {
+          "label": "关闭",
+          "description": "",
+          "value": false
+        },
+        {
+          "label": "开启",
+          "description": "",
+          "value": true
+        }
+      ],
+      "mode": "通用设置",
+      "group": "天顶世界",
+      "roleParent": null,
+      "line": 370,
+      "references": [
+        {
+          "file": "content/modmain.lua",
+          "line": 351
+        },
+        {
+          "file": "content/modworldgenmain.lua",
+          "line": 11
+        },
+        {
+          "file": "content/tech/cave_entrance.lua",
+          "line": 5
+        },
+        {
+          "file": "content/weather/rain.lua",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "key": "zenith_ocean_waves",
+      "label": "天顶地表海浪",
+      "description": "天顶世界地表生成洋流海浪。",
+      "default": true,
+      "options": [
+        {
+          "label": "关闭",
+          "description": "",
+          "value": false
+        },
+        {
+          "label": "开启",
+          "description": "",
+          "value": true
+        }
+      ],
+      "mode": "通用设置",
+      "group": "天顶世界",
+      "roleParent": null,
+      "line": 374,
+      "references": [
+        {
+          "file": "content/common/zenith_ocean_waves.lua",
+          "line": 2
+        }
+      ]
+    },
+    {
       "key": "Random Sized",
       "label": "随机生物大小",
       "description": "如生活调味料一般改变方方面面",
@@ -1043,7 +1111,7 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 370,
+      "line": 379,
       "references": [
         {
           "file": "content/easy_role/wx78_easy.lua",
@@ -1055,7 +1123,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 296
+          "line": 330
         }
       ]
     },
@@ -1079,7 +1147,7 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 373,
+      "line": 382,
       "references": [
         {
           "file": "content/common/common.lua",
@@ -1107,7 +1175,7 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 376,
+      "line": 385,
       "references": [
         {
           "file": "content/ray/suijishengwuapi.lua",
@@ -1135,11 +1203,11 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 381,
+      "line": 390,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 303
+          "line": 337
         }
       ]
     },
@@ -1163,11 +1231,11 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 385,
+      "line": 394,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 298
+          "line": 332
         },
         {
           "file": "content/ray/shengwudamiejve.lua",
@@ -1195,11 +1263,11 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 389,
+      "line": 398,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 301
+          "line": 335
         }
       ]
     },
@@ -1223,7 +1291,7 @@
       "mode": "Ray",
       "group": "Ray",
       "roleParent": null,
-      "line": 393,
+      "line": 402,
       "references": [
         {
           "file": "content/ray/yincangditu.lua",
@@ -1261,7 +1329,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 398,
+      "line": 407,
       "references": [
         {
           "file": "content/epic/antlion.lua",
@@ -1285,11 +1353,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 290
+          "line": 324
         },
         {
           "file": "content/modmain.lua",
-          "line": 408
+          "line": 471
         },
         {
           "file": "content/shadow_nerf.lua",
@@ -1351,7 +1419,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 408,
+      "line": 417,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1504,7 +1572,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 426,
+      "line": 435,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1607,7 +1675,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 429,
+      "line": 438,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1650,7 +1718,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 433,
+      "line": 442,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1678,7 +1746,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 446,
+      "line": 455,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1706,7 +1774,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 449,
+      "line": 458,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1779,7 +1847,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 452,
+      "line": 461,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1852,7 +1920,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 456,
+      "line": 465,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1880,7 +1948,7 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 460,
+      "line": 469,
       "references": [
         {
           "file": "content/shadowworld.lua",
@@ -1918,11 +1986,11 @@
       "mode": "暗影世界",
       "group": "暗影分身改动",
       "roleParent": null,
-      "line": 463,
+      "line": 472,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 292
+          "line": 326
         },
         {
           "file": "content/shadow_nerf.lua",
@@ -1950,7 +2018,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 480,
+      "line": 489,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -1983,7 +2051,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 482,
+      "line": 491,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2027,7 +2095,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 485,
+      "line": 494,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2055,7 +2123,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 487,
+      "line": 496,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2088,7 +2156,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 492,
+      "line": 501,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2121,7 +2189,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 495,
+      "line": 504,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2157,7 +2225,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 500,
+      "line": 509,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2189,7 +2257,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 504,
+      "line": 513,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -2222,7 +2290,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 506,
+      "line": 515,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2255,7 +2323,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 509,
+      "line": 518,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2287,7 +2355,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 519,
+      "line": 528,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2315,7 +2383,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 522,
+      "line": 531,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2343,11 +2411,11 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 523,
+      "line": 532,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3113
+          "line": 3118
         }
       ]
     },
@@ -2371,7 +2439,7 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 524,
+      "line": 533,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2379,14 +2447,14 @@
         },
         {
           "file": "content/init/assets.lua",
-          "line": 37
+          "line": 39
         }
       ]
     },
     {
       "key": "eyeturret",
       "label": "眼球炮塔加强",
-      "description": "仅友方炮塔;配方+2羊角；2000血/每秒回50；200基础电击，额外连锁4目标，每跳衰减20%；龙鳞升级隔离火焰，蘑菇皮免疫孢子云；秒杀妥测冰川座狼；保留双护盾；归零不掉落，休养5天满血恢复；拆解返还升级材料",
+      "description": "仅友方炮塔;配方+2羊角；2000血/每秒回50；150基础电击，额外连锁4目标，每跳衰减20%；龙鳞升级隔离火焰，蘑菇皮免疫孢子云；秒杀妥测冰川座狼；保留双护盾；受巨兽攻击闭眼休眠8分钟，期间免疫一切伤害；归零不掉落，休养5天满血恢复；拆解返还升级材料",
       "default": true,
       "options": [
         {
@@ -2403,11 +2471,11 @@
       "mode": "简单模式",
       "group": "建筑改动",
       "roleParent": null,
-      "line": 527,
+      "line": 536,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3162
+          "line": 3167
         }
       ]
     },
@@ -2436,7 +2504,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 531,
+      "line": 540,
       "references": [
         {
           "file": "content/easy_other/easy_mechanics.lua",
@@ -2534,7 +2602,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 535,
+      "line": 544,
       "references": [
         {
           "file": "content/easy_other/easy_mechanics.lua",
@@ -2566,7 +2634,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 539,
+      "line": 548,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -2599,7 +2667,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 541,
+      "line": 550,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -2644,7 +2712,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 545,
+      "line": 554,
       "references": [
         {
           "file": "content/easy_other/easy_mechanics.lua",
@@ -2676,7 +2744,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 547,
+      "line": 556,
       "references": [
         {
           "file": "content/easy_other/easy_mechanics.lua",
@@ -2704,7 +2772,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 549,
+      "line": 558,
       "references": [
         {
           "file": "content/easy_other/easy_mechanics.lua",
@@ -2732,7 +2800,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 551,
+      "line": 560,
       "references": [
         {
           "file": "content/easy_other/easy_mechanics.lua",
@@ -2760,7 +2828,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 553,
+      "line": 562,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -2788,11 +2856,11 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 554,
+      "line": 563,
       "references": [
         {
           "file": "content/common/um_compat_fixes.lua",
-          "line": 80
+          "line": 143
         },
         {
           "file": "content/easy_other/um_patch.lua",
@@ -2825,7 +2893,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 557,
+      "line": 566,
       "references": [
         {
           "file": "content/scripts/umperformance2hm.lua",
@@ -2853,7 +2921,7 @@
       "mode": "简单模式",
       "group": "机制改动",
       "roleParent": null,
-      "line": 568,
+      "line": 577,
       "references": [
         {
           "file": "content/common/hardmode.lua",
@@ -2881,7 +2949,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 571,
+      "line": 580,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -2909,7 +2977,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 573,
+      "line": 582,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -2942,7 +3010,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 576,
+      "line": 585,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -2970,7 +3038,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 580,
+      "line": 589,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3003,7 +3071,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 582,
+      "line": 591,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3031,7 +3099,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 586,
+      "line": 595,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3063,7 +3131,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 588,
+      "line": 597,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3095,7 +3163,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 590,
+      "line": 599,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3123,7 +3191,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 592,
+      "line": 601,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3151,7 +3219,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 594,
+      "line": 603,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3179,7 +3247,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 596,
+      "line": 605,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3207,7 +3275,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 598,
+      "line": 607,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3240,7 +3308,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 600,
+      "line": 609,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3268,7 +3336,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 607,
+      "line": 616,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3296,7 +3364,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 609,
+      "line": 618,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3324,7 +3392,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 611,
+      "line": 620,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3352,7 +3420,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 613,
+      "line": 622,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3380,7 +3448,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 616,
+      "line": 625,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3408,7 +3476,7 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 619,
+      "line": 628,
       "references": [
         {
           "file": "content/epic/daywalker2.lua",
@@ -3416,7 +3484,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 210
+          "line": 244
         }
       ]
     },
@@ -3440,11 +3508,11 @@
       "mode": "简单模式",
       "group": "装备改动",
       "roleParent": null,
-      "line": 622,
+      "line": 631,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 197
+          "line": 231
         }
       ]
     },
@@ -3468,7 +3536,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 625,
+      "line": 634,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3496,7 +3564,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 627,
+      "line": 636,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3524,7 +3592,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 629,
+      "line": 638,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3577,7 +3645,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 633,
+      "line": 642,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -3585,11 +3653,11 @@
         },
         {
           "file": "content/init/assets.lua",
-          "line": 40
+          "line": 42
         },
         {
           "file": "content/init/assets.lua",
-          "line": 55
+          "line": 57
         }
       ]
     },
@@ -3613,7 +3681,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 650,
+      "line": 659,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3641,7 +3709,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 652,
+      "line": 661,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3669,11 +3737,11 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 655,
+      "line": 664,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 199
+          "line": 233
         }
       ]
     },
@@ -3697,7 +3765,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 658,
+      "line": 667,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3725,7 +3793,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 661,
+      "line": 670,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3753,18 +3821,18 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 662,
+      "line": 671,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
-          "line": 1455
+          "line": 1475
         }
       ]
     },
     {
       "key": "Minotaurhorn Enchant",
       "label": "守卫者角附魔",
-      "description": "普通犀牛角可附魔步行手杖、懒人魔杖和妥协的查尔斯滑行手杖。暗影犀牛角强化远古装备后会变回普通角。",
+      "description": "普通犀牛角可附魔步行手杖、懒人魔杖和妥协的查尔斯滑行手杖（最多3级：1/2/3级行走3/2/1秒获10%/20%/30%移速，停步1/2/3秒衰减完）。暗影犀牛角强化远古装备后会变回普通角。",
       "default": true,
       "options": [
         {
@@ -3781,7 +3849,7 @@
       "mode": "简单模式",
       "group": "道具改动",
       "roleParent": null,
-      "line": 665,
+      "line": 674,
       "references": [
         {
           "file": "content/easy_other/easy_items.lua",
@@ -3809,7 +3877,7 @@
       "mode": "简单模式",
       "group": "生物改动",
       "roleParent": null,
-      "line": 669,
+      "line": 678,
       "references": [
         {
           "file": "content/easy_other/easy_living_things.lua",
@@ -3837,7 +3905,7 @@
       "mode": "简单模式",
       "group": "生物改动",
       "roleParent": null,
-      "line": 671,
+      "line": 680,
       "references": [
         {
           "file": "content/easy_other/easy_living_things.lua",
@@ -3865,7 +3933,7 @@
       "mode": "简单模式",
       "group": "生物改动",
       "roleParent": null,
-      "line": 673,
+      "line": 682,
       "references": [
         {
           "file": "content/easy_other/easy_living_things.lua",
@@ -3893,7 +3961,7 @@
       "mode": "简单模式",
       "group": "生物改动",
       "roleParent": null,
-      "line": 675,
+      "line": 684,
       "references": [
         {
           "file": "content/easy_other/easy_living_things.lua",
@@ -3921,7 +3989,7 @@
       "mode": "简单模式",
       "group": "生物改动",
       "roleParent": null,
-      "line": 676,
+      "line": 685,
       "references": [
         {
           "file": "content/food/plant.lua",
@@ -3949,11 +4017,11 @@
       "mode": "简单模式",
       "group": "新物品",
       "roleParent": null,
-      "line": 678,
+      "line": 687,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3166
+          "line": 3171
         }
       ]
     },
@@ -3977,7 +4045,7 @@
       "mode": "简单模式",
       "group": "新物品",
       "roleParent": null,
-      "line": 680,
+      "line": 689,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -4005,7 +4073,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 683,
+      "line": 692,
       "references": [
         {
           "file": "content/easy_role/winona_electrical.lua",
@@ -4021,7 +4089,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 212
+          "line": 246
         },
         {
           "file": "content/role/wolfgang.lua",
@@ -4141,7 +4209,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 684,
+      "line": 693,
       "references": [
         {
           "file": "content/easy_role/skilltree_common.lua",
@@ -4169,11 +4237,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 688,
+      "line": 697,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 221
+          "line": 255
         }
       ]
     },
@@ -4197,7 +4265,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 689,
+      "line": 698,
       "references": [
         {
           "file": "content/easy_role/wilson_easy.lua",
@@ -4225,7 +4293,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 690,
+      "line": 699,
       "references": [
         {
           "file": "content/easy_role/wilson_easy.lua",
@@ -4253,7 +4321,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 693,
+      "line": 702,
       "references": [
         {
           "file": "content/easy_role/skilltree_common.lua",
@@ -4336,7 +4404,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 696,
+      "line": 705,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -4487,7 +4555,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 698,
+      "line": 707,
       "references": [
         {
           "file": "content/easy_role/wilson_easy.lua",
@@ -4519,7 +4587,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 701,
+      "line": 710,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -4547,7 +4615,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wilson_easy",
-      "line": 703,
+      "line": 712,
       "references": [
         {
           "file": "content/easy_role/rightselfaction.lua",
@@ -4575,11 +4643,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 705,
+      "line": 714,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 222
+          "line": 256
         }
       ]
     },
@@ -4603,7 +4671,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "willow_easy",
-      "line": 706,
+      "line": 715,
       "references": [
         {
           "file": "content/easy_role/willow_easy.lua",
@@ -4611,7 +4679,7 @@
         },
         {
           "file": "content/easy_role/willow_easy.lua",
-          "line": 315
+          "line": 330
         }
       ]
     },
@@ -4680,15 +4748,15 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "willow_easy",
-      "line": 709,
+      "line": 718,
       "references": [
         {
           "file": "content/easy_role/willow_easy.lua",
-          "line": 206
+          "line": 221
         },
         {
           "file": "content/easy_role/willow_easy.lua",
-          "line": 208
+          "line": 223
         }
       ]
     },
@@ -4712,7 +4780,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "willow_easy",
-      "line": 734,
+      "line": 743,
       "references": [
         {
           "file": "content/easy_role/willow_easy.lua",
@@ -4740,11 +4808,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "willow_easy",
-      "line": 737,
+      "line": 746,
       "references": [
         {
           "file": "content/easy_role/willow_easy.lua",
-          "line": 390
+          "line": 405
         }
       ]
     },
@@ -4768,11 +4836,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "willow_easy",
-      "line": 740,
+      "line": 749,
       "references": [
         {
           "file": "content/easy_role/willow_easy.lua",
-          "line": 485
+          "line": 500
         }
       ]
     },
@@ -4796,11 +4864,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 743,
+      "line": 752,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 223
+          "line": 257
         }
       ]
     },
@@ -4824,7 +4892,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wolfgang_easy",
-      "line": 744,
+      "line": 753,
       "references": [
         {
           "file": "content/easy_role/wolfgang_easy.lua",
@@ -4852,7 +4920,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wolfgang_easy",
-      "line": 745,
+      "line": 754,
       "references": [
         {
           "file": "content/easy_role/wolfgang_easy.lua",
@@ -4929,7 +4997,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wolfgang_easy",
-      "line": 747,
+      "line": 756,
       "references": [
         {
           "file": "content/easy_role/wolfgang_easy.lua",
@@ -5007,7 +5075,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wolfgang_easy",
-      "line": 749,
+      "line": 758,
       "references": [
         {
           "file": "content/easy_role/wolfgang_easy.lua",
@@ -5035,11 +5103,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 752,
+      "line": 761,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 224
+          "line": 258
         }
       ]
     },
@@ -5063,7 +5131,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wendy_easy",
-      "line": 753,
+      "line": 762,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -5091,7 +5159,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wendy_easy",
-      "line": 755,
+      "line": 764,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -5119,7 +5187,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wendy_easy",
-      "line": 757,
+      "line": 766,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -5147,7 +5215,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wendy_easy",
-      "line": 759,
+      "line": 768,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -5175,7 +5243,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wendy_easy",
-      "line": 763,
+      "line": 772,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -5208,7 +5276,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wendy_easy",
-      "line": 767,
+      "line": 776,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -5219,7 +5287,7 @@
     {
       "key": "WX-78 Easy",
       "label": "WX-78 简单改动",
-      "description": "电路融合、拆解、齿轮成长、芯片箱和无人机。开启档跟随简单模式与角色增强。沿用存档会迁移原方案设置。",
+      "description": "电路融合、齿轮成长、芯片箱和无人机。开启档跟随简单模式与角色增强。沿用存档会迁移原方案设置。",
       "default": "inherit",
       "options": [
         {
@@ -5241,7 +5309,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 776,
+      "line": 785,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -5269,7 +5337,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "WX-78 Easy",
-      "line": 778,
+      "line": 787,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -5297,39 +5365,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "WX-78 Easy",
-      "line": 780,
+      "line": 789,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
           "line": 29
-        }
-      ]
-    },
-    {
-      "key": "WX-78 Circuit Salvage",
-      "label": "WX-78 拆解电路回收生物数据",
-      "description": "用电路提取器拆解未安装芯片，按配方、等级和剩余耐久回收生物数据。",
-      "default": true,
-      "options": [
-        {
-          "label": "禁用",
-          "description": "",
-          "value": false
-        },
-        {
-          "label": "启用",
-          "description": "",
-          "value": true
-        }
-      ],
-      "mode": "简单模式",
-      "group": "角色改动",
-      "roleParent": "WX-78 Easy",
-      "line": 782,
-      "references": [
-        {
-          "file": "content/scripts/wx78config2hm.lua",
-          "line": 31
         }
       ]
     },
@@ -5353,7 +5393,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "WX-78 Easy",
-      "line": 784,
+      "line": 791,
       "references": [
         {
           "file": "content/easy_role/wx78_easy.lua",
@@ -5381,7 +5421,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "WX-78 Easy",
-      "line": 786,
+      "line": 793,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -5409,7 +5449,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "WX-78 Easy",
-      "line": 789,
+      "line": 796,
       "references": [
         {
           "file": "content/easy_role/wx78_easy.lua",
@@ -5437,11 +5477,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 791,
+      "line": 798,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 225
+          "line": 259
         }
       ]
     },
@@ -5465,7 +5505,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 792,
+      "line": 799,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5493,7 +5533,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 794,
+      "line": 801,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5521,7 +5561,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 796,
+      "line": 803,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5549,7 +5589,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 798,
+      "line": 805,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5577,7 +5617,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 800,
+      "line": 807,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5605,7 +5645,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 802,
+      "line": 809,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5633,7 +5673,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 804,
+      "line": 811,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5661,7 +5701,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 806,
+      "line": 813,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5689,7 +5729,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wickerbottom_easy",
-      "line": 808,
+      "line": 815,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -5717,11 +5757,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 810,
+      "line": 817,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 226
+          "line": 260
         }
       ]
     },
@@ -5745,7 +5785,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "woodie_easy",
-      "line": 811,
+      "line": 818,
       "references": [
         {
           "file": "content/easy_role/woodie_easy.lua",
@@ -5773,7 +5813,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "woodie_easy",
-      "line": 812,
+      "line": 819,
       "references": [
         {
           "file": "content/easy_role/woodie_easy.lua",
@@ -5801,7 +5841,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "woodie_easy",
-      "line": 814,
+      "line": 821,
       "references": [
         {
           "file": "content/easy_role/woodie_easy.lua",
@@ -5837,7 +5877,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "woodie_easy",
-      "line": 816,
+      "line": 823,
       "references": [
         {
           "file": "content/easy_role/woodie_easy.lua",
@@ -5865,7 +5905,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "woodie_easy",
-      "line": 817,
+      "line": 824,
       "references": [
         {
           "file": "content/easy_role/woodie_easy.lua",
@@ -5893,7 +5933,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "woodie_easy",
-      "line": 819,
+      "line": 826,
       "references": [
         {
           "file": "content/ray/suijishengwuapi.lua",
@@ -5921,11 +5961,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 822,
+      "line": 829,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 227
+          "line": 261
         }
       ]
     },
@@ -5949,7 +5989,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wes_easy",
-      "line": 823,
+      "line": 830,
       "references": [
         {
           "file": "content/easy_role/wes_easy.lua",
@@ -5977,7 +6017,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wes_easy",
-      "line": 825,
+      "line": 832,
       "references": [
         {
           "file": "content/easy_role/wes_easy.lua",
@@ -6095,7 +6135,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wes_easy",
-      "line": 826,
+      "line": 833,
       "references": [
         {
           "file": "content/easy_role/wes_easy.lua",
@@ -6127,7 +6167,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wes_easy",
-      "line": 828,
+      "line": 835,
       "references": [
         {
           "file": "content/easy_role/wes_easy.lua",
@@ -6155,7 +6195,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wes_easy",
-      "line": 830,
+      "line": 837,
       "references": [
         {
           "file": "content/easy_role/wes_easy.lua",
@@ -6183,7 +6223,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wes_easy",
-      "line": 832,
+      "line": 839,
       "references": [
         {
           "file": "content/easy_role/wes_easy.lua",
@@ -6219,11 +6259,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 834,
+      "line": 841,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 228
+          "line": 262
         }
       ]
     },
@@ -6247,7 +6287,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 835,
+      "line": 842,
       "references": [
         {
           "file": "content/easy_role/waxwell_easy.lua",
@@ -6275,7 +6315,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 837,
+      "line": 844,
       "references": [
         {
           "file": "content/easy_role/waxwell_easy.lua",
@@ -6303,7 +6343,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 838,
+      "line": 845,
       "references": [
         {
           "file": "content/easy_role/waxwell_easy.lua",
@@ -6331,7 +6371,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 839,
+      "line": 846,
       "references": [
         {
           "file": "content/easy_role/waxwell_easy.lua",
@@ -6363,7 +6403,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 841,
+      "line": 848,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -6391,7 +6431,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 843,
+      "line": 850,
       "references": [
         {
           "file": "content/easy_role/waxwell_easy.lua",
@@ -6478,7 +6518,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "waxwell_easy",
-      "line": 845,
+      "line": 852,
       "references": [
         {
           "file": "content/easy_role/waxwell_easy.lua",
@@ -6510,11 +6550,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 847,
+      "line": 854,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 229
+          "line": 263
         }
       ]
     },
@@ -6538,7 +6578,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 848,
+      "line": 855,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -6566,7 +6606,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 850,
+      "line": 857,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -6649,7 +6689,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 851,
+      "line": 858,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -6677,7 +6717,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 854,
+      "line": 861,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -6705,7 +6745,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 856,
+      "line": 863,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -6733,7 +6773,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 858,
+      "line": 865,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -6761,11 +6801,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 860,
+      "line": 867,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 602
+          "line": 607
         },
         {
           "file": "content/role/wigfrid.lua",
@@ -6793,11 +6833,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 863,
+      "line": 870,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 627
+          "line": 632
         }
       ]
     },
@@ -6826,11 +6866,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 865,
+      "line": 872,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 848
+          "line": 853
         },
         {
           "file": "content/role/wigfrid.lua",
@@ -6858,7 +6898,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wigfrid_easy",
-      "line": 875,
+      "line": 882,
       "references": [
         {
           "file": "content/role/wigfrid.lua",
@@ -6886,11 +6926,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 876,
+      "line": 883,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 230
+          "line": 264
         }
       ]
     },
@@ -6914,7 +6954,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 877,
+      "line": 884,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -6942,7 +6982,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 879,
+      "line": 886,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -6990,7 +7030,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 881,
+      "line": 888,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -7022,7 +7062,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 883,
+      "line": 890,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -7060,7 +7100,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 885,
+      "line": 892,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -7088,7 +7128,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 894,
+      "line": 901,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -7116,7 +7156,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 900,
+      "line": 907,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -7144,7 +7184,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "webber_easy",
-      "line": 901,
+      "line": 908,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -7172,7 +7212,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 903,
+      "line": 910,
       "references": [
         {
           "file": "content/easy_role/winona_electrical.lua",
@@ -7188,7 +7228,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 231
+          "line": 265
         }
       ]
     },
@@ -7212,7 +7252,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 904,
+      "line": 911,
       "references": [
         {
           "file": "content/easy_role/winona_easy.lua",
@@ -7240,7 +7280,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 905,
+      "line": 912,
       "references": [
         {
           "file": "content/easy_role/winona_toolbox.lua",
@@ -7268,7 +7308,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 908,
+      "line": 915,
       "references": [
         {
           "file": "content/easy_role/winona_electrical.lua",
@@ -7296,7 +7336,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 911,
+      "line": 918,
       "references": [
         {
           "file": "content/easy_role/winona_electrical.lua",
@@ -7324,7 +7364,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 914,
+      "line": 921,
       "references": [
         {
           "file": "content/easy_role/winona_easy.lua",
@@ -7352,7 +7392,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 915,
+      "line": 922,
       "references": [
         {
           "file": "content/easy_role/winona_easy.lua",
@@ -7380,7 +7420,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 917,
+      "line": 924,
       "references": [
         {
           "file": "content/easy_role/winona_easy.lua",
@@ -7463,7 +7503,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "winona_easy",
-      "line": 919,
+      "line": 926,
       "references": [
         {
           "file": "content/easy_role/winona_easy.lua",
@@ -7495,11 +7535,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 921,
+      "line": 928,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 232
+          "line": 266
         }
       ]
     },
@@ -7523,7 +7563,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 922,
+      "line": 929,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7551,7 +7591,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 923,
+      "line": 930,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7579,7 +7619,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 925,
+      "line": 932,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7607,7 +7647,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 927,
+      "line": 934,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7635,7 +7675,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 929,
+      "line": 936,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7668,7 +7708,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 931,
+      "line": 938,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7815,7 +7855,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "warly_easy",
-      "line": 937,
+      "line": 944,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -7843,11 +7883,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 939,
+      "line": 946,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 236
+          "line": 270
         }
       ]
     },
@@ -7871,7 +7911,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 940,
+      "line": 947,
       "references": [
         {
           "file": "content/easy_role/walter_easy.lua",
@@ -7899,7 +7939,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 942,
+      "line": 949,
       "references": [
         {
           "file": "content/easy_role/walter_easy.lua",
@@ -7932,7 +7972,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 944,
+      "line": 951,
       "references": [
         {
           "file": "content/easy_role/walter_easy.lua",
@@ -8050,7 +8090,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 950,
+      "line": 957,
       "references": [
         {
           "file": "content/easy_role/walter_easy.lua",
@@ -8086,7 +8126,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 953,
+      "line": 960,
       "references": [
         {
           "file": "content/easy_role/walter_easy.lua",
@@ -8114,7 +8154,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 954,
+      "line": 961,
       "references": []
     },
     {
@@ -8137,7 +8177,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 956,
+      "line": 963,
       "references": []
     },
     {
@@ -8160,7 +8200,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 959,
+      "line": 966,
       "references": [
         {
           "file": "content/common/um_medal_walter.lua",
@@ -8192,11 +8232,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "walter_easy",
-      "line": 962,
+      "line": 969,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 237
+          "line": 271
         }
       ]
     },
@@ -8220,11 +8260,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 965,
+      "line": 972,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 233
+          "line": 267
         }
       ]
     },
@@ -8248,7 +8288,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wortox_easy",
-      "line": 966,
+      "line": 973,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -8276,7 +8316,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wortox_easy",
-      "line": 967,
+      "line": 974,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -8304,7 +8344,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wortox_easy",
-      "line": 969,
+      "line": 976,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -8332,7 +8372,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wortox_easy",
-      "line": 970,
+      "line": 977,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -8360,7 +8400,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wortox_easy",
-      "line": 971,
+      "line": 978,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -8388,7 +8428,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wortox_easy",
-      "line": 973,
+      "line": 980,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -8416,11 +8456,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 975,
+      "line": 982,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 234
+          "line": 268
         }
       ]
     },
@@ -8444,7 +8484,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 976,
+      "line": 983,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8472,7 +8512,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 978,
+      "line": 985,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8500,7 +8540,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 981,
+      "line": 988,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8528,7 +8568,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 984,
+      "line": 991,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8556,7 +8596,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 988,
+      "line": 995,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8584,7 +8624,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 991,
+      "line": 998,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8617,7 +8657,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 994,
+      "line": 1001,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8649,7 +8689,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 1004,
+      "line": 1011,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8677,7 +8717,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 1007,
+      "line": 1014,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8705,7 +8745,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 1011,
+      "line": 1018,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8733,7 +8773,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wormwood_easy",
-      "line": 1014,
+      "line": 1021,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -8761,11 +8801,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1018,
+      "line": 1025,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 235
+          "line": 269
         }
       ]
     },
@@ -8789,7 +8829,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1019,
+      "line": 1026,
       "references": [
         {
           "file": "content/role/wurt.lua",
@@ -8817,7 +8857,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1021,
+      "line": 1028,
       "references": [
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -8845,7 +8885,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1023,
+      "line": 1030,
       "references": [
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -8873,7 +8913,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1025,
+      "line": 1032,
       "references": [
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -8901,11 +8941,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1027,
+      "line": 1034,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 410
+          "line": 415
         },
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -8933,7 +8973,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1029,
+      "line": 1036,
       "references": [
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -8961,7 +9001,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wurt_easy",
-      "line": 1030,
+      "line": 1037,
       "references": [
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -8989,11 +9029,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1032,
+      "line": 1039,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 238
+          "line": 272
         }
       ]
     },
@@ -9017,7 +9057,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1033,
+      "line": 1040,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9049,7 +9089,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1034,
+      "line": 1041,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9077,7 +9117,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1035,
+      "line": 1042,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9105,7 +9145,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1037,
+      "line": 1044,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9133,7 +9173,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1040,
+      "line": 1047,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9161,7 +9201,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1043,
+      "line": 1050,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9189,11 +9229,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1045,
+      "line": 1052,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 240
+          "line": 274
         }
       ]
     },
@@ -9217,11 +9257,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1048,
+      "line": 1055,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 242
+          "line": 276
         }
       ]
     },
@@ -9245,7 +9285,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1052,
+      "line": 1059,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9278,7 +9318,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1053,
+      "line": 1060,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -9404,7 +9444,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1061,
+      "line": 1068,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9440,7 +9480,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1063,
+      "line": 1070,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -9468,7 +9508,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1065,
+      "line": 1072,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9501,7 +9541,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wanda_easy",
-      "line": 1066,
+      "line": 1073,
       "references": [
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -9533,11 +9573,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1070,
+      "line": 1077,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 243
+          "line": 277
         }
       ]
     },
@@ -9561,7 +9601,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wonkey_easy",
-      "line": 1071,
+      "line": 1078,
       "references": [
         {
           "file": "content/easy_role/wonkey_easy.lua",
@@ -9634,7 +9674,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wonkey_easy",
-      "line": 1073,
+      "line": 1080,
       "references": [
         {
           "file": "content/easy_role/wonkey_easy.lua",
@@ -9662,7 +9702,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wonkey_easy",
-      "line": 1097,
+      "line": 1104,
       "references": [
         {
           "file": "content/easy_role/wonkey_easy.lua",
@@ -9690,7 +9730,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wonkey_easy",
-      "line": 1098,
+      "line": 1105,
       "references": [
         {
           "file": "content/easy_role/wonkey_easy.lua",
@@ -9718,7 +9758,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wonkey_easy",
-      "line": 1099,
+      "line": 1106,
       "references": [
         {
           "file": "content/easy_role/wonkey_easy.lua",
@@ -9746,7 +9786,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "wonkey_easy",
-      "line": 1100,
+      "line": 1107,
       "references": [
         {
           "file": "content/easy_role/wonkey_easy.lua",
@@ -9774,11 +9814,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1102,
+      "line": 1109,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 244
+          "line": 278
         }
       ]
     },
@@ -9807,7 +9847,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": "other_role_easy",
-      "line": 1103,
+      "line": 1110,
       "references": [
         {
           "file": "content/easy_role/wathom_easy.lua",
@@ -9844,7 +9884,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1113,
+      "line": 1120,
       "references": [
         {
           "file": "content/common/monster_nightvision.lua",
@@ -9943,7 +9983,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1127,
+      "line": 1134,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -9984,7 +10024,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1129,
+      "line": 1136,
       "references": [
         {
           "file": "content/easy_role/gym.lua",
@@ -9992,7 +10032,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 216
+          "line": 250
         }
       ]
     },
@@ -10016,11 +10056,11 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1135,
+      "line": 1142,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 248
+          "line": 282
         }
       ]
     },
@@ -10044,7 +10084,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1137,
+      "line": 1144,
       "references": [
         {
           "file": "content/easy_role/role_common.lua",
@@ -10072,7 +10112,7 @@
       "mode": "简单模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1139,
+      "line": 1146,
       "references": [
         {
           "file": "content/tech/moonrockidol.lua",
@@ -10100,7 +10140,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1144,
+      "line": 1151,
       "references": [
         {
           "file": "content/common/combat_rewards.lua",
@@ -10196,7 +10236,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 336
+          "line": 399
         },
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -10233,11 +10273,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1145,
+      "line": 1152,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 341
+          "line": 404
         },
         {
           "file": "content/role/health.lua",
@@ -10270,11 +10310,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1152,
+      "line": 1159,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 342
+          "line": 405
         },
         {
           "file": "content/role/sanity.lua",
@@ -10302,11 +10342,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1158,
+      "line": 1165,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 343
+          "line": 406
         }
       ]
     },
@@ -10345,11 +10385,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1163,
+      "line": 1170,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 337
+          "line": 400
         },
         {
           "file": "content/role/combat.lua",
@@ -10377,11 +10417,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1179,
+      "line": 1186,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 338
+          "line": 401
         }
       ]
     },
@@ -10405,11 +10445,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1183,
+      "line": 1190,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 339
+          "line": 402
         }
       ]
     },
@@ -10433,11 +10473,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1187,
+      "line": 1194,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 340
+          "line": 403
         }
       ]
     },
@@ -10461,11 +10501,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1191,
+      "line": 1198,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 344
+          "line": 407
         }
       ]
     },
@@ -10649,11 +10689,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1193,
+      "line": 1200,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 345
+          "line": 408
         },
         {
           "file": "content/role/leader.lua",
@@ -10681,11 +10721,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1196,
+      "line": 1203,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 347
+          "line": 410
         }
       ]
     },
@@ -10709,7 +10749,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1198,
+      "line": 1205,
       "references": [
         {
           "file": "content/easy_other/containersort.lua",
@@ -10737,11 +10777,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1200,
+      "line": 1207,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 351
+          "line": 414
         }
       ]
     },
@@ -10770,11 +10810,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1204,
+      "line": 1211,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 350
+          "line": 413
         },
         {
           "file": "content/role/death.lua",
@@ -10806,11 +10846,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1207,
+      "line": 1214,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 353
+          "line": 416
         }
       ]
     },
@@ -10839,11 +10879,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1209,
+      "line": 1216,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 354
+          "line": 417
         },
         {
           "file": "content/role/recipe_add_material.lua",
@@ -10876,11 +10916,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1227,
+      "line": 1234,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 356
+          "line": 419
         },
         {
           "file": "content/role/clock_peril.lua",
@@ -10908,11 +10948,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1236,
+      "line": 1243,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 357
+          "line": 420
         }
       ]
     },
@@ -10936,11 +10976,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1240,
+      "line": 1247,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 358
+          "line": 421
         }
       ]
     },
@@ -10964,7 +11004,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1242,
+      "line": 1249,
       "references": [
         {
           "file": "content/role/willow.lua",
@@ -10992,7 +11032,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1245,
+      "line": 1252,
       "references": [
         {
           "file": "content/role/willow.lua",
@@ -11020,11 +11060,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1248,
+      "line": 1255,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 361
+          "line": 424
         }
       ]
     },
@@ -11048,7 +11088,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1250,
+      "line": 1257,
       "references": [
         {
           "file": "content/easy_role/wendy_easy.lua",
@@ -11056,7 +11096,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 360
+          "line": 423
         }
       ]
     },
@@ -11085,7 +11125,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1253,
+      "line": 1260,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11113,7 +11153,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1255,
+      "line": 1262,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11141,7 +11181,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1257,
+      "line": 1264,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11169,7 +11209,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1259,
+      "line": 1266,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11197,7 +11237,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1261,
+      "line": 1268,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11208,7 +11248,7 @@
     {
       "key": "WX-78 Circuit Ram",
       "label": "WX-78 加速电路冲撞",
-      "description": "连续奔跑会加速并撞击敌人。",
+      "description": "连续奔跑会加速并撞击敌人。用电路提取器右键插槽面板或物品栏中的加速电路可随时开关冲撞，关闭后按原版加速电路属性生效（身体内只要有一块加速电路关闭即整体关闭）。",
       "default": true,
       "options": [
         {
@@ -11225,7 +11265,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1263,
+      "line": 1270,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11253,7 +11293,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1265,
+      "line": 1273,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11281,7 +11321,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": "WX-78 Hard",
-      "line": 1267,
+      "line": 1275,
       "references": [
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -11314,7 +11354,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1274,
+      "line": 1282,
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
@@ -11326,7 +11366,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 362
+          "line": 425
         },
         {
           "file": "content/role/wickerbottom.lua",
@@ -11358,7 +11398,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1281,
+      "line": 1289,
       "references": [
         {
           "file": "content/common/combat_rewards.lua",
@@ -11370,7 +11410,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 363
+          "line": 426
         }
       ]
     },
@@ -11394,7 +11434,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1283,
+      "line": 1291,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -11422,7 +11462,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1285,
+      "line": 1293,
       "references": [
         {
           "file": "content/easy_role/webber_easy.lua",
@@ -11430,7 +11470,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 359
+          "line": 422
         }
       ]
     },
@@ -11454,7 +11494,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1286,
+      "line": 1294,
       "references": [
         {
           "file": "content/easy_role/warly_easy.lua",
@@ -11482,7 +11522,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1288,
+      "line": 1296,
       "references": [
         {
           "file": "content/easy_role/walter_easy.lua",
@@ -11490,7 +11530,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 368
+          "line": 431
         },
         {
           "file": "content/role/walter.lua",
@@ -11518,11 +11558,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1290,
+      "line": 1298,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 368
+          "line": 431
         },
         {
           "file": "content/role/walter.lua",
@@ -11550,11 +11590,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1293,
+      "line": 1301,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 369
+          "line": 432
         }
       ]
     },
@@ -11578,7 +11618,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1295,
+      "line": 1303,
       "references": [
         {
           "file": "content/easy_role/wortox_easy.lua",
@@ -11586,7 +11626,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 365
+          "line": 428
         }
       ]
     },
@@ -11610,7 +11650,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1296,
+      "line": 1304,
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
@@ -11618,7 +11658,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 364
+          "line": 427
         }
       ]
     },
@@ -11642,7 +11682,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1298,
+      "line": 1306,
       "references": [
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -11650,7 +11690,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 366
+          "line": 429
         }
       ]
     },
@@ -11674,7 +11714,7 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1302,
+      "line": 1310,
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
@@ -11686,7 +11726,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 367
+          "line": 430
         }
       ]
     },
@@ -11710,11 +11750,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1303,
+      "line": 1311,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 352
+          "line": 415
         }
       ]
     },
@@ -11838,11 +11878,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1307,
+      "line": 1315,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 349
+          "line": 412
         },
         {
           "file": "content/role/norunattack.lua",
@@ -11925,11 +11965,11 @@
       "mode": "困难模式",
       "group": "角色改动",
       "roleParent": null,
-      "line": 1311,
+      "line": 1319,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 348
+          "line": 411
         }
       ]
     },
@@ -11953,18 +11993,18 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1317,
+      "line": 1325,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 372
+          "line": 435
         }
       ]
     },
     {
       "key": "knobbly_tree",
       "label": "疙瘩树加强",
-      "description": "催长成巨树后吸引水中木鱼群与龙虾，多垂下3～4条无花果藤，树荫可挡雨和风暴，肉架照常风干",
+      "description": "催长成巨树后定时吸引水中木鱼群（每3天）与龙虾（每4天），多垂下3～4条无花果藤，树荫可挡雨和风暴，肉架照常风干",
       "default": true,
       "options": [
         {
@@ -11981,11 +12021,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1318,
+      "line": 1326,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 385
+          "line": 448
         }
       ]
     },
@@ -12014,11 +12054,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1321,
+      "line": 1329,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 374
+          "line": 437
         },
         {
           "file": "content/weather/temperature.lua",
@@ -12056,11 +12096,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1325,
+      "line": 1333,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 383
+          "line": 446
         },
         {
           "file": "content/role/clock_peril.lua",
@@ -12125,11 +12165,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1332,
+      "line": 1340,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 384
+          "line": 447
         },
         {
           "file": "content/weather/moonlight.lua",
@@ -12157,11 +12197,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1341,
+      "line": 1349,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 377
+          "line": 440
         },
         {
           "file": "content/weather/weather.lua",
@@ -12194,7 +12234,7 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1343,
+      "line": 1351,
       "references": [
         {
           "file": "content/epic/alterguardian.lua",
@@ -12202,7 +12242,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 376
+          "line": 439
         },
         {
           "file": "content/monster/lunarthrall_plant.lua",
@@ -12262,7 +12302,7 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1349,
+      "line": 1357,
       "references": [
         {
           "file": "content/weather/seasons.lua",
@@ -12295,11 +12335,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1357,
+      "line": 1365,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 375
+          "line": 438
         },
         {
           "file": "content/weather/rain.lua",
@@ -12327,11 +12367,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1361,
+      "line": 1369,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 378
+          "line": 441
         }
       ]
     },
@@ -12360,11 +12400,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1363,
+      "line": 1371,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 379
+          "line": 442
         },
         {
           "file": "content/weather/winter.lua",
@@ -12402,11 +12442,11 @@
       "mode": "困难模式",
       "group": "天气改动",
       "roleParent": null,
-      "line": 1366,
+      "line": 1374,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 380
+          "line": 443
         },
         {
           "file": "content/weather/autumn.lua",
@@ -12434,7 +12474,7 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1375,
+      "line": 1383,
       "references": [
         {
           "file": "content/common/common.lua",
@@ -12442,15 +12482,15 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 320
+          "line": 383
         },
         {
           "file": "content/modworldgenmain.lua",
-          "line": 11
+          "line": 12
         },
         {
           "file": "content/modworldgenmain.lua",
-          "line": 15
+          "line": 16
         }
       ]
     },
@@ -12474,11 +12514,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1380,
+      "line": 1388,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 323
+          "line": 386
         }
       ]
     },
@@ -12502,7 +12542,7 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1382,
+      "line": 1390,
       "references": [
         {
           "file": "content/tech/common.lua",
@@ -12530,11 +12570,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1384,
+      "line": 1392,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 324
+          "line": 387
         }
       ]
     },
@@ -12558,11 +12598,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1386,
+      "line": 1394,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 322
+          "line": 385
         }
       ]
     },
@@ -12586,11 +12626,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1388,
+      "line": 1396,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 326
+          "line": 389
         }
       ]
     },
@@ -12619,11 +12659,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1390,
+      "line": 1398,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 328
+          "line": 391
         },
         {
           "file": "content/tech/moonrockidol.lua",
@@ -12656,11 +12696,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1397,
+      "line": 1405,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 325
+          "line": 388
         },
         {
           "file": "content/tech/oceanlife.lua",
@@ -12718,7 +12758,7 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1404,
+      "line": 1412,
       "references": [
         {
           "file": "content/common/common.lua",
@@ -12726,7 +12766,7 @@
         },
         {
           "file": "content/modworldgenmain.lua",
-          "line": 15
+          "line": 16
         }
       ]
     },
@@ -12755,11 +12795,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1415,
+      "line": 1423,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 327
+          "line": 390
         },
         {
           "file": "content/tech/clockwork_guard.lua",
@@ -12792,19 +12832,19 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1423,
+      "line": 1431,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 331
+          "line": 394
         },
         {
           "file": "content/modworldgenmain.lua",
-          "line": 11
+          "line": 12
         },
         {
           "file": "content/tech/cave_entrance.lua",
-          "line": 5
+          "line": 6
         }
       ]
     },
@@ -12828,11 +12868,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1430,
+      "line": 1438,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 332
+          "line": 395
         }
       ]
     },
@@ -12861,11 +12901,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1434,
+      "line": 1442,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 333
+          "line": 396
         },
         {
           "file": "content/tech/ancient_altar.lua",
@@ -13193,11 +13233,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1441,
+      "line": 1449,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 329
+          "line": 392
         },
         {
           "file": "content/tech/rocks.lua",
@@ -13225,11 +13265,11 @@
       "mode": "困难模式",
       "group": "科技改动",
       "roleParent": null,
-      "line": 1443,
+      "line": 1451,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 330
+          "line": 393
         }
       ]
     },
@@ -13253,7 +13293,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1446,
+      "line": 1454,
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
@@ -13261,7 +13301,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 388
+          "line": 451
         }
       ]
     },
@@ -13295,7 +13335,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1447,
+      "line": 1455,
       "references": [
         {
           "file": "content/common/patch.lua",
@@ -13307,7 +13347,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 389
+          "line": 452
         }
       ]
     },
@@ -13341,7 +13381,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1451,
+      "line": 1459,
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
@@ -13353,7 +13393,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 390
+          "line": 453
         }
       ]
     },
@@ -13377,11 +13417,11 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1463,
+      "line": 1471,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 391
+          "line": 454
         }
       ]
     },
@@ -13410,7 +13450,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1467,
+      "line": 1475,
       "references": [
         {
           "file": "content/food/oceanfish.lua",
@@ -13418,7 +13458,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 392
+          "line": 455
         }
       ]
     },
@@ -13447,7 +13487,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1471,
+      "line": 1479,
       "references": [
         {
           "file": "content/food/container_live.lua",
@@ -13455,7 +13495,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 393
+          "line": 456
         }
       ]
     },
@@ -13779,7 +13819,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1478,
+      "line": 1486,
       "references": [
         {
           "file": "content/food/animal.lua",
@@ -13791,7 +13831,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 394
+          "line": 457
         },
         {
           "file": "content/monster/walrus.lua",
@@ -13823,11 +13863,11 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1480,
+      "line": 1488,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 395
+          "line": 458
         }
       ]
     },
@@ -13851,11 +13891,11 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1482,
+      "line": 1490,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 396
+          "line": 459
         }
       ]
     },
@@ -13974,7 +14014,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1484,
+      "line": 1492,
       "references": [
         {
           "file": "content/food/seeds.lua",
@@ -13982,7 +14022,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 399
+          "line": 462
         }
       ]
     },
@@ -14251,7 +14291,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1486,
+      "line": 1494,
       "references": [
         {
           "file": "content/food/farm_plant.lua",
@@ -14259,7 +14299,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 402
+          "line": 465
         }
       ]
     },
@@ -14283,11 +14323,11 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1487,
+      "line": 1495,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 400
+          "line": 463
         }
       ]
     },
@@ -14356,7 +14396,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1489,
+      "line": 1497,
       "references": [
         {
           "file": "content/food/nutrient.lua",
@@ -14364,7 +14404,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 401
+          "line": 464
         }
       ]
     },
@@ -14688,7 +14728,7 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1504,
+      "line": 1512,
       "references": [
         {
           "file": "content/food/plant.lua",
@@ -14696,7 +14736,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 397
+          "line": 460
         },
         {
           "file": "content/role/wickerbottom.lua",
@@ -14724,11 +14764,11 @@
       "mode": "困难模式",
       "group": "食物改动",
       "roleParent": null,
-      "line": 1508,
+      "line": 1516,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 398
+          "line": 461
         }
       ]
     },
@@ -14752,19 +14792,23 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1511,
+      "line": 1519,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 406
+          "line": 411
         },
         {
           "file": "content/modmain.lua",
-          "line": 405
+          "line": 468
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 166
+          "line": 67
+        },
+        {
+          "file": "content/shadowworld.lua",
+          "line": 169
         }
       ]
     },
@@ -14793,11 +14837,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1512,
+      "line": 1520,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 414
+          "line": 477
         },
         {
           "file": "content/monster/wall.lua",
@@ -14825,11 +14869,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1516,
+      "line": 1524,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 415
+          "line": 478
         }
       ]
     },
@@ -15048,11 +15092,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1517,
+      "line": 1525,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 411
+          "line": 474
         },
         {
           "file": "content/monster/supermonster.lua",
@@ -15275,11 +15319,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1521,
+      "line": 1529,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 411
+          "line": 474
         },
         {
           "file": "content/monster/supermonster.lua",
@@ -15307,11 +15351,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1525,
+      "line": 1533,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 412
+          "line": 475
         }
       ]
     },
@@ -15335,11 +15379,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1526,
+      "line": 1534,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 413
+          "line": 476
         }
       ]
     },
@@ -15363,11 +15407,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1528,
+      "line": 1536,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 416
+          "line": 479
         }
       ]
     },
@@ -15391,11 +15435,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1530,
+      "line": 1538,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 417
+          "line": 480
         }
       ]
     },
@@ -15419,11 +15463,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1532,
+      "line": 1540,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 418
+          "line": 481
         }
       ]
     },
@@ -15447,11 +15491,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1533,
+      "line": 1541,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 419
+          "line": 482
         }
       ]
     },
@@ -15490,15 +15534,15 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1535,
+      "line": 1543,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 409
+          "line": 472
         },
         {
           "file": "content/modmain.lua",
-          "line": 423
+          "line": 486
         },
         {
           "file": "content/monster/hound.lua",
@@ -15531,11 +15575,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1541,
+      "line": 1549,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 424
+          "line": 487
         },
         {
           "file": "content/monster/walrus.lua",
@@ -15568,11 +15612,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1544,
+      "line": 1552,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 434
+          "line": 497
         },
         {
           "file": "content/monster/chess.lua",
@@ -15604,11 +15648,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1551,
+      "line": 1559,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 436
+          "line": 499
         }
       ]
     },
@@ -15632,15 +15676,15 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1555,
+      "line": 1563,
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 406
+          "line": 411
         },
         {
           "file": "content/modmain.lua",
-          "line": 426
+          "line": 489
         }
       ]
     },
@@ -15664,11 +15708,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1559,
+      "line": 1567,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 427
+          "line": 490
         }
       ]
     },
@@ -15692,11 +15736,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1561,
+      "line": 1569,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 437
+          "line": 500
         }
       ]
     },
@@ -15720,11 +15764,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1565,
+      "line": 1573,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 420
+          "line": 483
         }
       ]
     },
@@ -15748,11 +15792,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1567,
+      "line": 1575,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 425
+          "line": 488
         }
       ]
     },
@@ -15776,11 +15820,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1569,
+      "line": 1577,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 478
+          "line": 547
         }
       ]
     },
@@ -15804,11 +15848,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1571,
+      "line": 1579,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 422
+          "line": 485
         }
       ]
     },
@@ -15832,11 +15876,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1573,
+      "line": 1581,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 421
+          "line": 484
         }
       ]
     },
@@ -15860,7 +15904,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1574,
+      "line": 1582,
       "references": [
         {
           "file": "content/monster/shadowthrall.lua",
@@ -15888,11 +15932,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1576,
+      "line": 1584,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 428
+          "line": 491
         }
       ]
     },
@@ -15916,11 +15960,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1578,
+      "line": 1586,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 435
+          "line": 498
         }
       ]
     },
@@ -15949,11 +15993,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1582,
+      "line": 1590,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 429
+          "line": 492
         },
         {
           "file": "content/monster/crawlingshadow.lua",
@@ -15990,11 +16034,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1586,
+      "line": 1594,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 430
+          "line": 493
         },
         {
           "file": "content/monster/crawlingshadow.lua",
@@ -16034,11 +16078,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1589,
+      "line": 1597,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 432
+          "line": 495
         },
         {
           "file": "content/monster/crawlingshadow.lua",
@@ -16071,11 +16115,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1591,
+      "line": 1599,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 433
+          "line": 496
         },
         {
           "file": "content/monster/ruinsnightmare.lua",
@@ -16108,11 +16152,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1595,
+      "line": 1603,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 431
+          "line": 494
         },
         {
           "file": "content/monster/shadowleech.lua",
@@ -16140,11 +16184,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1603,
+      "line": 1611,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 438
+          "line": 501
         }
       ]
     },
@@ -16168,11 +16212,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1604,
+      "line": 1612,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 446
+          "line": 509
         }
       ]
     },
@@ -16201,7 +16245,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1605,
+      "line": 1613,
       "references": [
         {
           "file": "content/epic/deerclops.lua",
@@ -16209,11 +16253,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 409
+          "line": 472
         },
         {
           "file": "content/modmain.lua",
-          "line": 456
+          "line": 519
         }
       ]
     },
@@ -16237,18 +16281,18 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1611,
+      "line": 1619,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 455
+          "line": 518
         }
       ]
     },
     {
       "key": "bearger",
       "label": "熊獾改动",
-      "description": "熊獾轮流进食六种料理，拍地时预判目标走位并连续震出地震坑。",
+      "description": "熊獾生命值提升至12000，命中玩家按实际生命伤害扣饱食度；8格内每秒吸取1点，超过8格后每远1格递减0.1点，18格归零；轮流进食六种料理，拍地时预判目标走位并连续震出地震坑。",
       "default": true,
       "options": [
         {
@@ -16265,47 +16309,52 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1612,
+      "line": 1620,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 409
+          "line": 472
         },
         {
           "file": "content/modmain.lua",
-          "line": 441
+          "line": 504
         }
       ]
     },
     {
       "key": "dragonfly",
       "label": "龙蝇加强",
-      "description": "火之弹,极限-不息暴怒炽星火阵",
+      "description": "选择龙蝇加强方案",
       "default": true,
       "options": [
         {
-          "label": "禁用",
-          "description": "",
+          "label": "关闭",
+          "description": "关闭龙蝇专属加强。",
           "value": false
         },
         {
-          "label": "启用",
-          "description": "",
+          "label": "旧版（默认）",
+          "description": "旧版（默认）：火之弹和不息暴怒炽星火阵。",
           "value": true
+        },
+        {
+          "label": "测试版本",
+          "description": "龙蝇新方案测试：追踪火球、火龙卷墙、龙卷传送、低于90%生命持续狂暴。龙蝇不生成暗影分身。",
+          "value": -1
         }
       ],
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1613,
+      "line": 1621,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 457
+          "line": 520
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 169
+          "line": 66
         }
       ]
     },
@@ -16329,11 +16378,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1614,
+      "line": 1626,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 458
+          "line": 527
         }
       ]
     },
@@ -16357,15 +16406,15 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1617,
+      "line": 1629,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 452
+          "line": 515
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 168
+          "line": 171
         }
       ]
     },
@@ -16389,11 +16438,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1619,
+      "line": 1631,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 453
+          "line": 516
         }
       ]
     },
@@ -16422,15 +16471,15 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1622,
+      "line": 1634,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 459
+          "line": 528
         },
         {
           "file": "content/modmain.lua",
-          "line": 461
+          "line": 530
         }
       ]
     },
@@ -16454,11 +16503,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1630,
+      "line": 1642,
       "references": [
         {
           "file": "content/easy_other/containersort.lua",
-          "line": 2274
+          "line": 2334
         },
         {
           "file": "content/epic/alterguardian.lua",
@@ -16470,7 +16519,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 445
+          "line": 508
         },
         {
           "file": "content/shadow_nerf.lua",
@@ -16498,7 +16547,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1632,
+      "line": 1644,
       "references": [
         {
           "file": "content/epic/lunarepic.lua",
@@ -16506,7 +16555,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 408
+          "line": 471
         }
       ]
     },
@@ -16535,7 +16584,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1636,
+      "line": 1648,
       "references": [
         {
           "file": "content/epic/shadowchesspieces.lua",
@@ -16543,7 +16592,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 454
+          "line": 517
         }
       ]
     },
@@ -16567,15 +16616,15 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1643,
+      "line": 1655,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 464
+          "line": 533
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 170
+          "line": 173
         }
       ]
     },
@@ -16599,7 +16648,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1644,
+      "line": 1656,
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
@@ -16607,7 +16656,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 477
+          "line": 546
         }
       ]
     },
@@ -16631,11 +16680,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1645,
+      "line": 1657,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 440
+          "line": 503
         }
       ]
     },
@@ -16679,7 +16728,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1648,
+      "line": 1660,
       "references": [
         {
           "file": "content/epic/alterguardian.lua",
@@ -16687,11 +16736,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 475
+          "line": 544
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 176
+          "line": 179
         }
       ]
     },
@@ -16715,7 +16764,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1662,
+      "line": 1674,
       "references": [
         {
           "file": "content/epic/alterguardian.lua",
@@ -16743,7 +16792,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1663,
+      "line": 1675,
       "references": [
         {
           "file": "content/epic/alterguardian.lua",
@@ -16779,11 +16828,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1665,
+      "line": 1677,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 476
+          "line": 545
         }
       ]
     },
@@ -16817,7 +16866,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1668,
+      "line": 1680,
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
@@ -16829,11 +16878,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 448
+          "line": 511
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 167
+          "line": 170
         }
       ]
     },
@@ -16872,7 +16921,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1676,
+      "line": 1688,
       "references": [
         {
           "file": "content/epic/atriumstalker.lua",
@@ -16880,11 +16929,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 465
+          "line": 534
         },
         {
           "file": "content/shadowworld.lua",
-          "line": 175
+          "line": 178
         }
       ]
     },
@@ -16933,7 +16982,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1695,
+      "line": 1707,
       "references": [
         {
           "file": "content/epic/epic_armor.lua",
@@ -16941,7 +16990,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 466
+          "line": 535
         }
       ]
     },
@@ -16980,7 +17029,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1722,
+      "line": 1734,
       "references": [
         {
           "file": "content/epic/epic_ruin.lua",
@@ -16988,7 +17037,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 472
+          "line": 541
         }
       ]
     },
@@ -17022,7 +17071,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1730,
+      "line": 1742,
       "references": [
         {
           "file": "content/epic/pig_boss.lua",
@@ -17038,7 +17087,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 473
+          "line": 542
         }
       ]
     },
@@ -17062,7 +17111,7 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1742,
+      "line": 1754,
       "references": [
         {
           "file": "content/epic/pig_boss.lua",
@@ -17070,7 +17119,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 474
+          "line": 543
         }
       ]
     },
@@ -17289,11 +17338,11 @@
       "mode": "困难模式",
       "group": "怪物改动",
       "roleParent": null,
-      "line": 1746,
+      "line": 1758,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 480
+          "line": 549
         },
         {
           "file": "content/monster/secondlevel.lua",
@@ -17321,7 +17370,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1750,
+      "line": 1762,
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
@@ -17377,7 +17426,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 483
+          "line": 552
         },
         {
           "file": "content/monster/chess.lua",
@@ -17862,7 +17911,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1751,
+      "line": 1763,
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
@@ -17902,7 +17951,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1753,
+      "line": 1765,
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
@@ -18210,7 +18259,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1767,
+      "line": 1779,
       "references": [
         {
           "file": "content/epic/alterguardian.lua",
@@ -18538,11 +18587,11 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1769,
+      "line": 1781,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 486
+          "line": 555
         },
         {
           "file": "content/monster/secondlevel.lua",
@@ -18850,7 +18899,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1773,
+      "line": 1785,
       "references": [
         {
           "file": "content/epic/alterguardian.lua",
@@ -19178,7 +19227,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1775,
+      "line": 1787,
       "references": []
     },
     {
@@ -19606,7 +19655,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1776,
+      "line": 1788,
       "references": []
     },
     {
@@ -20129,7 +20178,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1777,
+      "line": 1789,
       "references": []
     },
     {
@@ -20652,7 +20701,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1778,
+      "line": 1790,
       "references": []
     },
     {
@@ -21080,7 +21129,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1779,
+      "line": 1791,
       "references": []
     },
     {
@@ -21508,7 +21557,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1780,
+      "line": 1792,
       "references": []
     },
     {
@@ -21531,7 +21580,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1781,
+      "line": 1793,
       "references": []
     },
     {
@@ -21554,7 +21603,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1782,
+      "line": 1794,
       "references": []
     },
     {
@@ -21577,7 +21626,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1783,
+      "line": 1795,
       "references": []
     },
     {
@@ -21600,7 +21649,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1784,
+      "line": 1796,
       "references": []
     },
     {
@@ -21623,7 +21672,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1786,
+      "line": 1798,
       "references": [
         {
           "file": "content/monster/secondlevel.lua",
@@ -22056,7 +22105,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1792,
+      "line": 1804,
       "references": []
     },
     {
@@ -22359,7 +22408,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1793,
+      "line": 1805,
       "references": [
         {
           "file": "content/monster/hound.lua",
@@ -22687,11 +22736,11 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1795,
+      "line": 1807,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 486
+          "line": 555
         },
         {
           "file": "content/monster/secondlevel.lua",
@@ -22999,7 +23048,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1798,
+      "line": 1810,
       "references": [
         {
           "file": "content/monster/chess.lua",
@@ -23319,7 +23368,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1800,
+      "line": 1812,
       "references": []
     },
     {
@@ -23747,7 +23796,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1801,
+      "line": 1813,
       "references": []
     },
     {
@@ -24270,7 +24319,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1802,
+      "line": 1814,
       "references": []
     },
     {
@@ -24793,7 +24842,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1803,
+      "line": 1815,
       "references": []
     },
     {
@@ -25221,7 +25270,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1804,
+      "line": 1816,
       "references": []
     },
     {
@@ -25649,7 +25698,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1805,
+      "line": 1817,
       "references": []
     },
     {
@@ -25672,7 +25721,7 @@
       "mode": "困难模式",
       "group": "额外改动",
       "roleParent": null,
-      "line": 1806,
+      "line": 1818,
       "references": []
     },
     {
@@ -25945,11 +25994,11 @@
       "mode": "困难模式",
       "group": "扩展改动",
       "roleParent": null,
-      "line": 1808,
+      "line": 1820,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 491
+          "line": 560
         },
         {
           "file": "content/ray/shengwuqishilu.lua",
@@ -26227,11 +26276,11 @@
       "mode": "困难模式",
       "group": "扩展改动",
       "roleParent": null,
-      "line": 1812,
+      "line": 1824,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 491
+          "line": 560
         },
         {
           "file": "content/ray/shengwuqishilu.lua",
@@ -26364,11 +26413,11 @@
       "mode": "困难模式",
       "group": "扩展改动",
       "roleParent": null,
-      "line": 1814,
+      "line": 1826,
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 491
+          "line": 560
         },
         {
           "file": "content/ray/shengwuqishilu.lua",

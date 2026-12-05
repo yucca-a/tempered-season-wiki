@@ -2087,9 +2087,21 @@
     "path": "assets/icons/freezedried2hm.png",
     "source": "content/images/inventoryimages/freezedried2hm.tex"
   },
+  "friedyogurt2hm": {
+    "path": "assets/icons/friedyogurt2hm.png",
+    "source": "content/images/inventoryimages/friedyogurt2hm.tex"
+  },
   "frostcore2hm": {
     "path": "assets/icons/frostcore2hm.png",
     "source": "content/images/inventoryimages/frostcore2hm.tex"
+  },
+  "fruitbowl2hm": {
+    "path": "assets/icons/fruitbowl2hm.png",
+    "source": "content/images/inventoryimages/fruitbowl2hm.tex"
+  },
+  "garlic_dryplants2hm": {
+    "path": "assets/icons/garlic_dryplants2hm.png",
+    "source": "content/images/inventoryimages/garlic_dryplants2hm.tex"
   },
   "green_cap_dryplants2hm": {
     "path": "assets/icons/green_cap_dryplants2hm.png",
@@ -2114,6 +2126,10 @@
   "onion_celestial2hm": {
     "path": "assets/icons/onion_celestial2hm.png",
     "source": "content/images/inventoryimages/onion_celestial2hm.tex"
+  },
+  "onion_dryplants2hm": {
+    "path": "assets/icons/onion_dryplants2hm.png",
+    "source": "content/images/inventoryimages/onion_dryplants2hm.tex"
   },
   "pepper_dryplants2hm": {
     "path": "assets/icons/pepper_dryplants2hm.png",
@@ -2166,6 +2182,10 @@
   "tropicalbouillabaisse2hm": {
     "path": "assets/icons/tropicalbouillabaisse2hm.png",
     "source": "content/images/inventoryimages/tropicalbouillabaisse2hm.tex"
+  },
+  "winged_backpack2hm": {
+    "path": "assets/icons/winged_backpack2hm.png",
+    "source": "content/images/inventoryimages/winged_backpack2hm.tex"
   },
   "winona_toolbox2hm": {
     "path": "assets/icons/winona_toolbox2hm.png",

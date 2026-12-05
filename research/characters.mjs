@@ -42,7 +42,6 @@ role('wendy','温蒂','wendy_easy','阿比盖尔成长保护、灵体药剂共�
 role('wx78','WX-78','WX-78 Easy','融合电路、齿轮成长、收纳和无人机便利。',[
  ['WX-78 Safe Remove Module','无损卸载','拆电路免电量和耐久损耗，扫描仪跟随跨世界。'],
  ['WX-78 Integrated Upgrade Module Level','同类电路融合','单块最高 Lv4，同种已装总等级和加权插脚还受槽位限制。'],
- ['WX-78 Circuit Salvage','电路拆解','用电路提取器回收未安装芯片里的生物数据。'],
  ['WX-78 Eat Gears InCrease Data','齿轮成长','每个齿轮让三维上限各加 5 点，最多 15 个。'],
  ['wx78_module_pack','芯片容器','右键自身打开 9 格芯片箱。'],
  ['WX-78 Drone Optimization','无人机优化','扩大工作范围、加快空投机并允许移动扫描。']
