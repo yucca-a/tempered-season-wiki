@@ -288,6 +288,10 @@ labels.update({
     '飞翼背包': 'winged_backpack2hm',
     '炒酸奶': 'friedyogurt2hm',
     '水果捞': 'fruitbowl2hm',
+    '冰魄鲨牙': 'frosttooth2hm',
+    '欧米茄头盔': 'omega_hat2hm',
+    '欧米茄盔甲': 'omega_armor2hm',
+    '欧米茄套装': 'omega_hat2hm',
 })
 labels.update(aliases)
 labels.update({'恐惧-警告表':'pocketwatch_weapon','织影夜莓':'devil_heart2hm','天体洋葱':'onion_celestial2hm','防滑·出逃腿靴':'bootleg_2hm','永恒·出逃腿靴':'bootleg2hm','薇诺娜的器械箱':'winona_toolbox2hm'})

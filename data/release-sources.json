@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.60",
+  "version": "2.8.15.1.62",
   "checkedAt": "2026-12-06",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.60 source. Each article retains its own review version.",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.62 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -115,9 +115,10 @@
       ],
       "configKeys": [
         "Monster Night Vision",
-        "dusk_change"
+        "dusk_change",
+        "zenith_nightvision_characters"
       ],
-      "auditedVersion": "2.8.15.1.60"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "walter",
@@ -249,6 +250,22 @@
         "UI Dragging"
       ],
       "auditedVersion": "2.8.15.1.45"
+    },
+    {
+      "id": "frost-core",
+      "source": [
+        "content/epic/sharkboi.lua",
+        "content/scripts/prefabs/frostcore2hm.lua",
+        "content/scripts/recipes2hm.lua",
+        "content/epic/icestaff_frostcore2hm.lua",
+        "content/modmain.lua"
+      ],
+      "configKeys": [
+        "enable hard mode",
+        "monster_change",
+        "sharkboi"
+      ],
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "frost-shrine",
@@ -459,7 +476,7 @@
         "other_change",
         "Harder Prototyper Recipe"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "dragonfly-furnace",
@@ -609,7 +626,7 @@
         "enable easy mode",
         "Minotaurhorn Enchant"
       ],
-      "auditedVersion": "2.8.15.1.60"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "new-hambat",
@@ -667,7 +684,7 @@
         "fooddata_change",
         "Tackle Receptacle Use Fish Redeem"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "role-willow",
@@ -846,7 +863,7 @@
         "Wilson Right Dodge",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "role-webber",
@@ -1250,6 +1267,39 @@
         "wall_destroy"
       ],
       "auditedVersion": "2.8.15.0.25"
+    },
+    {
+      "id": "boss-frostjaw-combat",
+      "source": [
+        "content/epic/sharkboi.lua",
+        "content/scripts/brains/sharkboibrain2hm.lua",
+        "原版 scripts.zip：scripts/prefabs/sharkboi.lua",
+        "原版 scripts.zip：scripts/components/sharkboimanager.lua",
+        "原版 scripts.zip：scripts/tuning.lua"
+      ],
+      "configKeys": [
+        "enable hard mode",
+        "monster_change",
+        "sharkboi",
+        "Shadow World"
+      ],
+      "auditedVersion": "2.8.15.1.62"
+    },
+    {
+      "id": "boss-shadow-chess",
+      "source": [
+        "content/epic/shadowchesspieces.lua",
+        "原版 scripts.zip：scripts/prefabs/shadowchesspieces.lua",
+        "原版 scripts.zip：scripts/tuning.lua"
+      ],
+      "configKeys": [
+        "enable hard mode",
+        "monster_change",
+        "shadowchesspieces",
+        "Shadow World",
+        "enable easy mode"
+      ],
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "boss-celestial-champion",
@@ -1718,7 +1768,7 @@
         "content/common/food_util.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.52"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "dried-veggie-meat-pie",
@@ -1741,9 +1791,10 @@
       ],
       "configKeys": [
         "zenith_world",
-        "zenith_ocean_waves"
+        "zenith_ocean_waves",
+        "zenith_nightvision_characters"
       ],
-      "auditedVersion": "2.8.15.1.60"
+      "auditedVersion": "2.8.15.1.62"
     },
     {
       "id": "winged-backpack",
@@ -1769,6 +1820,27 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.1.60"
+    },
+    {
+      "id": "frosttooth",
+      "source": [
+        "content/common/omega_set.lua",
+        "content/scripts/omegaset2hm.lua",
+        "content/scripts/prefabs/frosttooth2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.62"
+    },
+    {
+      "id": "omega-set",
+      "source": [
+        "content/common/omega_set.lua",
+        "content/scripts/omegaset2hm.lua",
+        "content/scripts/prefabs/omega_hat2hm.lua",
+        "content/scripts/prefabs/omega_armor2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.62"
     }
   ],
   "files": {
@@ -1817,8 +1889,12 @@
       "bytes": 11611
     },
     "content/common/monster_nightvision.lua": {
-      "sha256": "6191b2e338963747f97ff27fe71b3549dea93ec273c55cf6ec1f804343e4eb11",
-      "bytes": 12490
+      "sha256": "df36aea9b4ca26b10708dcb1b0b3fd68d86f6772e66f9d1f8622b7e0d90ecba7",
+      "bytes": 13882
+    },
+    "content/common/omega_set.lua": {
+      "sha256": "182776c9cb623f2898ec3a5ea9415646ea88efcd978e7afb6ad8179dbeb6a809",
+      "bytes": 11110
     },
     "content/common/patch.lua": {
       "sha256": "70d29706e00b5c68f75541f4ae66a26498913f46e3e7d64d8987579635d7ff37",
@@ -1853,8 +1929,8 @@
       "bytes": 5709
     },
     "content/common/zenith_world.lua": {
-      "sha256": "6ee7c21fc1070f40a2b62051be3a41553d7b176a2518bbdbb60e964d17a271e0",
-      "bytes": 26924
+      "sha256": "02883366d78b974bc0821284244852bec31fa8d26cc7959688936e5185842ab1",
+      "bytes": 29973
     },
     "content/easy_other/containersort.lua": {
       "sha256": "c79a178c79f142df92f75d39b34989e00ea3b10453e379660857278b8a44c6ca",
@@ -1865,8 +1941,8 @@
       "bytes": 311472
     },
     "content/easy_other/easy_items.lua": {
-      "sha256": "fc6f09842078ed0653b82e4870ced289bb8d79d520fc5f8dda94143b1c3f94f7",
-      "bytes": 81853
+      "sha256": "58a2effcb69aa720dda9e286bad92a112a671d045bc436e0caa797087eb832d0",
+      "bytes": 83530
     },
     "content/easy_other/easy_mechanics.lua": {
       "sha256": "9ee34fcdbfcfaefc599cc6444977e8d9ce14e7cb35b0cf0aa6c808d8e69ddd6a",
@@ -1961,8 +2037,8 @@
       "bytes": 35905
     },
     "content/easy_role/wigfrid_easy.lua": {
-      "sha256": "102783873e842e4b97b3b8bfb2670ef65a90cf9f18e526ff632513adcbd4c57e",
-      "bytes": 75314
+      "sha256": "3c3437528cf311af58f56d7d76724950d83cbddf9325d2561b86c79b5c1eb3e0",
+      "bytes": 75647
     },
     "content/easy_role/willow_easy.lua": {
       "sha256": "be697fd3214c4245d005c3da30a238064b9c631aed4a4c0fa2e3c970d602dcf1",
@@ -2020,6 +2096,10 @@
       "sha256": "0d7b644c7adef08717461091a542556de348af52fa675c342de6797a875d4c2e",
       "bytes": 6562
     },
+    "content/epic/icestaff_frostcore2hm.lua": {
+      "sha256": "b76b8e6ec1ad7f1d4f19c68b71aa60de8d4c578f203cff22d1402bf89a1a15b7",
+      "bytes": 4350
+    },
     "content/epic/minotaur.lua": {
       "sha256": "fbca69b34d366ae9d90465deeff64dc579413f1df3eacf4315e21faef211003c",
       "bytes": 58158
@@ -2028,9 +2108,13 @@
       "sha256": "915bd9f1f9f6ec0bb097df9e8a9a16dab6ee42fb4307bcd4962439ae0e5feaea",
       "bytes": 43392
     },
+    "content/epic/shadowchesspieces.lua": {
+      "sha256": "6e19c8525b1e100408aebcf8ce169021538491d71c98e2a739e705fd089f7391",
+      "bytes": 32890
+    },
     "content/epic/sharkboi.lua": {
-      "sha256": "38dcf60fb70eac8c2875d17f6bf0979e30dadb0cc59f6c67e3d61ec154c94ffe",
-      "bytes": 66929
+      "sha256": "d1534a89678f517927954d202870b97580fc760a6372983ea55ef8dbe50002ba",
+      "bytes": 66975
     },
     "content/epic/sword_lunarplant_moonfire2hm.lua": {
       "sha256": "7431edc2700a667ae1dd1ce6b1169516a38916e767d28677f6fab67741adffd2",
@@ -2053,7 +2137,7 @@
       "bytes": 14346
     },
     "content/food/cooking.lua": {
-      "sha256": "2ee0318d6ef63415c827409f8d7ce040c60cb3a6f41ffbdeef4f072c4ed3bf72",
+      "sha256": "ba52a4ac598bee786ec0fba9809b9b9f412caae9d6fc856134b176f572b402ee",
       "bytes": 17156
     },
     "content/food/fooddata.lua": {
@@ -2065,12 +2149,12 @@
       "bytes": 17636
     },
     "content/modinfo.lua": {
-      "sha256": "079b6d5fda455ce8885b532b2dbf29f3abfebab04ac2c142419d9145da4df74e",
-      "bytes": 172193
+      "sha256": "8523ccb7966b06e3738674799625e69f50c699d1f93b3494f18ba4225c0d5596",
+      "bytes": 173253
     },
     "content/modmain.lua": {
-      "sha256": "7817dc67df6cf0e059222ccc27453f6ee8856fc49c4e0964ef620bcac7d3af1d",
-      "bytes": 33489
+      "sha256": "b64093a46b558bc8637b0b19febf98dc6d0f238f895e49add0c398c846f08a9e",
+      "bytes": 34139
     },
     "content/modservercreationmain.lua": {
       "sha256": "fe53410eced1c8127800fb8e80a7e59bfafde0acacf8d77b77654494ecc4d6f5",
@@ -2179,6 +2263,10 @@
     "content/scripts/bootlegnonslip2hm.lua": {
       "sha256": "dd3e98e89fe100d26904486c277c42da89ae3961ce6d35df10324b193edc352d",
       "bytes": 3889
+    },
+    "content/scripts/brains/sharkboibrain2hm.lua": {
+      "sha256": "fb38192e1125eeb742d115a6d36e5cec4cd7b7e2b42285a54d15bec30b490227",
+      "bytes": 1565
     },
     "content/scripts/combatbenefits2hm.lua": {
       "sha256": "82eb8573a67ec6d560051892b6271e18deaad0646aa1c4f808e10859b449e1a3",
@@ -2308,6 +2396,10 @@
       "sha256": "6bdcd22d960de7bf110b9d83f76333cd3b6bcdb427e49d7505a921ec9c3d9515",
       "bytes": 9663
     },
+    "content/scripts/omegaset2hm.lua": {
+      "sha256": "640671a654e20a696c3642a70d3e99684a26810cffca16b8945e8ad970285e7b",
+      "bytes": 17442
+    },
     "content/scripts/pocketproxy2hm.lua": {
       "sha256": "6ec3c5ebc6ad2b5e845eda392cdc6d0dcf79bbd1d7763bb330ef01115a54ba3d",
       "bytes": 2761
@@ -2372,9 +2464,17 @@
       "sha256": "33ed4b76f95a18d43f3d1f7322ce2b7441e54e0f4fd4bcd7869854c204b7f601",
       "bytes": 2236
     },
+    "content/scripts/prefabs/frostcore2hm.lua": {
+      "sha256": "9c4bac649be53c0036cc5cf0d413c065daed28f0389dea79e0bb9ce3eceabf3f",
+      "bytes": 3950
+    },
     "content/scripts/prefabs/frostshrine2hm.lua": {
       "sha256": "7419dc21724e69f5b2aeeab66a4e19a4107317c88b45ba679e31ca0517dbb32d",
       "bytes": 17720
+    },
+    "content/scripts/prefabs/frosttooth2hm.lua": {
+      "sha256": "d0dc374ff7c191de8e4fa66c8db125890874b878f59e4faaf0bfdd4519f9f658",
+      "bytes": 2631
     },
     "content/scripts/prefabs/leafymeat2hm.lua": {
       "sha256": "5b20fc811a77e3779412f1edb781e561b9c05483a70dd5bf1ad32b77357c69be",
@@ -2387,6 +2487,14 @@
     "content/scripts/prefabs/nightberry_fuelweaver2hm.lua": {
       "sha256": "1da3de8fdf251d14caac411de556fe5069030ce396ac6c30dcc114cdafff12e0",
       "bytes": 3898
+    },
+    "content/scripts/prefabs/omega_armor2hm.lua": {
+      "sha256": "9c34799dc50b2b7790aabf660dc9be237e496b9d57abd1cf672449eec43e898d",
+      "bytes": 3236
+    },
+    "content/scripts/prefabs/omega_hat2hm.lua": {
+      "sha256": "eb861299de1e57e11fa19e836309a84502ec4f384bb1000f382d1a56fab01331",
+      "bytes": 8776
     },
     "content/scripts/prefabs/onion_celestial2hm.lua": {
       "sha256": "c31025d6b5ba36baa7693df953db224efa24e00119ce24eacdbc81776d9a4049",
@@ -2433,8 +2541,8 @@
       "bytes": 3387
     },
     "content/scripts/prefabs2hm.lua": {
-      "sha256": "939b19b8db54fbdebc4e07baa102b3c44808403f9b70f374af12604c53899e7f",
-      "bytes": 4698
+      "sha256": "715680b6babb08f1924909b32afacc654f9fff53c9470f3c1cf3aa243a3553c1",
+      "bytes": 4764
     },
     "content/scripts/progressivecombat2hm.lua": {
       "sha256": "784fc7f56ebbc35afc1ab1addbc062a3529c35e2e4a6328246bf33012e2f93bb",
@@ -2517,8 +2625,8 @@
       "bytes": 19427
     },
     "content/scripts/zenith_worldgen.lua": {
-      "sha256": "5b1fb9ea62dc116713165ef5b40840a986c0caa1aea48d1bcad8f28dd6cf7627",
-      "bytes": 72828
+      "sha256": "6473cd8173aec828cf55616a61423c878b3ed8c9a87e9f89fa01984c666a0ce7",
+      "bytes": 76070
     },
     "content/shadowworld.lua": {
       "sha256": "668e0c7b4845a3031ffe382bc477ca4f8ef218dabb367ea6a50cb1c5936235b3",

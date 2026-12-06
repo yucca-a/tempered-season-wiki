@@ -9,6 +9,7 @@ import { refreshRelease126 } from './research/release-2-8-15-1-26.mjs';
 import { refreshRelease145 } from './research/release-2-8-15-1-45.mjs';
 import { refreshRelease152 } from './research/release-2-8-15-1-52.mjs';
 import { refreshRelease160 } from './research/release-2-8-15-1-60.mjs';
+import { refreshRelease162 } from './research/release-2-8-15-1-62.mjs';
 import { refreshRelease25 } from './research/release-2-8-15-0-25.mjs';
 import { refreshDocumentationGaps } from './research/release-20261111-gaps.mjs';
 import { applyArticleTerminology, canonicalDocument } from './terminology.mjs';
@@ -150,6 +151,7 @@ for(const id of refreshRelease126(articles,notes))currentAuditIds.add(id);
 for(const id of refreshRelease145(articles,notes))currentAuditIds.add(id);
 for(const id of refreshRelease152(articles,notes))currentAuditIds.add(id);
 for(const id of refreshRelease160(articles,notes))currentAuditIds.add(id);
+for(const id of refreshRelease162(articles,notes))currentAuditIds.add(id);
 for(const article of articles.filter(a=>currentAuditIds.has(a.id))){
  if(article.category==='items')itemAuditIds.add(article.id);
  if(article.category==='characters'||article.category==='buildings'||article.id.startsWith('boss-'))entityAuditIds.add(article.id);

@@ -2095,6 +2095,10 @@
     "path": "assets/icons/frostcore2hm.png",
     "source": "content/images/inventoryimages/frostcore2hm.tex"
   },
+  "frosttooth2hm": {
+    "path": "assets/icons/frosttooth2hm.png",
+    "source": "content/images/inventoryimages/frosttooth2hm.tex"
+  },
   "fruitbowl2hm": {
     "path": "assets/icons/fruitbowl2hm.png",
     "source": "content/images/inventoryimages/fruitbowl2hm.tex"
@@ -2122,6 +2126,14 @@
   "nightberry_fuelweaver2hm": {
     "path": "assets/icons/nightberry_fuelweaver2hm.png",
     "source": "content/images/inventoryimages/nightberry_fuelweaver2hm.tex"
+  },
+  "omega_armor2hm": {
+    "path": "assets/icons/omega_armor2hm.png",
+    "source": "content/images/inventoryimages/omega_armor2hm.tex"
+  },
+  "omega_hat2hm": {
+    "path": "assets/icons/omega_hat2hm.png",
+    "source": "content/images/inventoryimages/omega_hat2hm.tex"
   },
   "onion_celestial2hm": {
     "path": "assets/icons/onion_celestial2hm.png",
