@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.66",
-  "sourceHash": "807bad34d74c20ef631ecead807017386e4c785d3e20c386dd11318e79976106",
+  "version": "2.8.15.1.67",
+  "sourceHash": "20e8134cd46ccf45b21ca95b1f18623449d6e8998576f905adc79fab5915df33",
   "total": 465,
   "configs": [
     {
@@ -2399,7 +2399,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 2225
+          "line": 2211
         }
       ]
     },
@@ -2427,7 +2427,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 2898
+          "line": 2884
         }
       ]
     },
@@ -2455,7 +2455,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3152
+          "line": 3138
         }
       ]
     },
@@ -2483,7 +2483,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3051
+          "line": 3037
         },
         {
           "file": "content/init/assets.lua",
@@ -2515,7 +2515,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3201
+          "line": 3187
         }
       ]
     },
@@ -4089,7 +4089,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_structures.lua",
-          "line": 3205
+          "line": 3191
         }
       ]
     },
@@ -5745,7 +5745,7 @@
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
-          "line": 412
+          "line": 481
         }
       ]
     },
@@ -5773,7 +5773,7 @@
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
-          "line": 577
+          "line": 647
         }
       ]
     },
@@ -5801,7 +5801,7 @@
       "references": [
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
-          "line": 604
+          "line": 674
         }
       ]
     },
@@ -7387,7 +7387,7 @@
     {
       "key": "Winona Electrical Upgrades",
       "label": "薇诺娜电气改造与过充",
-      "description": "电能转换套件可改造提灯、矿工帽和鼹鼠帽，耗能降低25%。薇诺娜装备电气装备触摸发电机，充过100%后解锁该件装备的200%过充和特殊效果；解锁后地面充电也可达200%。过充不增加耗能。兼容永不妥协正式版和测试版，共用一个套件。",
+      "description": "电能转换套件可改造提灯、矿工帽和鼹鼠帽，耗能降低25%。薇诺娜可将所有电器（含传送伞、遥控器、瓦器人、电武器及套件改造或模组电器）装备或手持触摸发电机充过100%，解锁该件电器的200%过充和特殊效果；解锁后地面充电也可达200%。过充不增加耗能。兼容永不妥协正式版和测试版，共用一个套件。",
       "default": true,
       "options": [
         {
@@ -10264,7 +10264,7 @@
         },
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
-          "line": 480
+          "line": 549
         },
         {
           "file": "content/easy_role/wigfrid_easy.lua",
@@ -11430,7 +11430,7 @@
         },
         {
           "file": "content/easy_role/wickerbottom_easy.lua",
-          "line": 480
+          "line": 549
         },
         {
           "file": "content/modmain.lua",
@@ -16575,7 +16575,7 @@
       "references": [
         {
           "file": "content/easy_other/containersort.lua",
-          "line": 2334
+          "line": 2388
         },
         {
           "file": "content/epic/alterguardian.lua",

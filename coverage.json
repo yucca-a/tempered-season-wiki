@@ -3,7 +3,7 @@
   "configs": 465,
   "choices": 3410,
   "targetedRefresh": {
-    "version": "2.8.15.1.66",
+    "version": "2.8.15.1.67",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -116,21 +116,25 @@
       "zenith-ancient-boat",
       "creature-bees",
       "creature-pigman",
-      "um-item-compatibility"
+      "um-item-compatibility",
+      "boss-bearger",
+      "mannequin-followers",
+      "world-shadow-target"
     ],
-    "count": 112
+    "count": 115
   },
   "sourceAuditVersions": {
-    "2.8.15.0.34": 20,
+    "2.8.15.0.34": 18,
     "2.8.15.1.26": 1,
     "2.8.15.0.23": 19,
     "2.8.15.0.25": 15,
     "2.8.15.1.62": 7,
-    "2.8.14.97.4": 116,
-    "2.8.15.1.60": 9,
-    "2.8.15.1.45": 10,
-    "2.8.15.1.52": 7,
-    "2.8.15.1.66": 17,
+    "2.8.14.97.4": 114,
+    "2.8.15.1.60": 7,
+    "2.8.15.1.67": 16,
+    "2.8.15.1.52": 6,
+    "2.8.15.1.66": 11,
+    "2.8.15.1.45": 8,
     "2.8.15.1.19": 3,
     "2.8.15.0.46": 4,
     "2.8.14.98.6": 1
@@ -138,13 +142,13 @@
   "groups": 20,
   "images": 564,
   "itemAudit": {
-    "version": "2.8.15.1.66",
+    "version": "2.8.15.1.67",
     "articles": 71,
     "items": 69,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.66",
+    "version": "2.8.15.1.67",
     "articles": 67,
     "characters": 25,
     "buildings": 22,
@@ -152,7 +156,7 @@
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.66",
+    "version": "2.8.15.1.67",
     "articles": 59,
     "food": 26,
     "creatures": 33,

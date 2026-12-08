@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.66",
-  "checkedAt": "2026-12-08",
+  "version": "2.8.15.1.67",
+  "checkedAt": "2026-12-09",
   "targetedRefresh": [
     "role-winona",
     "winona-toolbox",
@@ -113,7 +113,10 @@
     "zenith-ancient-boat",
     "creature-bees",
     "creature-pigman",
-    "um-item-compatibility"
+    "um-item-compatibility",
+    "boss-bearger",
+    "mannequin-followers",
+    "world-shadow-target"
   ],
   "articles": [
     {
@@ -339,7 +342,8 @@
         "content/scripts/exchangexianyurecovery2hm.lua",
         "content/scripts/pocketproxy2hm.lua",
         "content/weather/temperature.lua",
-        "content/scripts/prefabs/backpackicon2hm.lua"
+        "content/scripts/prefabs/backpackicon2hm.lua",
+        "content/easy_role/wickerbottom_easy.lua"
       ],
       "configKeys": [
         "Container Sort",
@@ -347,7 +351,7 @@
         "Items collect danger",
         "World Exchange"
       ],
-      "auditedVersion": "2.8.15.1.60"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "frostjaw",
@@ -474,7 +478,7 @@
         "ignore client error",
         "UI Dragging"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "frost-core",
@@ -1025,13 +1029,14 @@
       "source": [
         "content/easy_other/easy_structures.lua",
         "content/modmain.lua",
-        "原版 scripts.zip：scripts/recipes.lua"
+        "原版 scripts.zip：scripts/recipes.lua",
+        "content/scripts/mannequinfollowercompat2hm.lua"
       ],
       "configKeys": [
         "enable easy mode",
         "mannequin swap follower"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "equipment-repair",
@@ -1613,7 +1618,7 @@
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "luck-adjustment",
@@ -2093,7 +2098,7 @@
         "plant_change",
         "animal_change"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "role-woodie",
@@ -2724,7 +2729,8 @@
         "content/modmain.lua",
         "content/easy_role/rightaction.lua",
         "content/easy_role/rightselfaction.lua",
-        "content/easy_role/role_common.lua"
+        "content/easy_role/role_common.lua",
+        "content/common/um_compat_fixes.lua"
       ],
       "configKeys": [
         "ctrl disable right",
@@ -2732,7 +2738,7 @@
         "All Right Dodge",
         "avoidselfdmg"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "character-mode-switches",
@@ -2805,13 +2811,14 @@
         "content/modinfo.lua",
         "content/modmain.lua",
         "content/shadowworld.lua",
-        "content/scripts/prefabs/shadowhutch2hm.lua"
+        "content/scripts/prefabs/shadowhutch2hm.lua",
+        "content/role/wendy.lua"
       ],
       "configKeys": [
         "Shadow World",
         "Shadow Animals"
       ],
-      "auditedVersion": "2.8.15.0.34"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "world-shadow-target",
@@ -2827,7 +2834,8 @@
         "Shadow Epic Far Range",
         "Epic Shadow Far Range",
         "Shadow Harder Level"
-      ]
+      ],
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "world-shadow-weaken",
@@ -3563,7 +3571,9 @@
         "DST scripts.zip/scripts/prefabs/bearger.lua",
         "DST scripts.zip/scripts/prefabs/sleepcloud.lua",
         "DST scripts.zip/scripts/prefabs/sporecloud.lua",
-        "DST scripts.zip/scripts/tuning.lua"
+        "DST scripts.zip/scripts/tuning.lua",
+        "content/epic/bearger_foods2hm.lua",
+        "content/scripts/prefabs/bearger_quake2hm.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3577,7 +3587,7 @@
         "lunar shadow items",
         "Shadow World"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "boss-dragonfly",
@@ -4277,7 +4287,7 @@
         "Winona Electrical Upgrades",
         "Winona Generator Ground Charging"
       ],
-      "auditedVersion": "2.8.15.1.52"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "walter-moonglass-rounds",
@@ -4614,10 +4624,11 @@
       "id": "winged-backpack",
       "source": [
         "content/common/winged_backpack.lua",
-        "content/scripts/prefabs/winged_backpack2hm.lua"
+        "content/scripts/prefabs/winged_backpack2hm.lua",
+        "content/init/hover.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.60"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "fried-yogurt",
@@ -4643,7 +4654,7 @@
         "content/scripts/prefabs/frosttooth2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "omega-set",
@@ -4655,7 +4666,7 @@
         "content/scripts/bootlegnonslip2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "ancient-headdress",
@@ -4665,7 +4676,7 @@
         "content/scripts/prefabs/ancient_headdress2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "doom-spear",
@@ -4676,7 +4687,7 @@
         "content/easy_other/easy_structures.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "sweet-dream",
@@ -4687,7 +4698,7 @@
         "content/common/food_util.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.67"
     },
     {
       "id": "zenith-ancient-boat",
