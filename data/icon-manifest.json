@@ -287,6 +287,10 @@
     "path": "assets/icons/barnacle.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
+  "boatpatch": {
+    "path": "assets/icons/boatpatch.png",
+    "source": "DST images.zip/images/inventoryimages1.tex"
+  },
   "book_tentacles": {
     "path": "assets/icons/book_tentacles.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
@@ -321,6 +325,10 @@
   },
   "book_moon": {
     "path": "assets/icons/book_moon.png",
+    "source": "DST images.zip/images/inventoryimages1.tex"
+  },
+  "boat_ancient_item": {
+    "path": "assets/icons/boat_ancient_item.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
   "blowdart_pipe": {
@@ -2019,6 +2027,10 @@
     "path": "assets/icons/sb_shark.png",
     "source": "DST images.zip/images/scrapbook_icons3.tex"
   },
+  "ancient_headdress2hm": {
+    "path": "assets/icons/ancient_headdress2hm.png",
+    "source": "content/images/inventoryimages/ancient_headdress2hm.tex"
+  },
   "bearger_plush2hm": {
     "path": "assets/icons/bearger_plush2hm.png",
     "source": "content/images/inventoryimages/bearger_plush2hm.tex"
@@ -2070,6 +2082,10 @@
   "devil_heart2hm": {
     "path": "assets/icons/devil_heart2hm.png",
     "source": "content/images/inventoryimages/devil_heart2hm.tex"
+  },
+  "doom_spear2hm": {
+    "path": "assets/icons/doom_spear2hm.png",
+    "source": "content/images/inventoryimages/doom_spear2hm.tex"
   },
   "driedveggiemeatpie2hm": {
     "path": "assets/icons/driedveggiemeatpie2hm.png",
@@ -2178,6 +2194,10 @@
   "smallplantmeat_dried2hm": {
     "path": "assets/icons/smallplantmeat_dried2hm.png",
     "source": "content/images/inventoryimages/smallplantmeat_dried2hm.tex"
+  },
+  "sweetdream2hm": {
+    "path": "assets/icons/sweetdream2hm.png",
+    "source": "content/images/inventoryimages/sweetdream2hm.tex"
   },
   "sword_vortex2hm": {
     "path": "assets/icons/sword_vortex2hm.png",
