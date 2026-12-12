@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.67",
-  "checkedAt": "2026-12-09",
+  "version": "2.8.15.1.75",
+  "checkedAt": "2026-12-12",
   "targetedRefresh": [
     "role-winona",
     "winona-toolbox",
@@ -116,7 +116,15 @@
     "um-item-compatibility",
     "boss-bearger",
     "mannequin-followers",
-    "world-shadow-target"
+    "world-shadow-target",
+    "tempering-shrine",
+    "bramble-saddle",
+    "crashlands-fish",
+    "riding-danger",
+    "boss-antlion",
+    "mechanic-epic-ruin",
+    "attack-interval",
+    "random-seeds"
   ],
   "articles": [
     {
@@ -153,7 +161,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.26"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "faq",
@@ -180,7 +188,7 @@
         "role_nerf",
         "combat"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "armor",
@@ -197,7 +205,7 @@
         "monster_change",
         "epic_armor_5"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "world-exchange",
@@ -459,7 +467,7 @@
         "Seeds Weed Chance",
         "fooddata_change"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "mod-interface",
@@ -523,7 +531,7 @@
         "monster_change",
         "sharkboi"
       ],
-      "auditedVersion": "2.8.15.1.52"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "eternal-boots",
@@ -1618,7 +1626,7 @@
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.67"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "luck-adjustment",
@@ -2042,7 +2050,9 @@
         "content/scripts/wx78config2hm.lua",
         "content/scripts/wx78draft2hm.lua",
         "content/scripts/wx78draftmotion2hm.lua",
-        "content/scripts/wx78draftpower2hm.lua"
+        "content/scripts/wx78draftpower2hm.lua",
+        "content/scripts/wx78draftcircuits2hm.lua",
+        "content/scripts/wx78draftfusion2hm.lua"
       ],
       "configKeys": [
         "enable easy mode",
@@ -2066,7 +2076,7 @@
         "WX-78 Circuit Synergy",
         "WX-78 Moongleam Chassis"
       ],
-      "auditedVersion": "2.8.15.1.60"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "role-wickerbottom",
@@ -2330,7 +2340,7 @@
         "walter",
         "ctrl disable right"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "role-wortox",
@@ -2643,12 +2653,15 @@
         "content/modinfo.lua",
         "content/modmain.lua",
         "content/role/riding_hunger.lua",
-        "content/easy_role/rightaction.lua"
+        "content/easy_role/rightaction.lua",
+        "content/role/riding_terrain.lua"
       ],
       "configKeys": [
         "riding_hunger",
-        "beefalo Dodge"
-      ]
+        "beefalo Dodge",
+        "riding_terrain"
+      ],
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "attack-interval",
@@ -2659,7 +2672,8 @@
       ],
       "configKeys": [
         "norunattack"
-      ]
+      ],
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "delayed-leave",
@@ -3026,7 +3040,7 @@
         "monster_change",
         "wall_destroy"
       ],
-      "auditedVersion": "2.8.15.0.25"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "creature-boss-truce",
@@ -3225,7 +3239,9 @@
         "DST scripts.zip/scripts/prefabs/daywalker2.lua",
         "DST scripts.zip/scripts/tuning.lua",
         "content/epic/nightmare_werepig.lua",
-        "content/common/tempering_gear.lua"
+        "content/common/tempering_gear.lua",
+        "content/scripts/prefabs/nightmare_werepig_pounce_shadow2hm.lua",
+        "content/scripts/prefabs/wild_bite_buff2hm.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3237,7 +3253,7 @@
         "daywalker2",
         "nightmare_werepig"
       ],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "creature-otter",
@@ -3546,7 +3562,8 @@
         "content/extra/extra.lua",
         "DST scripts.zip/scripts/prefabs/antlion.lua",
         "DST scripts.zip/scripts/prefabs/antlion_spawner.lua",
-        "DST scripts.zip/scripts/tuning.lua"
+        "DST scripts.zip/scripts/tuning.lua",
+        "content/role/riding_terrain.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3558,9 +3575,10 @@
         "boss_damage",
         "boss_attackspeed",
         "Shadow World",
-        "Turf-Raiser Helm Plant Tree Cone"
+        "Turf-Raiser Helm Plant Tree Cone",
+        "riding_terrain"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "boss-bearger",
@@ -3693,15 +3711,17 @@
         "content/scripts/brains/sharkboibrain2hm.lua",
         "原版 scripts.zip：scripts/prefabs/sharkboi.lua",
         "原版 scripts.zip：scripts/components/sharkboimanager.lua",
-        "原版 scripts.zip：scripts/tuning.lua"
+        "原版 scripts.zip：scripts/tuning.lua",
+        "content/role/riding_terrain.lua"
       ],
       "configKeys": [
         "enable hard mode",
         "monster_change",
         "sharkboi",
-        "Shadow World"
+        "Shadow World",
+        "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.62"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "boss-shadow-chess",
@@ -3917,7 +3937,8 @@
       ],
       "configKeys": [
         "epic_ruin"
-      ]
+      ],
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "mechanic-extra-stats",
@@ -4618,7 +4639,7 @@
         "zenith_ocean_waves",
         "zenith_nightvision_characters"
       ],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "winged-backpack",
@@ -4654,7 +4675,7 @@
         "content/scripts/prefabs/frosttooth2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.67"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "omega-set",
@@ -4666,7 +4687,7 @@
         "content/scripts/bootlegnonslip2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.67"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "ancient-headdress",
@@ -4684,10 +4705,11 @@
         "content/common/tempering_gear.lua",
         "content/scripts/temperinggear2hm.lua",
         "content/scripts/prefabs/doom_spear2hm.lua",
-        "content/easy_other/easy_structures.lua"
+        "content/easy_other/easy_structures.lua",
+        "content/monster/common.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.67"
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "sweet-dream",
@@ -4713,6 +4735,39 @@
         "zenith_world"
       ],
       "auditedVersion": "2.8.15.1.66"
+    },
+    {
+      "id": "tempering-shrine",
+      "source": [
+        "content/common/tempering_shrine.lua",
+        "content/scripts/temperingshrine2hm.lua",
+        "content/scripts/prefabs/tempering_shrine2hm.lua",
+        "content/monster/shadowleech.lua",
+        "content/modworldgenmain.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.75"
+    },
+    {
+      "id": "bramble-saddle",
+      "source": [
+        "content/common/saddle_bramble.lua",
+        "content/scripts/saddlebramble2hm.lua",
+        "content/scripts/prefabs/saddle_bramble2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.75"
+    },
+    {
+      "id": "crashlands-fish",
+      "source": [
+        "content/common/crashlands_fish.lua",
+        "content/scripts/crashlandsfish2hm.lua",
+        "content/scripts/parryweapon2hm.lua",
+        "content/scripts/prefabs/crashlands_fish2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.75"
     },
     {
       "id": "update-2-8-15-1-66",
@@ -8483,9 +8538,19 @@
       ]
     },
     {
+      "key": "riding_terrain",
+      "id": "cfg-ed8a70e26c9b",
+      "sourceLine": 1235,
+      "status": "documented",
+      "requires": [
+        "enable hard mode",
+        "role_nerf"
+      ]
+    },
+    {
       "key": "recipe_add_material",
       "id": "cfg-468860c443bb",
-      "sourceLine": 1234,
+      "sourceLine": 1250,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8495,7 +8560,7 @@
     {
       "key": "clock_peril",
       "id": "cfg-c4c4aa299ac2",
-      "sourceLine": 1252,
+      "sourceLine": 1268,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8505,7 +8570,7 @@
     {
       "key": "taste",
       "id": "cfg-270fdbaac5af",
-      "sourceLine": 1261,
+      "sourceLine": 1277,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8515,7 +8580,7 @@
     {
       "key": "willow",
       "id": "cfg-ca70918e5246",
-      "sourceLine": 1265,
+      "sourceLine": 1281,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8525,7 +8590,7 @@
     {
       "key": "Willow Ember Burn",
       "id": "cfg-1dc33c969566",
-      "sourceLine": 1267,
+      "sourceLine": 1283,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8535,7 +8600,7 @@
     {
       "key": "Willow Wet Bernie",
       "id": "cfg-4769d9a7772c",
-      "sourceLine": 1270,
+      "sourceLine": 1286,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8545,7 +8610,7 @@
     {
       "key": "wolfgang",
       "id": "cfg-ec337a44813c",
-      "sourceLine": 1273,
+      "sourceLine": 1289,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8555,7 +8620,7 @@
     {
       "key": "wendy",
       "id": "cfg-5d0eb97e8e84",
-      "sourceLine": 1275,
+      "sourceLine": 1291,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8565,7 +8630,7 @@
     {
       "key": "WX-78 Hard",
       "id": "cfg-d307b0ddb6e0",
-      "sourceLine": 1278,
+      "sourceLine": 1294,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8575,7 +8640,7 @@
     {
       "key": "WX-78 Circuit Power",
       "id": "cfg-219959a78046",
-      "sourceLine": 1280,
+      "sourceLine": 1296,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8586,7 +8651,7 @@
     {
       "key": "WX-78 Circuit Durability",
       "id": "cfg-1efc1e9ed1c3",
-      "sourceLine": 1282,
+      "sourceLine": 1298,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8597,7 +8662,7 @@
     {
       "key": "WX-78 Circuit Balance",
       "id": "cfg-9cc09e33faaf",
-      "sourceLine": 1284,
+      "sourceLine": 1300,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8608,7 +8673,7 @@
     {
       "key": "WX-78 Thermal Circuits",
       "id": "cfg-f775d5ea5338",
-      "sourceLine": 1286,
+      "sourceLine": 1302,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8619,7 +8684,7 @@
     {
       "key": "WX-78 Circuit Ram",
       "id": "cfg-bcc820662d42",
-      "sourceLine": 1288,
+      "sourceLine": 1304,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8630,7 +8695,7 @@
     {
       "key": "WX-78 Circuit Synergy",
       "id": "cfg-a4870eb38beb",
-      "sourceLine": 1291,
+      "sourceLine": 1306,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8641,7 +8706,7 @@
     {
       "key": "WX-78 Moongleam Chassis",
       "id": "cfg-8a7826cc647d",
-      "sourceLine": 1293,
+      "sourceLine": 1308,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8652,7 +8717,7 @@
     {
       "key": "wickerbottom",
       "id": "cfg-9992f767ce6b",
-      "sourceLine": 1300,
+      "sourceLine": 1315,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8662,7 +8727,7 @@
     {
       "key": "wigfrid",
       "id": "cfg-ae1c69fee337",
-      "sourceLine": 1307,
+      "sourceLine": 1322,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8672,7 +8737,7 @@
     {
       "key": "beefalo Dodge",
       "id": "cfg-ebe989307f40",
-      "sourceLine": 1309,
+      "sourceLine": 1324,
       "status": "mismatch",
       "requires": [
         "enable easy mode",
@@ -8683,7 +8748,7 @@
     {
       "key": "webber",
       "id": "cfg-6ab4ede97338",
-      "sourceLine": 1311,
+      "sourceLine": 1326,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8693,7 +8758,7 @@
     {
       "key": "warly",
       "id": "cfg-63527f1e0273",
-      "sourceLine": 1312,
+      "sourceLine": 1327,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8703,7 +8768,7 @@
     {
       "key": "walter",
       "id": "cfg-f18f9d8baa2f",
-      "sourceLine": 1314,
+      "sourceLine": 1329,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8713,7 +8778,7 @@
     {
       "key": "wixie",
       "id": "cfg-013ce563a5e5",
-      "sourceLine": 1316,
+      "sourceLine": 1331,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8723,7 +8788,7 @@
     {
       "key": "maxwell",
       "id": "cfg-9c421d03fe85",
-      "sourceLine": 1319,
+      "sourceLine": 1334,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8733,7 +8798,7 @@
     {
       "key": "wortox",
       "id": "cfg-688c15f667ed",
-      "sourceLine": 1321,
+      "sourceLine": 1336,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8743,7 +8808,7 @@
     {
       "key": "wormwood",
       "id": "cfg-0bd4493982a1",
-      "sourceLine": 1322,
+      "sourceLine": 1337,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8753,7 +8818,7 @@
     {
       "key": "wurt",
       "id": "cfg-390dcb8df389",
-      "sourceLine": 1324,
+      "sourceLine": 1339,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8763,7 +8828,7 @@
     {
       "key": "wanda",
       "id": "cfg-47d8e1c6a8a6",
-      "sourceLine": 1328,
+      "sourceLine": 1343,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8773,7 +8838,7 @@
     {
       "key": "legion_shield",
       "id": "cfg-80b5b26c0fd1",
-      "sourceLine": 1329,
+      "sourceLine": 1344,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8783,7 +8848,7 @@
     {
       "key": "norunattack",
       "id": "cfg-84812d83299d",
-      "sourceLine": 1333,
+      "sourceLine": 1348,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8793,7 +8858,7 @@
     {
       "key": "delay_leave",
       "id": "cfg-bf537efd8cdc",
-      "sourceLine": 1337,
+      "sourceLine": 1352,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -8803,7 +8868,7 @@
     {
       "key": "weather_change",
       "id": "cfg-da816c6802bd",
-      "sourceLine": 1343,
+      "sourceLine": 1358,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -8812,7 +8877,7 @@
     {
       "key": "knobbly_tree",
       "id": "cfg-da1c4fc089d9",
-      "sourceLine": 1344,
+      "sourceLine": 1359,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8822,7 +8887,7 @@
     {
       "key": "temperature_change",
       "id": "cfg-50464f1de3dd",
-      "sourceLine": 1347,
+      "sourceLine": 1362,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8832,7 +8897,7 @@
     {
       "key": "dusk_change",
       "id": "cfg-61d41fd152b7",
-      "sourceLine": 1351,
+      "sourceLine": 1366,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8842,7 +8907,7 @@
     {
       "key": "moonlight",
       "id": "cfg-18cae9faeeb9",
-      "sourceLine": 1358,
+      "sourceLine": 1373,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8852,7 +8917,7 @@
     {
       "key": "sandstorm",
       "id": "cfg-dd06db31be1e",
-      "sourceLine": 1367,
+      "sourceLine": 1382,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8862,7 +8927,7 @@
     {
       "key": "moonisland",
       "id": "cfg-92a2976a1d0d",
-      "sourceLine": 1369,
+      "sourceLine": 1384,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8872,7 +8937,7 @@
     {
       "key": "random_seasons",
       "id": "cfg-80e8a0636bd6",
-      "sourceLine": 1375,
+      "sourceLine": 1390,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8882,7 +8947,7 @@
     {
       "key": "rain_change",
       "id": "cfg-af2a7613e21d",
-      "sourceLine": 1383,
+      "sourceLine": 1398,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8892,7 +8957,7 @@
     {
       "key": "summer_change",
       "id": "cfg-6de52a5552d3",
-      "sourceLine": 1387,
+      "sourceLine": 1402,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8902,7 +8967,7 @@
     {
       "key": "winter_change",
       "id": "cfg-49c10044e7ce",
-      "sourceLine": 1389,
+      "sourceLine": 1404,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8912,7 +8977,7 @@
     {
       "key": "autumn_change",
       "id": "cfg-15219934664d",
-      "sourceLine": 1392,
+      "sourceLine": 1407,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8922,7 +8987,7 @@
     {
       "key": "other_change",
       "id": "cfg-475f5a6f35aa",
-      "sourceLine": 1401,
+      "sourceLine": 1416,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -8931,7 +8996,7 @@
     {
       "key": "Harder Prototyper Recipe",
       "id": "cfg-310a9c14ef54",
-      "sourceLine": 1406,
+      "sourceLine": 1421,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8941,7 +9006,7 @@
     {
       "key": "Ice Flingomatic No Freezing",
       "id": "cfg-198df9ae9929",
-      "sourceLine": 1408,
+      "sourceLine": 1423,
       "status": "documented",
       "requires": [
         "enable easy mode"
@@ -8950,7 +9015,7 @@
     {
       "key": "Harder Prototyper Level",
       "id": "cfg-d7e00aa3f872",
-      "sourceLine": 1410,
+      "sourceLine": 1425,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8960,7 +9025,7 @@
     {
       "key": "Harder Distilled Knowledge",
       "id": "cfg-b2327f60e418",
-      "sourceLine": 1412,
+      "sourceLine": 1427,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8970,7 +9035,7 @@
     {
       "key": "sleepingbag",
       "id": "cfg-7dd0e8e79d07",
-      "sourceLine": 1414,
+      "sourceLine": 1429,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -8980,7 +9045,7 @@
     {
       "key": "moonrockidol",
       "id": "cfg-65ae834f0ff4",
-      "sourceLine": 1416,
+      "sourceLine": 1431,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -8990,7 +9055,7 @@
     {
       "key": "oceanlife",
       "id": "cfg-ab9ba9038f64",
-      "sourceLine": 1423,
+      "sourceLine": 1438,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9000,7 +9065,7 @@
     {
       "key": "worldgen",
       "id": "cfg-26f0d2fd6548",
-      "sourceLine": 1430,
+      "sourceLine": 1445,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9010,7 +9075,7 @@
     {
       "key": "clockwork_guard",
       "id": "cfg-264030de7217",
-      "sourceLine": 1441,
+      "sourceLine": 1456,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9020,7 +9085,7 @@
     {
       "key": "cave_entrance",
       "id": "cfg-e35b2cd07150",
-      "sourceLine": 1449,
+      "sourceLine": 1464,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9030,7 +9095,7 @@
     {
       "key": "ancient_statue",
       "id": "cfg-37cc7d23cf46",
-      "sourceLine": 1456,
+      "sourceLine": 1471,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9040,7 +9105,7 @@
     {
       "key": "ancient_altar",
       "id": "cfg-407ac6c54f75",
-      "sourceLine": 1460,
+      "sourceLine": 1475,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9050,7 +9115,7 @@
     {
       "key": "rocks_change",
       "id": "cfg-f9bbb7ef9f10",
-      "sourceLine": 1467,
+      "sourceLine": 1482,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9060,7 +9125,7 @@
     {
       "key": "cheap_wrap",
       "id": "cfg-140389612219",
-      "sourceLine": 1469,
+      "sourceLine": 1484,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9070,7 +9135,7 @@
     {
       "key": "food_change",
       "id": "cfg-4c57d8e7c077",
-      "sourceLine": 1472,
+      "sourceLine": 1487,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -9079,7 +9144,7 @@
     {
       "key": "fooddata_change",
       "id": "cfg-2346b778b3f0",
-      "sourceLine": 1473,
+      "sourceLine": 1488,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9089,7 +9154,7 @@
     {
       "key": "cooking_change",
       "id": "cfg-e2551966e148",
-      "sourceLine": 1477,
+      "sourceLine": 1492,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9099,7 +9164,7 @@
     {
       "key": "birds_change",
       "id": "cfg-6e9eb60a2bbc",
-      "sourceLine": 1489,
+      "sourceLine": 1504,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9109,7 +9174,7 @@
     {
       "key": "oceanfish_change",
       "id": "cfg-b14f4a24ebae",
-      "sourceLine": 1493,
+      "sourceLine": 1508,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9119,7 +9184,7 @@
     {
       "key": "container_live",
       "id": "cfg-71e647256262",
-      "sourceLine": 1497,
+      "sourceLine": 1512,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9129,7 +9194,7 @@
     {
       "key": "animal_change",
       "id": "cfg-70e1f4db8640",
-      "sourceLine": 1504,
+      "sourceLine": 1519,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9139,7 +9204,7 @@
     {
       "key": "beefalo",
       "id": "cfg-af77b735b39c",
-      "sourceLine": 1506,
+      "sourceLine": 1521,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9149,7 +9214,7 @@
     {
       "key": "koalefant",
       "id": "cfg-e1de877924e9",
-      "sourceLine": 1508,
+      "sourceLine": 1523,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9159,7 +9224,7 @@
     {
       "key": "Seeds Weed Chance",
       "id": "cfg-af61a6e6b458",
-      "sourceLine": 1510,
+      "sourceLine": 1525,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9169,7 +9234,7 @@
     {
       "key": "farm_plant_change",
       "id": "cfg-f3e3c4a69a9c",
-      "sourceLine": 1512,
+      "sourceLine": 1527,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9179,7 +9244,7 @@
     {
       "key": "farm",
       "id": "cfg-36a3bbe0659d",
-      "sourceLine": 1513,
+      "sourceLine": 1528,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9189,7 +9254,7 @@
     {
       "key": "nutrient",
       "id": "cfg-fc7f5552e1ab",
-      "sourceLine": 1515,
+      "sourceLine": 1530,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9199,7 +9264,7 @@
     {
       "key": "plant_change",
       "id": "cfg-1700732a2934",
-      "sourceLine": 1530,
+      "sourceLine": 1545,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9209,7 +9274,7 @@
     {
       "key": "action_change",
       "id": "cfg-2b1cd5a33ef6",
-      "sourceLine": 1534,
+      "sourceLine": 1549,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9219,7 +9284,7 @@
     {
       "key": "monster_change",
       "id": "cfg-3dfaa78f2356",
-      "sourceLine": 1537,
+      "sourceLine": 1552,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -9228,7 +9293,7 @@
     {
       "key": "wall_destroy",
       "id": "cfg-e63714659edd",
-      "sourceLine": 1538,
+      "sourceLine": 1553,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9238,7 +9303,7 @@
     {
       "key": "boss_no_fight",
       "id": "cfg-5173e2e5d634",
-      "sourceLine": 1542,
+      "sourceLine": 1557,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9248,7 +9313,7 @@
     {
       "key": "rangesupermonster",
       "id": "cfg-c892594abcb2",
-      "sourceLine": 1543,
+      "sourceLine": 1558,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9258,7 +9323,7 @@
     {
       "key": "specialsupermonster",
       "id": "cfg-418928aa2079",
-      "sourceLine": 1547,
+      "sourceLine": 1562,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9268,7 +9333,7 @@
     {
       "key": "calmfire",
       "id": "cfg-9a81d973a6c5",
-      "sourceLine": 1551,
+      "sourceLine": 1566,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9278,7 +9343,7 @@
     {
       "key": "nosrctarget",
       "id": "cfg-d1e0d5ac7f96",
-      "sourceLine": 1552,
+      "sourceLine": 1567,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9288,7 +9353,7 @@
     {
       "key": "moveattack",
       "id": "cfg-0b865b72ebdb",
-      "sourceLine": 1554,
+      "sourceLine": 1569,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9298,7 +9363,7 @@
     {
       "key": "flyingattack",
       "id": "cfg-e03d70101c5c",
-      "sourceLine": 1556,
+      "sourceLine": 1571,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9308,7 +9373,7 @@
     {
       "key": "bee",
       "id": "cfg-917ee46db0cd",
-      "sourceLine": 1558,
+      "sourceLine": 1573,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9318,7 +9383,7 @@
     {
       "key": "fruitfly",
       "id": "cfg-15728e26cbb4",
-      "sourceLine": 1559,
+      "sourceLine": 1574,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9328,7 +9393,7 @@
     {
       "key": "warg",
       "id": "cfg-01ba0e385d16",
-      "sourceLine": 1562,
+      "sourceLine": 1577,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9338,7 +9403,7 @@
     {
       "key": "walrus",
       "id": "cfg-3f4d0d242da2",
-      "sourceLine": 1568,
+      "sourceLine": 1583,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9348,7 +9413,7 @@
     {
       "key": "chess",
       "id": "cfg-8fe63c015a9b",
-      "sourceLine": 1571,
+      "sourceLine": 1586,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9358,7 +9423,7 @@
     {
       "key": "tentacle",
       "id": "cfg-7ee93cdab84d",
-      "sourceLine": 1578,
+      "sourceLine": 1593,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9368,7 +9433,7 @@
     {
       "key": "pigman",
       "id": "cfg-7b3ab85218ec",
-      "sourceLine": 1582,
+      "sourceLine": 1597,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9378,7 +9443,7 @@
     {
       "key": "otter",
       "id": "cfg-867ed8dcdfe8",
-      "sourceLine": 1586,
+      "sourceLine": 1601,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9388,7 +9453,7 @@
     {
       "key": "mimicreep",
       "id": "cfg-1a3ceb9d5004",
-      "sourceLine": 1588,
+      "sourceLine": 1603,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9398,7 +9463,7 @@
     {
       "key": "shark",
       "id": "cfg-4f90af664b82",
-      "sourceLine": 1592,
+      "sourceLine": 1607,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9408,7 +9473,7 @@
     {
       "key": "spider",
       "id": "cfg-640fb06193d8",
-      "sourceLine": 1594,
+      "sourceLine": 1609,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9418,7 +9483,7 @@
     {
       "key": "UM Widow",
       "id": "cfg-6879b9f6fcea",
-      "sourceLine": 1596,
+      "sourceLine": 1611,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9428,7 +9493,7 @@
     {
       "key": "lunarthrall_plant",
       "id": "cfg-47e88032a7bd",
-      "sourceLine": 1598,
+      "sourceLine": 1613,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9438,7 +9503,7 @@
     {
       "key": "shadowthrall",
       "id": "cfg-d8f5b9626f0b",
-      "sourceLine": 1600,
+      "sourceLine": 1615,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9448,7 +9513,7 @@
     {
       "key": "shadow_rift",
       "id": "cfg-6a00db918936",
-      "sourceLine": 1601,
+      "sourceLine": 1616,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9459,7 +9524,7 @@
     {
       "key": "monkey",
       "id": "cfg-ab87d24bdc74",
-      "sourceLine": 1603,
+      "sourceLine": 1618,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9469,7 +9534,7 @@
     {
       "key": "krampus",
       "id": "cfg-cd181cb66fc3",
-      "sourceLine": 1605,
+      "sourceLine": 1620,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9479,7 +9544,7 @@
     {
       "key": "crawlingshadow",
       "id": "cfg-61e1d5ca4276",
-      "sourceLine": 1609,
+      "sourceLine": 1624,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9489,7 +9554,7 @@
     {
       "key": "shadowbeak",
       "id": "cfg-82477d410f1d",
-      "sourceLine": 1613,
+      "sourceLine": 1628,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9499,7 +9564,7 @@
     {
       "key": "oceanshadow",
       "id": "cfg-27ca070c5695",
-      "sourceLine": 1616,
+      "sourceLine": 1631,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9509,7 +9574,7 @@
     {
       "key": "ruinsnightmare",
       "id": "cfg-045b706c7d03",
-      "sourceLine": 1618,
+      "sourceLine": 1633,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9519,7 +9584,7 @@
     {
       "key": "shadowleech",
       "id": "cfg-0ada3a9e2d55",
-      "sourceLine": 1622,
+      "sourceLine": 1637,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9529,7 +9594,7 @@
     {
       "key": "shadowthrall_centipede",
       "id": "cfg-65579cf009b0",
-      "sourceLine": 1630,
+      "sourceLine": 1645,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9539,7 +9604,7 @@
     {
       "key": "leif",
       "id": "cfg-c37e4453350f",
-      "sourceLine": 1631,
+      "sourceLine": 1646,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9549,7 +9614,7 @@
     {
       "key": "deerclops",
       "id": "cfg-055909fac7c4",
-      "sourceLine": 1632,
+      "sourceLine": 1647,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9559,7 +9624,7 @@
     {
       "key": "antlion",
       "id": "cfg-a4bd0fec5b67",
-      "sourceLine": 1638,
+      "sourceLine": 1653,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9569,7 +9634,7 @@
     {
       "key": "bearger",
       "id": "cfg-761a2d590658",
-      "sourceLine": 1639,
+      "sourceLine": 1654,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9579,7 +9644,7 @@
     {
       "key": "dragonfly",
       "id": "cfg-4a3db7484b59",
-      "sourceLine": 1640,
+      "sourceLine": 1655,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9589,7 +9654,7 @@
     {
       "key": "beequeen",
       "id": "cfg-83aca29791fc",
-      "sourceLine": 1645,
+      "sourceLine": 1660,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9599,7 +9664,7 @@
     {
       "key": "malbatross",
       "id": "cfg-ee1665f033bd",
-      "sourceLine": 1648,
+      "sourceLine": 1663,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9609,7 +9674,7 @@
     {
       "key": "klaus",
       "id": "cfg-d568b8cd7ef6",
-      "sourceLine": 1650,
+      "sourceLine": 1665,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9619,7 +9684,7 @@
     {
       "key": "crabking",
       "id": "cfg-9dbcfdf97102",
-      "sourceLine": 1653,
+      "sourceLine": 1668,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9629,7 +9694,7 @@
     {
       "key": "sharkboi",
       "id": "cfg-2f68f4740f95",
-      "sourceLine": 1661,
+      "sourceLine": 1676,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9639,7 +9704,7 @@
     {
       "key": "gestalt",
       "id": "cfg-a7ad9ce0c4a8",
-      "sourceLine": 1663,
+      "sourceLine": 1678,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9650,7 +9715,7 @@
     {
       "key": "shadowchesspieces",
       "id": "cfg-29d8a0592d97",
-      "sourceLine": 1667,
+      "sourceLine": 1682,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9660,7 +9725,7 @@
     {
       "key": "eyeofterror",
       "id": "cfg-0d6c8dc782cb",
-      "sourceLine": 1674,
+      "sourceLine": 1689,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9670,14 +9735,14 @@
     {
       "key": "nightmare_werepig",
       "id": "cfg-0c6473da45c7",
-      "sourceLine": 1675,
+      "sourceLine": 1690,
       "status": "documented",
       "requires": []
     },
     {
       "key": "daywalker2",
       "id": "cfg-63bf31d8b224",
-      "sourceLine": 1679,
+      "sourceLine": 1694,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9687,7 +9752,7 @@
     {
       "key": "toadstool",
       "id": "cfg-86ab4ba9e5fd",
-      "sourceLine": 1680,
+      "sourceLine": 1695,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9697,7 +9762,7 @@
     {
       "key": "alterguardian",
       "id": "cfg-75b575382683",
-      "sourceLine": 1683,
+      "sourceLine": 1698,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9707,7 +9772,7 @@
     {
       "key": "banicetiles",
       "id": "cfg-aab991335130",
-      "sourceLine": 1697,
+      "sourceLine": 1712,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9718,7 +9783,7 @@
     {
       "key": "old_alterguardian",
       "id": "cfg-9e5ca8e9fbfc",
-      "sourceLine": 1698,
+      "sourceLine": 1713,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9729,7 +9794,7 @@
     {
       "key": "alterguardian_phase4",
       "id": "cfg-a2673eb22124",
-      "sourceLine": 1700,
+      "sourceLine": 1715,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9739,7 +9804,7 @@
     {
       "key": "minotaur",
       "id": "cfg-dcb561296664",
-      "sourceLine": 1703,
+      "sourceLine": 1718,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9749,7 +9814,7 @@
     {
       "key": "atriumstalker",
       "id": "cfg-05511e058417",
-      "sourceLine": 1711,
+      "sourceLine": 1726,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9759,7 +9824,7 @@
     {
       "key": "epic_armor_5",
       "id": "cfg-8e3c459226ea",
-      "sourceLine": 1730,
+      "sourceLine": 1745,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9769,14 +9834,14 @@
     {
       "key": "epic_ruin",
       "id": "cfg-23309750dc31",
-      "sourceLine": 1757,
+      "sourceLine": 1772,
       "status": "documented",
       "requires": []
     },
     {
       "key": "poor_armor",
       "id": "cfg-beafda06b601",
-      "sourceLine": 1765,
+      "sourceLine": 1780,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9786,7 +9851,7 @@
     {
       "key": "pig_boss",
       "id": "cfg-f1282b4f4dc3",
-      "sourceLine": 1777,
+      "sourceLine": 1792,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9797,7 +9862,7 @@
     {
       "key": "Monster Harder Level",
       "id": "cfg-fcf00b43c764",
-      "sourceLine": 1781,
+      "sourceLine": 1796,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9807,7 +9872,7 @@
     {
       "key": "extra_change",
       "id": "cfg-3ff20b5a2bb0",
-      "sourceLine": 1785,
+      "sourceLine": 1800,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -9816,7 +9881,7 @@
     {
       "key": "boss_health",
       "id": "cfg-6d7533d7b3df",
-      "sourceLine": 1786,
+      "sourceLine": 1801,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9826,7 +9891,7 @@
     {
       "key": "boss_health_wixie",
       "id": "cfg-2d5c5631fc54",
-      "sourceLine": 1788,
+      "sourceLine": 1803,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9837,7 +9902,7 @@
     {
       "key": "boss_speed",
       "id": "cfg-f48accd864a1",
-      "sourceLine": 1802,
+      "sourceLine": 1817,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9847,7 +9912,7 @@
     {
       "key": "boss_attackanim",
       "id": "cfg-432ef913eafb",
-      "sourceLine": 1804,
+      "sourceLine": 1819,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9857,7 +9922,7 @@
     {
       "key": "boss_attackspeed",
       "id": "cfg-394cd3e7b1bf",
-      "sourceLine": 1808,
+      "sourceLine": 1823,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9867,7 +9932,7 @@
     {
       "key": "boss_attackrange",
       "id": "cfg-698e204292d0",
-      "sourceLine": 1810,
+      "sourceLine": 1825,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9877,7 +9942,7 @@
     {
       "key": "boss_damage",
       "id": "cfg-50de78cc838e",
-      "sourceLine": 1811,
+      "sourceLine": 1826,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9887,7 +9952,7 @@
     {
       "key": "boss_damagetake",
       "id": "cfg-347174416eff",
-      "sourceLine": 1812,
+      "sourceLine": 1827,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9897,7 +9962,7 @@
     {
       "key": "boss_damagetake2",
       "id": "cfg-3fa9643b0411",
-      "sourceLine": 1813,
+      "sourceLine": 1828,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9907,7 +9972,7 @@
     {
       "key": "boss_maxdamagetake",
       "id": "cfg-dcd51bd2eaf6",
-      "sourceLine": 1814,
+      "sourceLine": 1829,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9917,7 +9982,7 @@
     {
       "key": "boss_healthregen",
       "id": "cfg-55838e798cac",
-      "sourceLine": 1815,
+      "sourceLine": 1830,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9927,7 +9992,7 @@
     {
       "key": "boss_notfreezable",
       "id": "cfg-750b3148595b",
-      "sourceLine": 1816,
+      "sourceLine": 1831,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9937,7 +10002,7 @@
     {
       "key": "boss_notsleeper",
       "id": "cfg-ece34e0ee6c4",
-      "sourceLine": 1817,
+      "sourceLine": 1832,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9947,7 +10012,7 @@
     {
       "key": "boss_ocean",
       "id": "cfg-5c0df5880486",
-      "sourceLine": 1818,
+      "sourceLine": 1833,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9957,7 +10022,7 @@
     {
       "key": "boss_notenemyregen",
       "id": "cfg-ef0308ac946b",
-      "sourceLine": 1819,
+      "sourceLine": 1834,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -9967,7 +10032,7 @@
     {
       "key": "notboss_range",
       "id": "cfg-5abd22bf89d9",
-      "sourceLine": 1821,
+      "sourceLine": 1836,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9977,7 +10042,7 @@
     {
       "key": "notboss_health",
       "id": "cfg-34a88b1cf7d2",
-      "sourceLine": 1827,
+      "sourceLine": 1842,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9987,7 +10052,7 @@
     {
       "key": "notboss_speed",
       "id": "cfg-c9d668f8880d",
-      "sourceLine": 1828,
+      "sourceLine": 1843,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -9997,7 +10062,7 @@
     {
       "key": "notboss_attackanim",
       "id": "cfg-1e20f175359f",
-      "sourceLine": 1830,
+      "sourceLine": 1845,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10007,7 +10072,7 @@
     {
       "key": "notboss_attackspeed",
       "id": "cfg-2cf3efca856b",
-      "sourceLine": 1833,
+      "sourceLine": 1848,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10017,7 +10082,7 @@
     {
       "key": "notboss_attackrange",
       "id": "cfg-08e36203351d",
-      "sourceLine": 1835,
+      "sourceLine": 1850,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10027,7 +10092,7 @@
     {
       "key": "notboss_damage",
       "id": "cfg-24e238a80b9a",
-      "sourceLine": 1836,
+      "sourceLine": 1851,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10037,7 +10102,7 @@
     {
       "key": "notboss_damagetake",
       "id": "cfg-51a3d9500a9d",
-      "sourceLine": 1837,
+      "sourceLine": 1852,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -10047,7 +10112,7 @@
     {
       "key": "notboss_damagetake2",
       "id": "cfg-abf60b563aee",
-      "sourceLine": 1838,
+      "sourceLine": 1853,
       "status": "mismatch",
       "requires": [
         "enable hard mode",
@@ -10057,7 +10122,7 @@
     {
       "key": "notboss_maxdamagetake",
       "id": "cfg-8f27ff3173b9",
-      "sourceLine": 1839,
+      "sourceLine": 1854,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10067,7 +10132,7 @@
     {
       "key": "notboss_healthregen",
       "id": "cfg-16d33c94d751",
-      "sourceLine": 1840,
+      "sourceLine": 1855,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10077,7 +10142,7 @@
     {
       "key": "notboss_ocean",
       "id": "cfg-6962858f9527",
-      "sourceLine": 1841,
+      "sourceLine": 1856,
       "status": "documented",
       "requires": [
         "enable hard mode",
@@ -10087,7 +10152,7 @@
     {
       "key": "shengwuqishilu",
       "id": "cfg-c78c50d20c8f",
-      "sourceLine": 1843,
+      "sourceLine": 1858,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -10096,7 +10161,7 @@
     {
       "key": "shengwuqishilu2",
       "id": "cfg-b2a077e86cb9",
-      "sourceLine": 1847,
+      "sourceLine": 1862,
       "status": "documented",
       "requires": [
         "enable hard mode"
@@ -10105,7 +10170,7 @@
     {
       "key": "shengwuqishilu3",
       "id": "cfg-057c919f3f38",
-      "sourceLine": 1849,
+      "sourceLine": 1864,
       "status": "documented",
       "requires": [
         "enable hard mode"

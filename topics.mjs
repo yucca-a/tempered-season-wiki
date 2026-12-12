@@ -82,6 +82,7 @@ const newTemperedItems=new Set([
  'leafy-meat-dried','honey-jerky','dried-veggie-meat-pie',
  'winged-backpack','fried-yogurt','fruit-bowl','frosttooth','omega-set',
  'ancient-headdress','doom-spear','sweet-dream','zenith-ancient-boat',
+ 'tempering-shrine','bramble-saddle','crashlands-fish',
 ]);
 const temperedOverrides={
  'frostjaw':'creatures','containers':'mechanics','luck-adjustment':'mechanics','quick-transfer-hunger':'mechanics',
@@ -132,8 +133,8 @@ const creatureMechanics=new Set([
  'creature-elites','creature-walls','creature-boss-truce','creature-combat-calm',
  'creature-moving-attack','creature-flying','creature-poor-armor',
 ]);
-const newEquipment=new Set(['eternal-boots','anti-slip-boots','vortex-sword','dread-alarming-clock','winged-backpack','omega-set','ancient-headdress','doom-spear']);
-const newBuildings=new Set(['frost-shrine','mourning-tomb','winona-electrical-upgrades']);
+const newEquipment=new Set(['eternal-boots','anti-slip-boots','vortex-sword','dread-alarming-clock','winged-backpack','omega-set','ancient-headdress','doom-spear','bramble-saddle','crashlands-fish']);
+const newBuildings=new Set(['frost-shrine','mourning-tomb','winona-electrical-upgrades','tempering-shrine']);
 const newFood=new Set(['celestial-onion','small-candy','carrot-cake','four-season-fish-soup','dried-vegetables','shadowweaver-nightberry','dried-berries','devil-fruit','freeze-dried-food','dried-veggie-porridge','leafy-meat-dried','honey-jerky','dried-veggie-meat-pie','fried-yogurt','fruit-bowl','sweet-dream']);
 
 export function temperedTopic(article){

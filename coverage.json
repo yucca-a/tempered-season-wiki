@@ -1,9 +1,9 @@
 {
-  "articles": 389,
-  "configs": 465,
-  "choices": 3410,
+  "articles": 392,
+  "configs": 466,
+  "choices": 3414,
   "targetedRefresh": {
-    "version": "2.8.15.1.67",
+    "version": "2.8.15.1.75",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -119,50 +119,58 @@
       "um-item-compatibility",
       "boss-bearger",
       "mannequin-followers",
-      "world-shadow-target"
+      "world-shadow-target",
+      "tempering-shrine",
+      "bramble-saddle",
+      "crashlands-fish",
+      "riding-danger",
+      "boss-antlion",
+      "mechanic-epic-ruin",
+      "attack-interval",
+      "random-seeds"
     ],
-    "count": 115
+    "count": 123
   },
   "sourceAuditVersions": {
     "2.8.15.0.34": 18,
-    "2.8.15.1.26": 1,
-    "2.8.15.0.23": 19,
-    "2.8.15.0.25": 15,
-    "2.8.15.1.62": 7,
-    "2.8.14.97.4": 114,
-    "2.8.15.1.60": 7,
-    "2.8.15.1.67": 16,
-    "2.8.15.1.52": 6,
-    "2.8.15.1.66": 11,
-    "2.8.15.1.45": 8,
+    "2.8.15.1.75": 22,
+    "2.8.15.0.23": 18,
+    "2.8.15.0.25": 13,
+    "2.8.15.1.62": 6,
+    "2.8.14.97.4": 112,
+    "2.8.15.1.60": 6,
+    "2.8.15.1.67": 12,
+    "2.8.15.1.52": 5,
+    "2.8.15.1.66": 9,
+    "2.8.15.1.45": 7,
     "2.8.15.1.19": 3,
     "2.8.15.0.46": 4,
     "2.8.14.98.6": 1
   },
   "groups": 20,
-  "images": 564,
+  "images": 571,
   "itemAudit": {
-    "version": "2.8.15.1.67",
-    "articles": 71,
-    "items": 69,
+    "version": "2.8.15.1.75",
+    "articles": 73,
+    "items": 71,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.67",
-    "articles": 67,
+    "version": "2.8.15.1.75",
+    "articles": 68,
     "characters": 25,
-    "buildings": 22,
+    "buildings": 23,
     "bosses": 20,
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.67",
+    "version": "2.8.15.1.75",
     "articles": 59,
     "food": 26,
     "creatures": 33,
     "missing": []
   },
-  "notedSettings": 465,
+  "notedSettings": 466,
   "implementationDifferences": [
     {
       "key": "Portable Crock Pot Multi",

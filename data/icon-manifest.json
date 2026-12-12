@@ -2047,6 +2047,10 @@
     "path": "assets/icons/blue_cap_dryplants2hm.png",
     "source": "content/images/inventoryimages/blue_cap_dryplants2hm.tex"
   },
+  "bonkagong": {
+    "path": "assets/icons/bonkagong.png",
+    "source": "content/images/inventoryimages/bonkagong.tex"
+  },
   "bootleg2hm": {
     "path": "assets/icons/bootleg2hm.png",
     "source": "content/images/inventoryimages/bootleg2hm.tex"
@@ -2131,6 +2135,18 @@
     "path": "assets/icons/honeyjerky2hm.png",
     "source": "content/images/inventoryimages/honeyjerky2hm.tex"
   },
+  "jackagong": {
+    "path": "assets/icons/jackagong.png",
+    "source": "content/images/inventoryimages/jackagong.tex"
+  },
+  "megagong": {
+    "path": "assets/icons/megagong.png",
+    "source": "content/images/inventoryimages/megagong.tex"
+  },
+  "megagong_lure": {
+    "path": "assets/icons/megagong_lure.png",
+    "source": "content/images/inventoryimages/megagong_lure.tex"
+  },
   "minotaurhorn_shadow2hm": {
     "path": "assets/icons/minotaurhorn_shadow2hm.png",
     "source": "content/images/inventoryimages/minotaurhorn_shadow2hm.tex"
@@ -2179,6 +2195,10 @@
     "path": "assets/icons/red_cap_dryplants2hm.png",
     "source": "content/images/inventoryimages/red_cap_dryplants2hm.tex"
   },
+  "saddle_bramble2hm": {
+    "path": "assets/icons/saddle_bramble2hm.png",
+    "source": "content/images/inventoryimages/saddle_bramble2hm.tex"
+  },
   "smallcandy2hm": {
     "path": "assets/icons/smallcandy2hm.png",
     "source": "content/images/inventoryimages/smallcandy2hm.tex"
@@ -2211,6 +2231,10 @@
     "path": "assets/icons/sword_vortex_meowmere2hm.png",
     "source": "content/images/inventoryimages/sword_vortex_meowmere2hm.tex"
   },
+  "tempering_shrine2hm": {
+    "path": "assets/icons/tempering_shrine2hm.png",
+    "source": "content/images/inventoryimages/tempering_shrine2hm.tex"
+  },
   "tropicalbouillabaisse2hm": {
     "path": "assets/icons/tropicalbouillabaisse2hm.png",
     "source": "content/images/inventoryimages/tropicalbouillabaisse2hm.tex"
@@ -2222,6 +2246,10 @@
   "winona_toolbox2hm": {
     "path": "assets/icons/winona_toolbox2hm.png",
     "source": "content/images/inventoryimages/winona_toolbox2hm.tex"
+  },
+  "wobblygong": {
+    "path": "assets/icons/wobblygong.png",
+    "source": "content/images/inventoryimages/wobblygong.tex"
   },
   "frostshrine2hm": {
     "path": "assets/icons/frostshrine2hm.png",

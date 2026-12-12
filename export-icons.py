@@ -6,11 +6,14 @@ from pathlib import Path
 from zipfile import ZipFile
 import json
 import re
+import sys
 import xml.etree.ElementTree as ET
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(ROOT / 'work/test-python'))
 from PIL import Image
 from klei_texture import decode, web_crop
 
-ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'wiki/assets/icons'
 OUT.mkdir(parents=True, exist_ok=True)
 GAME = Path("D:/SteamLibrary/steamapps/common/Don't Starve Together/data/databundles")
@@ -298,6 +301,14 @@ labels.update({
     '甜蜜的梦': 'sweetdream2hm',
     '天顶古董船': 'boat_ancient_item',
     '天顶古董船套件': 'boat_ancient_item',
+    '淬炼神龛': 'tempering_shrine2hm',
+    '为爽-淬炼神龛': 'tempering_shrine2hm',
+    '荆棘鞍': 'saddle_bramble2hm',
+    '神兵鱼': 'megagong',
+    '爆鲸鱼': 'bonkagong',
+    '紫剑鱼': 'jackagong',
+    '摇摆鱼': 'wobblygong',
+    '神兵鱼鱼饵': 'megagong_lure',
 })
 labels.update(aliases)
 labels.update({'恐惧-警告表':'pocketwatch_weapon','织影夜莓':'devil_heart2hm','天体洋葱':'onion_celestial2hm','防滑·出逃腿靴':'bootleg_2hm','永恒·出逃腿靴':'bootleg2hm','薇诺娜的器械箱':'winona_toolbox2hm'})
