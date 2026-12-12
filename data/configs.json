@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.75",
-  "sourceHash": "0b8069dd5f1a8c460547047e4e69ca4a3065c93e033f03f8b66ead0c46bb9b9d",
+  "version": "2.8.15.1.76",
+  "sourceHash": "f74a8492c86ba4314c027ddfac60cce33887dbafba0783cd0f6082cfb20b2f19",
   "total": 466,
   "configs": [
     {
@@ -15485,7 +15485,7 @@
       "key": "nosrctarget",
       "label": "无端仇恨",
       "description": "危险非随从怪物无仇恨时被无来源攻击会仇恨附近玩家",
-      "default": true,
+      "default": false,
       "options": [
         {
           "label": "禁用",

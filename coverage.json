@@ -3,7 +3,7 @@
   "configs": 466,
   "choices": 3414,
   "targetedRefresh": {
-    "version": "2.8.15.1.75",
+    "version": "2.8.15.1.76",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -126,18 +126,19 @@
       "riding-danger",
       "boss-antlion",
       "mechanic-epic-ruin",
+      "creature-combat-calm",
       "attack-interval",
       "random-seeds"
     ],
-    "count": 123
+    "count": 124
   },
   "sourceAuditVersions": {
     "2.8.15.0.34": 18,
-    "2.8.15.1.75": 22,
+    "2.8.15.1.76": 23,
     "2.8.15.0.23": 18,
     "2.8.15.0.25": 13,
     "2.8.15.1.62": 6,
-    "2.8.14.97.4": 112,
+    "2.8.14.97.4": 111,
     "2.8.15.1.60": 6,
     "2.8.15.1.67": 12,
     "2.8.15.1.52": 5,
@@ -150,13 +151,13 @@
   "groups": 20,
   "images": 571,
   "itemAudit": {
-    "version": "2.8.15.1.75",
+    "version": "2.8.15.1.76",
     "articles": 73,
     "items": 71,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.75",
+    "version": "2.8.15.1.76",
     "articles": 68,
     "characters": 25,
     "buildings": 23,
@@ -164,7 +165,7 @@
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.75",
+    "version": "2.8.15.1.76",
     "articles": 59,
     "food": 26,
     "creatures": 33,

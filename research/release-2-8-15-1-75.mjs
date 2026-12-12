@@ -4,7 +4,7 @@
 // (combat/epic_armor_5/epic_ruin/wall_destroy/norunattack default off, random seeds weed chance 50%),
 // Frost Shrine audio rework, Zenith World Minotaur loot scope fix, UM Beta pyrite ceiling crash fix,
 // and Walter/childishness slingshot range fix.
-const version = '2.8.15.1.75';
+const version = '2.8.15.1.76';
 
 export function refreshRelease175(articles, notes) {
   const updated = [];
@@ -239,6 +239,7 @@ export function refreshRelease175(articles, notes) {
     'armor',
     'mechanic-epic-ruin',
     'creature-walls',
+    'creature-combat-calm',
     'attack-interval',
     'random-seeds',
   ]) {

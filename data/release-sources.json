@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.75",
+  "version": "2.8.15.1.76",
   "checkedAt": "2026-12-12",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.75 source. Each article retains its own review version.",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.76 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -37,7 +37,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "faq",
@@ -64,7 +64,7 @@
         "role_nerf",
         "combat"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "armor",
@@ -81,7 +81,7 @@
         "monster_change",
         "epic_armor_5"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "world-exchange",
@@ -250,7 +250,7 @@
         "Seeds Weed Chance",
         "fooddata_change"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "mod-interface",
@@ -304,7 +304,7 @@
         "monster_change",
         "sharkboi"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "eternal-boots",
@@ -692,7 +692,7 @@
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "shadow-beef-bell",
@@ -828,7 +828,7 @@
         "WX-78 Circuit Synergy",
         "WX-78 Moongleam Chassis"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "role-wickerbottom",
@@ -1016,7 +1016,7 @@
         "walter",
         "ctrl disable right"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "role-wortox",
@@ -1210,7 +1210,7 @@
         "beefalo Dodge",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "attack-interval",
@@ -1222,7 +1222,7 @@
       "configKeys": [
         "norunattack"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "revival-curse",
@@ -1368,7 +1368,23 @@
         "monster_change",
         "wall_destroy"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
+    },
+    {
+      "id": "creature-combat-calm",
+      "source": [
+        "content/modmain.lua",
+        "content/monster/calmfire.lua",
+        "content/common/common.lua",
+        "DST scripts.zip/scripts/tuning.lua"
+      ],
+      "configKeys": [
+        "enable hard mode",
+        "monster_change",
+        "calmfire",
+        "nosrctarget"
+      ],
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "creature-bees",
@@ -1421,7 +1437,7 @@
         "daywalker2",
         "nightmare_werepig"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "boss-antlion",
@@ -1446,7 +1462,7 @@
         "Turf-Raiser Helm Plant Tree Cone",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "boss-bearger",
@@ -1492,7 +1508,7 @@
         "Shadow World",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "boss-shadow-chess",
@@ -1573,7 +1589,7 @@
       "configKeys": [
         "epic_ruin"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "mechanic-extra-stats",
@@ -2018,7 +2034,7 @@
         "zenith_ocean_waves",
         "zenith_nightvision_characters"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "winged-backpack",
@@ -2054,7 +2070,7 @@
         "content/scripts/prefabs/frosttooth2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "omega-set",
@@ -2066,7 +2082,7 @@
         "content/scripts/bootlegnonslip2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "ancient-headdress",
@@ -2088,7 +2104,7 @@
         "content/monster/common.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "sweet-dream",
@@ -2125,7 +2141,7 @@
         "content/modworldgenmain.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "bramble-saddle",
@@ -2135,7 +2151,7 @@
         "content/scripts/prefabs/saddle_bramble2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "crashlands-fish",
@@ -2146,7 +2162,7 @@
         "content/scripts/prefabs/crashlands_fish2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     }
   ],
   "files": {
@@ -2235,8 +2251,8 @@
       "bytes": 19945
     },
     "content/common/um_compat_fixes.lua": {
-      "sha256": "fdcbb7efe42bc4a2ebe00627bad539184fabc81687ac51ce9eff4287c5ad879d",
-      "bytes": 33730
+      "sha256": "df2ab0198c64f62c09015db96094b645e755a87adf1a0aeaa1aaad74bfb0cfc7",
+      "bytes": 33859
     },
     "content/common/walter_wixie_slingshot.lua": {
       "sha256": "36616b23448bc3661de3031d6283985a726f46857c4949bc88f9737bae2b672f",
@@ -2515,8 +2531,8 @@
       "bytes": 808
     },
     "content/modinfo.lua": {
-      "sha256": "0b8069dd5f1a8c460547047e4e69ca4a3065c93e033f03f8b66ead0c46bb9b9d",
-      "bytes": 178118
+      "sha256": "f74a8492c86ba4314c027ddfac60cce33887dbafba0783cd0f6082cfb20b2f19",
+      "bytes": 178125
     },
     "content/modmain.lua": {
       "sha256": "ca7d59b5b1c1b7a67366d2b811d0a52410760e20fe1e12ea220f065744e853a5",
@@ -2533,6 +2549,10 @@
     "content/monster/bee.lua": {
       "sha256": "436f79b7484343033aa7108208f65247bcddf82f87886308b22f21fe1505b2e8",
       "bytes": 5174
+    },
+    "content/monster/calmfire.lua": {
+      "sha256": "508c4c7358e9f9504568abc2bd4561c103a9429bc56aa920696562fd95214f46",
+      "bytes": 4146
     },
     "content/monster/common.lua": {
       "sha256": "b099d5f9813b822e8e961d025ddf19a6835bd9f7e691e4b42811190cbfb96de7",

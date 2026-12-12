@@ -1,5 +1,5 @@
 {
-  "version": "2.8.15.1.75",
+  "version": "2.8.15.1.76",
   "checkedAt": "2026-12-12",
   "targetedRefresh": [
     "role-winona",
@@ -123,6 +123,7 @@
     "riding-danger",
     "boss-antlion",
     "mechanic-epic-ruin",
+    "creature-combat-calm",
     "attack-interval",
     "random-seeds"
   ],
@@ -161,7 +162,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "faq",
@@ -188,7 +189,7 @@
         "role_nerf",
         "combat"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "armor",
@@ -205,7 +206,7 @@
         "monster_change",
         "epic_armor_5"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "world-exchange",
@@ -467,7 +468,7 @@
         "Seeds Weed Chance",
         "fooddata_change"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "mod-interface",
@@ -531,7 +532,7 @@
         "monster_change",
         "sharkboi"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "eternal-boots",
@@ -1626,7 +1627,7 @@
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "luck-adjustment",
@@ -2076,7 +2077,7 @@
         "WX-78 Circuit Synergy",
         "WX-78 Moongleam Chassis"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "role-wickerbottom",
@@ -2340,7 +2341,7 @@
         "walter",
         "ctrl disable right"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "role-wortox",
@@ -2661,7 +2662,7 @@
         "beefalo Dodge",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "attack-interval",
@@ -2673,7 +2674,7 @@
       "configKeys": [
         "norunattack"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "delayed-leave",
@@ -3040,7 +3041,7 @@
         "monster_change",
         "wall_destroy"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "creature-boss-truce",
@@ -3069,7 +3070,7 @@
         "calmfire",
         "nosrctarget"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "creature-moving-attack",
@@ -3253,7 +3254,7 @@
         "daywalker2",
         "nightmare_werepig"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "creature-otter",
@@ -3578,7 +3579,7 @@
         "Turf-Raiser Helm Plant Tree Cone",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "boss-bearger",
@@ -3721,7 +3722,7 @@
         "Shadow World",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "boss-shadow-chess",
@@ -3938,7 +3939,7 @@
       "configKeys": [
         "epic_ruin"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "mechanic-extra-stats",
@@ -4639,7 +4640,7 @@
         "zenith_ocean_waves",
         "zenith_nightvision_characters"
       ],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "winged-backpack",
@@ -4675,7 +4676,7 @@
         "content/scripts/prefabs/frosttooth2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "omega-set",
@@ -4687,7 +4688,7 @@
         "content/scripts/bootlegnonslip2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "ancient-headdress",
@@ -4709,7 +4710,7 @@
         "content/monster/common.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "sweet-dream",
@@ -4746,7 +4747,7 @@
         "content/modworldgenmain.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "bramble-saddle",
@@ -4756,7 +4757,7 @@
         "content/scripts/prefabs/saddle_bramble2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "crashlands-fish",
@@ -4767,7 +4768,7 @@
         "content/scripts/prefabs/crashlands_fish2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.75"
+      "auditedVersion": "2.8.15.1.76"
     },
     {
       "id": "update-2-8-15-1-66",
