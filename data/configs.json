@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.81",
-  "sourceHash": "920e834d3cb5d437c9cbca76c35aa07077f3fa485a104e13bcebb85f25cce9aa",
+  "version": "2.8.15.1.82",
+  "sourceHash": "3086d82b419a54f7e8921561f0a2bf85e38235ba644040f412493e655a4c527e",
   "total": 466,
   "configs": [
     {
@@ -2908,7 +2908,7 @@
       "references": [
         {
           "file": "content/common/um_compat_fixes.lua",
-          "line": 143
+          "line": 155
         },
         {
           "file": "content/easy_other/um_patch.lua",
@@ -13419,7 +13419,7 @@
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
-          "line": 130
+          "line": 145
         },
         {
           "file": "content/modmain.lua",
@@ -13507,7 +13507,7 @@
       "references": [
         {
           "file": "content/easy_other/um_patch.lua",
-          "line": 130
+          "line": 145
         },
         {
           "file": "content/food/cooking.lua",
@@ -18093,7 +18093,7 @@
       "options": [
         {
           "label": "限伤兼容",
-          "description": "血量和每轮撤退阈值都按 BOSS 血量倍率增加。",
+          "description": "血量、每轮撤退阈值与虚弱时间都按 BOSS 血量倍率增加。",
           "value": "health"
         },
         {

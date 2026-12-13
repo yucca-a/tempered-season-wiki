@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.81",
+  "version": "2.8.15.1.82",
   "checkedAt": "2026-12-13",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.81 source. Each article retains its own review version.",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.82 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -11,7 +11,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "configuration",
@@ -37,7 +37,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "faq",
@@ -198,7 +198,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "food-values",
@@ -727,7 +727,7 @@
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "shadow-beef-bell",
@@ -1686,7 +1686,9 @@
       "source": [
         "content/extra/extra.lua",
         "content/extra/frostjaw_trade.lua",
-        "content/modmain.lua"
+        "content/modmain.lua",
+        "content/easy_other/um_patch.lua",
+        "content/modinfo.lua"
       ],
       "configKeys": [
         "extra_change",
@@ -1702,7 +1704,7 @@
         "notboss_range",
         "boss_health_wixie"
       ],
-      "auditedVersion": "2.8.15.0.46"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "world-player-temperature",
@@ -2258,10 +2260,11 @@
         "content/scripts/prefabs/tempering_shrine2hm.lua",
         "content/monster/shadowleech.lua",
         "content/modworldgenmain.lua",
-        "content/common/nirvana_set.lua"
+        "content/common/nirvana_set.lua",
+        "content/modservercreationmain.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "bramble-saddle",
@@ -2399,8 +2402,8 @@
       "bytes": 19945
     },
     "content/common/um_compat_fixes.lua": {
-      "sha256": "df2ab0198c64f62c09015db96094b645e755a87adf1a0aeaa1aaad74bfb0cfc7",
-      "bytes": 33859
+      "sha256": "1f67c1f1a05411602132b0ac40e599805cc57df4c1b936140b820a5cebc429d6",
+      "bytes": 34500
     },
     "content/common/walter_wixie_slingshot.lua": {
       "sha256": "36616b23448bc3661de3031d6283985a726f46857c4949bc88f9737bae2b672f",
@@ -2487,8 +2490,8 @@
       "bytes": 12279
     },
     "content/easy_other/um_patch.lua": {
-      "sha256": "1b393b851ca3d347983865d98f6ae489e9314201df756443a9d78e7bd90b3f28",
-      "bytes": 62895
+      "sha256": "d4eeea3aa80e390e2c320bbc5d8be64c555a97e01f80fcd75ab69be92614c75b",
+      "bytes": 63770
     },
     "content/easy_other/um_temperature_penalty.lua": {
       "sha256": "cf0d1d5aa0f6977d17e6dea047be8b4ca2bdaef0039c0b01bef80ae2bf690961",
@@ -2691,16 +2694,16 @@
       "bytes": 808
     },
     "content/modinfo.lua": {
-      "sha256": "920e834d3cb5d437c9cbca76c35aa07077f3fa485a104e13bcebb85f25cce9aa",
-      "bytes": 178476
+      "sha256": "3086d82b419a54f7e8921561f0a2bf85e38235ba644040f412493e655a4c527e",
+      "bytes": 178504
     },
     "content/modmain.lua": {
       "sha256": "1e07ed7fac860c8a155b3c3b6e99a215aec8e41025c5cd20624c61e25eba776e",
       "bytes": 39541
     },
     "content/modservercreationmain.lua": {
-      "sha256": "14669b3012876a2de21a3078b586212561b1a0e02f4f9f983c6b4bdbab6cc0e5",
-      "bytes": 13436
+      "sha256": "3e39db4344d3506fc9755992b499254752eca6a30885e7087ac796b6eaef219e",
+      "bytes": 15170
     },
     "content/modworldgenmain.lua": {
       "sha256": "a25ffebfbc0dc151396a882983b69caf8b70b40e25d08ea09dcddab1c4e705aa",

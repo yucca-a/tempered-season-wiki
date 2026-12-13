@@ -14,6 +14,7 @@ import { refreshRelease166 } from './research/release-2-8-15-1-66.mjs';
 import { refreshRelease167 } from './research/release-2-8-15-1-67.mjs';
 import { refreshRelease175 } from './research/release-2-8-15-1-75.mjs';
 import { refreshRelease181 } from './research/release-2-8-15-1-81.mjs';
+import { refreshRelease182 } from './research/release-2-8-15-1-82.mjs';
 import { refreshRelease25 } from './research/release-2-8-15-0-25.mjs';
 import { refreshDocumentationGaps } from './research/release-20261111-gaps.mjs';
 import { applyArticleTerminology, canonicalDocument } from './terminology.mjs';
@@ -160,6 +161,7 @@ for(const id of refreshRelease166(articles,notes))currentAuditIds.add(id);
 for(const id of refreshRelease167(articles,notes))currentAuditIds.add(id);
 for(const id of refreshRelease175(articles,notes))currentAuditIds.add(id);
 for(const id of refreshRelease181(articles,notes))currentAuditIds.add(id);
+for(const id of refreshRelease182(articles,notes))currentAuditIds.add(id);
 for(const article of articles.filter(a=>currentAuditIds.has(a.id))){
  if(article.category==='items')itemAuditIds.add(article.id);
  if(article.category==='characters'||article.category==='buildings'||article.id.startsWith('boss-'))entityAuditIds.add(article.id);

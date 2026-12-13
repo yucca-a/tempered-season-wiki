@@ -1,5 +1,5 @@
 {
-  "version": "2.8.15.1.81",
+  "version": "2.8.15.1.82",
   "checkedAt": "2026-12-13",
   "targetedRefresh": [
     "role-winona",
@@ -143,7 +143,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "configuration",
@@ -169,7 +169,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "faq",
@@ -395,7 +395,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "settings-guide",
@@ -1637,7 +1637,7 @@
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "luck-adjustment",
@@ -3965,7 +3965,9 @@
       "source": [
         "content/extra/extra.lua",
         "content/extra/frostjaw_trade.lua",
-        "content/modmain.lua"
+        "content/modmain.lua",
+        "content/easy_other/um_patch.lua",
+        "content/modinfo.lua"
       ],
       "configKeys": [
         "extra_change",
@@ -3981,7 +3983,7 @@
         "notboss_range",
         "boss_health_wixie"
       ],
-      "auditedVersion": "2.8.15.0.46"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "mechanic-extra-defense",
@@ -4773,10 +4775,11 @@
         "content/scripts/prefabs/tempering_shrine2hm.lua",
         "content/monster/shadowleech.lua",
         "content/modworldgenmain.lua",
-        "content/common/nirvana_set.lua"
+        "content/common/nirvana_set.lua",
+        "content/modservercreationmain.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.82"
     },
     {
       "id": "bramble-saddle",
@@ -4822,6 +4825,13 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.1.81"
+    },
+    {
+      "id": "update-2-8-15-1-82",
+      "source": [
+        "workshop/update-notes-2.8.15.1.82.txt"
+      ],
+      "configKeys": []
     },
     {
       "id": "update-2-8-15-1-81",
