@@ -47,6 +47,10 @@
     "path": "assets/icons/beehat.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
+  "cookiecutterhat": {
+    "path": "assets/icons/cookiecutterhat.png",
+    "source": "DST images.zip/images/inventoryimages1.tex"
+  },
   "book_fish": {
     "path": "assets/icons/book_fish.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
@@ -153,6 +157,10 @@
   },
   "berries_juicy": {
     "path": "assets/icons/berries_juicy.png",
+    "source": "DST images.zip/images/inventoryimages1.tex"
+  },
+  "blueprint_rare": {
+    "path": "assets/icons/blueprint_rare.png",
     "source": "DST images.zip/images/inventoryimages1.tex"
   },
   "boat_item": {
@@ -491,6 +499,10 @@
     "path": "assets/icons/eggplant.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "hermit_pearl": {
+    "path": "assets/icons/hermit_pearl.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "orangestaff": {
     "path": "assets/icons/orangestaff.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -721,6 +733,10 @@
   },
   "ghostlyelixir_shield": {
     "path": "assets/icons/ghostlyelixir_shield.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "hermit_cracked_pearl": {
+    "path": "assets/icons/hermit_cracked_pearl.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "oceanfish_medium_1_inv": {
@@ -1145,6 +1161,10 @@
   },
   "oceanfish_small_6_inv": {
     "path": "assets/icons/oceanfish_small_6_inv.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "driftwood_log": {
+    "path": "assets/icons/driftwood_log.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "oceanfish_medium_3_inv": {
@@ -2075,6 +2095,10 @@
     "path": "assets/icons/carrot_dryplants2hm.png",
     "source": "content/images/inventoryimages/carrot_dryplants2hm.tex"
   },
+  "charles_shadowfang2hm": {
+    "path": "assets/icons/charles_shadowfang2hm.png",
+    "source": "content/images/inventoryimages/charles_shadowfang2hm.tex"
+  },
   "corn_dryplants2hm": {
     "path": "assets/icons/corn_dryplants2hm.png",
     "source": "content/images/inventoryimages/corn_dryplants2hm.tex"
@@ -2139,6 +2163,10 @@
     "path": "assets/icons/jackagong.png",
     "source": "content/images/inventoryimages/jackagong.tex"
   },
+  "lanyugui_rod2hm": {
+    "path": "assets/icons/lanyugui_rod2hm.png",
+    "source": "content/images/inventoryimages/lanyugui_rod2hm.tex"
+  },
   "megagong": {
     "path": "assets/icons/megagong.png",
     "source": "content/images/inventoryimages/megagong.tex"
@@ -2158,6 +2186,18 @@
   "nightberry_fuelweaver2hm": {
     "path": "assets/icons/nightberry_fuelweaver2hm.png",
     "source": "content/images/inventoryimages/nightberry_fuelweaver2hm.tex"
+  },
+  "nirvana_armor2hm": {
+    "path": "assets/icons/nirvana_armor2hm.png",
+    "source": "content/images/inventoryimages/nirvana_armor2hm.tex"
+  },
+  "nirvana_hat2hm": {
+    "path": "assets/icons/nirvana_hat2hm.png",
+    "source": "content/images/inventoryimages/nirvana_hat2hm.tex"
+  },
+  "nirvana_scale2hm": {
+    "path": "assets/icons/nirvana_scale2hm.png",
+    "source": "content/images/inventoryimages/nirvana_scale2hm.tex"
   },
   "omega_armor2hm": {
     "path": "assets/icons/omega_armor2hm.png",

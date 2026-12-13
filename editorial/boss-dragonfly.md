@@ -49,10 +49,11 @@
 | 红宝石、蓝宝石 | 各 2 |
 | 紫、橙、黄、绿宝石 | 各 1，每种另有 50% 多 1 个 |
 | 熔岩虫卵 | 33% 概率 1 个 |
+| 涅槃龙鳞 | 2～4 个（通用掉落，暗影分身不掉，用于在供奉纯粹恐惧的淬炼神龛合成涅槃龙鳞套装） |
 
 ## 相关条目
 
-@相关 dragonfly-furnace eyeturret
+@相关 nirvana-set tempering-shrine dragonfly-furnace eyeturret
 
 ## 关于本页数值
 

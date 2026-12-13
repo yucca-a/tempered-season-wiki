@@ -162,7 +162,7 @@ robin_winter saddle_shadow sculptingtable security_pulse_cage_full seeds seeds_c
 slurtle_shellpieces spice_garlic spider_healer spider_hider spider_warrior spidereggsack steelwool trinket_1
 trinket_6 trinket_25 trunk_winter turf_marsh walrushat wetgoop woodcarvedhat wx78_shadowdrone_debuffer wx78module_light2
 wagpunkhat armorwagpunk shadow_battleaxe shadow_beef_bell slingshot slingshotammo_moonglass cookingrecipecard dock_kit mighty_gym winona_battery_high alterguardianhatshard
-boat_ancient_item boatpatch
+boat_ancient_item boatpatch driftwood_log cookiecutterhat hermit_pearl hermit_cracked_pearl blueprint_rare
 '''.split())
 # dryplants2hm uses the raw produce art, with two Quagmire sprite overrides.
 dry_plants = 'carrot corn pumpkin eggplant durian pomegranate dragonfruit watermelon tomato potato asparagus onion garlic pepper fig cave_banana cactus_meat'.split()
@@ -309,6 +309,13 @@ labels.update({
     '紫剑鱼': 'jackagong',
     '摇摆鱼': 'wobblygong',
     '神兵鱼鱼饵': 'megagong_lure',
+    '揽余归': 'lanyugui_rod2hm',
+    '涅槃龙鳞': 'nirvana_scale2hm',
+    '涅槃龙鳞盔': 'nirvana_hat2hm',
+    '涅槃龙鳞甲': 'nirvana_armor2hm',
+    '涅槃龙鳞套装': 'nirvana_hat2hm',
+    '暗影兽首': 'charles_shadowfang2hm',
+    '浮木': 'driftwood_log',
 })
 labels.update(aliases)
 labels.update({'恐惧-警告表':'pocketwatch_weapon','织影夜莓':'devil_heart2hm','天体洋葱':'onion_celestial2hm','防滑·出逃腿靴':'bootleg_2hm','永恒·出逃腿靴':'bootleg2hm','薇诺娜的器械箱':'winona_toolbox2hm'})
