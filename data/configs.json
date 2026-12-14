@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.82",
-  "sourceHash": "3086d82b419a54f7e8921561f0a2bf85e38235ba644040f412493e655a4c527e",
+  "version": "2.8.15.1.84",
+  "sourceHash": "46a706fa02755c37d2437d95317245755f20d5a3947ef0f4d8182d06c92bb593",
   "total": 466,
   "configs": [
     {
@@ -2719,19 +2719,19 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 1717
+          "line": 1725
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2062
+          "line": 2070
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4733
+          "line": 4741
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4961
+          "line": 4977
         }
       ]
     },
@@ -3029,7 +3029,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3935
+          "line": 3943
         }
       ]
     },
@@ -3057,7 +3057,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2577
+          "line": 2585
         }
       ]
     },
@@ -3118,7 +3118,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4794
+          "line": 4802
         }
       ]
     },
@@ -3247,7 +3247,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2708
+          "line": 2716
         }
       ]
     },
@@ -3275,7 +3275,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2703
+          "line": 2711
         }
       ]
     },
@@ -3303,7 +3303,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 1961
+          "line": 1969
         }
       ]
     },
@@ -3331,7 +3331,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2191
+          "line": 2199
         }
       ]
     },
@@ -3359,7 +3359,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2407
+          "line": 2415
         }
       ]
     },
@@ -3420,7 +3420,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2911
+          "line": 2919
         }
       ]
     },
@@ -3448,7 +3448,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3368
+          "line": 3376
         }
       ]
     },
@@ -3476,7 +3476,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3820
+          "line": 3828
         }
       ]
     },
@@ -3504,7 +3504,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4232
+          "line": 4240
         }
       ]
     },
@@ -3532,7 +3532,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4504
+          "line": 4512
         }
       ]
     },
@@ -3729,7 +3729,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4562
+          "line": 4570
         },
         {
           "file": "content/init/assets.lua",
@@ -4129,7 +4129,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4718
+          "line": 4726
         }
       ]
     },
@@ -17020,11 +17020,11 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4999
+          "line": 5015
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4999
+          "line": 5015
         },
         {
           "file": "content/modmain.lua",

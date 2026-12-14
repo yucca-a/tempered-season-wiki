@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.82",
-  "checkedAt": "2026-12-13",
+  "version": "2.8.15.1.84",
+  "checkedAt": "2026-12-14",
   "targetedRefresh": [
     "role-winona",
     "winona-toolbox",
@@ -132,7 +132,8 @@
     "multitool",
     "cartography-desk",
     "boss-lunar-possession",
-    "um-compat-equipment"
+    "um-compat-equipment",
+    "frostjaw"
   ],
   "articles": [
     {
@@ -143,7 +144,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "configuration",
@@ -169,7 +170,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "faq",
@@ -377,7 +378,8 @@
         "content/epic/sharkboi.lua",
         "content/modmain.lua",
         "DST scripts.zip/scripts/prefabs/sharkboi.lua",
-        "DST scripts.zip/scripts/tuning.lua"
+        "DST scripts.zip/scripts/tuning.lua",
+        "content/common/patch.lua"
       ],
       "configKeys": [
         "boss_health",
@@ -385,7 +387,7 @@
         "extra_change",
         "monster_change"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "about",
@@ -395,7 +397,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "settings-guide",
@@ -1107,7 +1109,8 @@
         "content/easy_other/easy_equipments.lua",
         "content/scripts/components/repairable2hm.lua",
         "原版 scripts.zip：scripts/recipes.lua、scripts/tuning.lua",
-        "content/scripts/weaponinfusionview2hm.lua"
+        "content/scripts/weaponinfusionview2hm.lua",
+        "content/easy_other/lunar_shadow_items.lua"
       ],
       "configKeys": [
         "enable easy mode",
@@ -1115,7 +1118,7 @@
         "Construction Amulet Repair Equip",
         "Nightsword Infused"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.83"
     },
     {
       "id": "infused-nightsword",
@@ -1631,13 +1634,16 @@
         "content/common/um_beta_zh.lua",
         "content/common/um_compat_fixes.lua",
         "content/easy_other/um_food_stats.lua",
-        "content/common/patch.lua"
+        "content/common/patch.lua",
+        "content/scripts/umcompatprofiles2hm.lua",
+        "content/scripts/umwortox2hm.lua",
+        "content/scripts/components/playerprox2hm.lua"
       ],
       "configKeys": [
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.83"
     },
     {
       "id": "luck-adjustment",
@@ -3731,7 +3737,8 @@
         "原版 scripts.zip：scripts/components/sharkboimanager.lua",
         "原版 scripts.zip：scripts/tuning.lua",
         "content/role/riding_terrain.lua",
-        "content/common/omega_set.lua"
+        "content/common/omega_set.lua",
+        "content/common/patch.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3740,7 +3747,7 @@
         "Shadow World",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "boss-shadow-chess",
@@ -4297,7 +4304,7 @@
         "lunar shadow items",
         "wendy"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.83"
     },
     {
       "id": "winona-toolbox",
@@ -4441,12 +4448,14 @@
       "id": "deeply-buried-compatibility",
       "source": [
         "content/role/hunger.lua",
-        "content/weather/autumn.lua"
+        "content/weather/autumn.lua",
+        "content/common/crashlands_fish.lua",
+        "content/scripts/crashlandsfish2hm.lua"
       ],
       "configKeys": [
         "autumn_change"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "knobbly-tree",
@@ -4800,7 +4809,7 @@
         "content/scripts/prefabs/crashlands_fish2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "lanyugui-rod",
@@ -4811,7 +4820,7 @@
         "content/easy_other/easy_structures.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "nirvana-set",
@@ -4825,6 +4834,20 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.1.81"
+    },
+    {
+      "id": "update-2-8-15-1-84",
+      "source": [
+        "workshop/update-notes-2.8.15.1.84.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-83",
+      "source": [
+        "workshop/update-notes-2.8.15.1.83.txt"
+      ],
+      "configKeys": []
     },
     {
       "id": "update-2-8-15-1-82",

@@ -1,9 +1,9 @@
 {
-  "articles": 400,
+  "articles": 402,
   "configs": 466,
   "choices": 3414,
   "targetedRefresh": {
-    "version": "2.8.15.1.82",
+    "version": "2.8.15.1.84",
     "articles": [
       "role-winona",
       "winona-toolbox",
@@ -135,37 +135,40 @@
       "multitool",
       "cartography-desk",
       "boss-lunar-possession",
-      "um-compat-equipment"
+      "um-compat-equipment",
+      "frostjaw"
     ],
-    "count": 131
+    "count": 132
   },
   "sourceAuditVersions": {
-    "2.8.15.1.82": 6,
-    "2.8.15.0.23": 17,
+    "2.8.15.1.84": 8,
+    "2.8.15.0.23": 16,
     "2.8.15.1.76": 15,
     "2.8.15.0.25": 12,
     "2.8.15.1.62": 6,
-    "2.8.14.97.4": 107,
+    "2.8.14.97.4": 106,
     "2.8.15.1.60": 6,
     "2.8.15.1.67": 11,
     "2.8.15.0.34": 16,
     "2.8.15.1.52": 5,
     "2.8.15.1.66": 7,
-    "2.8.15.1.81": 17,
-    "2.8.15.1.45": 7,
+    "2.8.15.1.81": 13,
+    "2.8.15.1.83": 3,
+    "2.8.15.1.45": 6,
     "2.8.15.1.19": 3,
-    "2.8.15.0.46": 3
+    "2.8.15.0.46": 3,
+    "2.8.15.1.82": 2
   },
   "groups": 20,
   "images": 581,
   "itemAudit": {
-    "version": "2.8.15.1.82",
+    "version": "2.8.15.1.84",
     "articles": 75,
     "items": 73,
     "missing": []
   },
   "entityAudit": {
-    "version": "2.8.15.1.82",
+    "version": "2.8.15.1.84",
     "articles": 68,
     "characters": 25,
     "buildings": 23,
@@ -173,7 +176,7 @@
     "missing": []
   },
   "lifeAudit": {
-    "version": "2.8.15.1.82",
+    "version": "2.8.15.1.84",
     "articles": 59,
     "food": 26,
     "creatures": 33,

@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.82",
-  "checkedAt": "2026-12-13",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.82 source. Each article retains its own review version.",
+  "version": "2.8.15.1.84",
+  "checkedAt": "2026-12-14",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.84 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -11,7 +11,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "configuration",
@@ -37,7 +37,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "faq",
@@ -191,6 +191,25 @@
       "auditedVersion": "2.8.15.1.67"
     },
     {
+      "id": "frostjaw",
+      "source": [
+        "content/extra/frostjaw_trade.lua",
+        "content/extra/extra.lua",
+        "content/epic/sharkboi.lua",
+        "content/modmain.lua",
+        "DST scripts.zip/scripts/prefabs/sharkboi.lua",
+        "DST scripts.zip/scripts/tuning.lua",
+        "content/common/patch.lua"
+      ],
+      "configKeys": [
+        "boss_health",
+        "sharkboi",
+        "extra_change",
+        "monster_change"
+      ],
+      "auditedVersion": "2.8.15.1.84"
+    },
+    {
       "id": "about",
       "source": [
         "README.md",
@@ -198,7 +217,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "food-values",
@@ -589,7 +608,8 @@
         "content/easy_other/easy_equipments.lua",
         "content/scripts/components/repairable2hm.lua",
         "原版 scripts.zip：scripts/recipes.lua、scripts/tuning.lua",
-        "content/scripts/weaponinfusionview2hm.lua"
+        "content/scripts/weaponinfusionview2hm.lua",
+        "content/easy_other/lunar_shadow_items.lua"
       ],
       "configKeys": [
         "enable easy mode",
@@ -597,7 +617,7 @@
         "Construction Amulet Repair Equip",
         "Nightsword Infused"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.83"
     },
     {
       "id": "infused-nightsword",
@@ -721,13 +741,16 @@
         "content/common/um_beta_zh.lua",
         "content/common/um_compat_fixes.lua",
         "content/easy_other/um_food_stats.lua",
-        "content/common/patch.lua"
+        "content/common/patch.lua",
+        "content/scripts/umcompatprofiles2hm.lua",
+        "content/scripts/umwortox2hm.lua",
+        "content/scripts/components/playerprox2hm.lua"
       ],
       "configKeys": [
         "um_patch",
         "um_beta_zh"
       ],
-      "auditedVersion": "2.8.15.1.82"
+      "auditedVersion": "2.8.15.1.83"
     },
     {
       "id": "shadow-beef-bell",
@@ -1565,7 +1588,8 @@
         "原版 scripts.zip：scripts/components/sharkboimanager.lua",
         "原版 scripts.zip：scripts/tuning.lua",
         "content/role/riding_terrain.lua",
-        "content/common/omega_set.lua"
+        "content/common/omega_set.lua",
+        "content/common/patch.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -1574,7 +1598,7 @@
         "Shadow World",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "boss-shadow-chess",
@@ -1782,7 +1806,7 @@
         "lunar shadow items",
         "wendy"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.83"
     },
     {
       "id": "winona-toolbox",
@@ -1926,12 +1950,14 @@
       "id": "deeply-buried-compatibility",
       "source": [
         "content/role/hunger.lua",
-        "content/weather/autumn.lua"
+        "content/weather/autumn.lua",
+        "content/common/crashlands_fish.lua",
+        "content/scripts/crashlandsfish2hm.lua"
       ],
       "configKeys": [
         "autumn_change"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "knobbly-tree",
@@ -2285,7 +2311,7 @@
         "content/scripts/prefabs/crashlands_fish2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "lanyugui-rod",
@@ -2296,7 +2322,7 @@
         "content/easy_other/easy_structures.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.84"
     },
     {
       "id": "nirvana-set",
@@ -2334,8 +2360,8 @@
       "bytes": 79632
     },
     "content/common/crashlands_fish.lua": {
-      "sha256": "a90e423ad126a691e5bce326a0db09499f2906714188ad3d453302ed2cef30a9",
-      "bytes": 76112
+      "sha256": "6a22b65da0ba3c86c27fe20a5be21f74b6ba26f3f5ec467695538ceabd940bd0",
+      "bytes": 82964
     },
     "content/common/curse.lua": {
       "sha256": "ae21938ad0f54c7260b5cf8def2de1e081ea705a758e7c8b3bbdb3fc13b9719a",
@@ -2374,8 +2400,8 @@
       "bytes": 14681
     },
     "content/common/patch.lua": {
-      "sha256": "de5670aa76975d1d430c9a1c21c76f709f7234b42f008e83ed959729eea47291",
-      "bytes": 51499
+      "sha256": "5b7ccad57c33357572766339031fa081ab94c0b6cb07461172c78f55d4e3a4b8",
+      "bytes": 60298
     },
     "content/common/plush_toys.lua": {
       "sha256": "38a9e5f2384a95bcb8b76c44966e119f95357c453dff0d4f6d09febfceff994a",
@@ -2438,8 +2464,8 @@
       "bytes": 238850
     },
     "content/easy_other/easy_equipments.lua": {
-      "sha256": "d1bee00571071a0a78199c9f7ae15be7e55a71000389263092fa218c6e0ef73f",
-      "bytes": 304153
+      "sha256": "50be4b1ed4b1267a0d8f957315d8a6d28f02b9d20e99ee8205c4891dbacc7451",
+      "bytes": 304829
     },
     "content/easy_other/easy_items.lua": {
       "sha256": "58a2effcb69aa720dda9e286bad92a112a671d045bc436e0caa797087eb832d0",
@@ -2466,8 +2492,8 @@
       "bytes": 32570
     },
     "content/easy_other/lunar_shadow_items.lua": {
-      "sha256": "e9750bc11398838e8867120c4e308b0238b6dabfc471e033bde9eb49f3a3a5be",
-      "bytes": 64063
+      "sha256": "fcec84b0dfaf8c3dc1cc85970dbc0929718aa7d9c7c21426e9020f402cc5e877",
+      "bytes": 64158
     },
     "content/easy_other/magician_private2hm.lua": {
       "sha256": "b74e3f0a18fdca3563073e966dfd7ebd2135b4ae74810b83c90c8b883a15a82f",
@@ -2646,8 +2672,8 @@
       "bytes": 32890
     },
     "content/epic/sharkboi.lua": {
-      "sha256": "79530c455379713366e6dc1e807a949f9c3a8efea1626480f320c975ab3eb767",
-      "bytes": 64495
+      "sha256": "b13f3d107db1dc451784f5da7b5c997820c08e36a3f5f9ccb6475abdfd9e0678",
+      "bytes": 66451
     },
     "content/epic/sword_lunarplant_moonfire2hm.lua": {
       "sha256": "7431edc2700a667ae1dd1ce6b1169516a38916e767d28677f6fab67741adffd2",
@@ -2694,7 +2720,7 @@
       "bytes": 808
     },
     "content/modinfo.lua": {
-      "sha256": "3086d82b419a54f7e8921561f0a2bf85e38235ba644040f412493e655a4c527e",
+      "sha256": "46a706fa02755c37d2437d95317245755f20d5a3947ef0f4d8182d06c92bb593",
       "bytes": 178504
     },
     "content/modmain.lua": {
@@ -2806,8 +2832,8 @@
       "bytes": 1159
     },
     "content/role/riding_terrain.lua": {
-      "sha256": "79d33d59414e59533dc0edecb7479ae9fef9546a5e038ce722f1691fcd645d96",
-      "bytes": 5354
+      "sha256": "099e7ee34ddbc284fa812f87db92b861a50ec08ca95f4869ab5f7b90a28d149a",
+      "bytes": 5487
     },
     "content/role/walter.lua": {
       "sha256": "dfb15e4f9f420fb48b78c28cb0e001f449236d94122f36e8957903d1d1f83d6f",
@@ -2905,6 +2931,10 @@
       "sha256": "5c23d809f3fe4d813eb923eabbbb3bdf6126575761d32abb80c4546f01e404c5",
       "bytes": 955
     },
+    "content/scripts/components/playerprox2hm.lua": {
+      "sha256": "84a9f1907d4d980804c604c7c3a2c52a41bcf0115aeafa096722d9c3b41c45f9",
+      "bytes": 8694
+    },
     "content/scripts/components/pollenmitedenspawner2hm.lua": {
       "sha256": "7c8715c144f369398a9a3325eb1d8eba8f12b72487914ddb0c4c8fe6ce05988c",
       "bytes": 5340
@@ -2942,8 +2972,8 @@
       "bytes": 9092
     },
     "content/scripts/crashlandsfish2hm.lua": {
-      "sha256": "f50c577c9b8a67ea872e6c2616a94419a826eb4520792bb48d3771809d24525f",
-      "bytes": 43796
+      "sha256": "2f0347d1e84b3ceb51901b2bd3a7adbf8e8d2c6e30a7121d4f7cc2b6763e8611",
+      "bytes": 43948
     },
     "content/scripts/difficultyrating2hm.lua": {
       "sha256": "18a31f82ce5f42ecf0cc72903a2d25fbe60dd72075992112c1ad3aa47b2562af",
@@ -3038,8 +3068,8 @@
       "bytes": 6323
     },
     "content/scripts/prefabs/bearger_plush2hm.lua": {
-      "sha256": "57e2c46683ad3727cf071454cdbf2b1c016e2e2856ea364e152bf14f2bcb3b68",
-      "bytes": 16196
+      "sha256": "5183d5930f18a01db2b467916e0568cb8743776b5cbeae09398023c418478c4b",
+      "bytes": 16359
     },
     "content/scripts/prefabs/bearger_quake2hm.lua": {
       "sha256": "a84a567125fcf333041f0ee55bcc1cf1f4504ef2fda67454572685c66edbaf48",
@@ -3162,8 +3192,8 @@
       "bytes": 2288
     },
     "content/scripts/prefabs/passive_shadow_fx2hm.lua": {
-      "sha256": "e945726209784b1aaa6bdea12c2df01850c2085ae8ffa85ee6cb5bea4c1ff933",
-      "bytes": 8673
+      "sha256": "53157b70a8ff632383a3b16fdb10984b51a78c9f3a2e9a153145414ede406e2f",
+      "bytes": 8639
     },
     "content/scripts/prefabs/pollenmites2hm.lua": {
       "sha256": "36e2a817e6eb642b8c52cf68d44c4e63fba8c9c6fde9f1e4f0ff1ffb2aca07a6",
@@ -3274,8 +3304,8 @@
       "bytes": 9094
     },
     "content/scripts/umcompatprofiles2hm.lua": {
-      "sha256": "5dcf481c00119c7b14bb3d29e28647c4b95ada01f9f5cf0bb029c00d98ea5d4c",
-      "bytes": 14926
+      "sha256": "88f43fedba4c23205c89ae225d80aa5d3371e428236799240b1539334e32eb0c",
+      "bytes": 15067
     },
     "content/scripts/umperformance2hm.lua": {
       "sha256": "7251e4f80f0e6d351f6ae0892432fcf379cfd1f51bbddabfcc3f46fd6be2b2c2",
@@ -3290,8 +3320,8 @@
       "bytes": 3847
     },
     "content/scripts/umwortox2hm.lua": {
-      "sha256": "00a4e25a37e94e741a9f4f7bb4f50165084e269e4474e7b7140caf9b225359c4",
-      "bytes": 3286
+      "sha256": "b477ade6c0f3782339a5e2efce8855688c5034dbc3b53c93bd7108e91ac8b45f",
+      "bytes": 3385
     },
     "content/scripts/weaponinfusionview2hm.lua": {
       "sha256": "507307d488acde1041e8c058de2fc7e9923a833db0d78beff1fe7b7cd32e88b9",
