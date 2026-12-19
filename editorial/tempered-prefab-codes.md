@@ -1,6 +1,6 @@
 <!-- basis: eaad590c7942 -->
 
-淬炼之季在游戏里注册的全部 264 个实体代码，按源码文件排列。用控制台生成物品、写配置或排查报错时，可以在这里查到准确的代码。
+淬炼之季在游戏里注册的全部实体代码，按源码文件排列。用控制台生成物品、写配置或排查报错时，可以在这里查到准确的代码。
 
 ## 怎么用
 
@@ -12,6 +12,7 @@
 
 | 注册文件 | 游戏代码 |
 | --- | --- |
+| antlion_sandfx2hm.lua | antlion_sandfx2hm |
 | backpackicon2hm.lua | backpackicon2hm |
 | battlesongbuffs.lua | buff_attackbuff、buff_kitespeed |
 | beargerrangeattackfx2hm.lua | beargerswipefx2hm、mutatedbeargerswipefx2hm |
@@ -42,14 +43,23 @@
 | electrical_shock2hm.lua | shockstundebuff、shockstundebuffimmunity |
 | eyeturret_safefire2hm.lua | eyeturret_safefire2hm |
 | food2hm.lua | carrotcake2hm、carrotcake2hm_spice_chili、carrotcake2hm_spice_garlic、carrotcake2hm_spice_salt、carrotcake2hm_spice_sugar、smallcandy2hm、smallcandy2hm_spice_chili、smallcandy2hm_spice_garlic、smallcandy2hm_spice_salt、smallcandy2hm_spice_sugar、tropicalbouillabaisse2hm、tropicalbouillabaisse2hm_spice_chili、tropicalbouillabaisse2hm_spice_garlic、tropicalbouillabaisse2hm_spice_salt、tropicalbouillabaisse2hm_spice_sugar |
+| frostazure_armor2hm.lua | frostazure_armor2hm |
+| frostazure_hat2hm.lua | frostazure_hat2hm |
 | frostcore2hm.lua | frostcore2hm |
 | frostshrine2hm.lua | frostshrine2hm、frostshrine2hm_placer、frostshrine_icebreaker2hm |
 | fx2hm.lua | defendfx2hm、grounddefendfx2hm |
+| glass_hammerpick2hm.lua | glass_hammerpick2hm |
+| glass_repair_fluid2hm.lua | glass_repair_fluid2hm |
+| glass_scythehoe2hm.lua | glass_scythehoe2hm |
+| glass_whip2hm.lua | glass_whip2hm |
 | groundpoundringfx2hm.lua | groundpoundring_fx2hm |
 | gulumi_bless2hm.lua | gulumi_bless2hm |
 | healthregenbuff2hm.lua | healthregenbuff2hm |
 | klaus2hm.lua | klaus2hm |
 | linefx2hm.lua | reticulelineshadow2hm |
+| lunar_infuser2hm.lua | lunar_infuser2hm、lunar_infuser2hm_item |
+| lunar_observatory2hm.lua | lunar_observatory2hm、lunar_observatory2hm_placer |
+| moondust2hm.lua | moondust2hm |
 | magician_private_container2hm.lua | magician_private_container2hm |
 | malbatross_feather2hm.lua | goose_feather2hm、malbatross_feather2hm |
 | mod_hardmode_deathcursedequip.lua | deathcurselight2hm、mod_hardmode_deathcursedequip、mod_hardmode_deathcursedequip_body、mod_hardmode_deathcursedequip_hands、mod_hardmode_deathcursedequip_head |
@@ -71,6 +81,10 @@
 | pocketwatch_heal2hm.lua | pocketwatch_heal2hm |
 | powdermonkeyP.lua | powder_monkey_p |
 | primemateP.lua | prime_mate_p |
+| rainbow_glasscutter2hm.lua | rainbow_glasscutter2hm |
+| rainbow_hammerpick2hm.lua | rainbow_hammerpick2hm |
+| rainbow_moonglassaxe2hm.lua | rainbow_moonglassaxe2hm |
+| rainbow_scythehoe2hm.lua | rainbow_scythehoe2hm |
 | ruinsnightmare_horn_attack2hm.lua | ruinsnightmare_horn_attack2hm |
 | ruinsnightmare_horn_circular_attack_2hm.lua | ruinsnightmare_horn_circular_attack_2hm |
 | saddle_bramble2hm.lua | saddle_bramble2hm |

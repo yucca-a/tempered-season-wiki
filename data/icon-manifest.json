@@ -503,14 +503,6 @@
     "path": "assets/icons/hermit_pearl.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "orangestaff": {
-    "path": "assets/icons/orangestaff.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "oceanfish_small_5_inv": {
-    "path": "assets/icons/oceanfish_small_5_inv.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "moonglassaxe": {
     "path": "assets/icons/moonglassaxe.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -555,10 +547,6 @@
     "path": "assets/icons/eyebrellahat.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "ghostlyelixir_lunar": {
-    "path": "assets/icons/ghostlyelixir_lunar.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "lunar_seed": {
     "path": "assets/icons/lunar_seed.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -567,8 +555,8 @@
     "path": "assets/icons/froglegs.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "oceanfish_small_9_inv": {
-    "path": "assets/icons/oceanfish_small_9_inv.png",
+  "oceanfish_medium_3_inv": {
+    "path": "assets/icons/oceanfish_medium_3_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "elixir_container": {
@@ -603,8 +591,8 @@
     "path": "assets/icons/giftwrap.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "ghostlyelixir_attack": {
-    "path": "assets/icons/ghostlyelixir_attack.png",
+  "oceanfish_medium_2_inv": {
+    "path": "assets/icons/oceanfish_medium_2_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "minerhat": {
@@ -663,16 +651,16 @@
     "path": "assets/icons/hammer.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "nightstick": {
+    "path": "assets/icons/nightstick.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "oceanfish_medium_8_inv": {
     "path": "assets/icons/oceanfish_medium_8_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "malbatross_feather": {
     "path": "assets/icons/malbatross_feather.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "ghostlyelixir_slowregen": {
-    "path": "assets/icons/ghostlyelixir_slowregen.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "oceanfish_medium_7_inv": {
@@ -701,10 +689,6 @@
   },
   "moon_tree_blossom": {
     "path": "assets/icons/moon_tree_blossom.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "onion_seeds": {
-    "path": "assets/icons/onion_seeds.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "moonrockidol": {
@@ -751,10 +735,6 @@
     "path": "assets/icons/moonstorm_static_item.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "orangeamulet": {
-    "path": "assets/icons/orangeamulet.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "mighty_gym": {
     "path": "assets/icons/mighty_gym.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -771,20 +751,12 @@
     "path": "assets/icons/hivehat.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "orangegem": {
-    "path": "assets/icons/orangegem.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "deserthat": {
     "path": "assets/icons/deserthat.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "greengem": {
     "path": "assets/icons/greengem.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "opalpreciousgem": {
-    "path": "assets/icons/opalpreciousgem.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "healingsalve": {
@@ -797,10 +769,6 @@
   },
   "honey": {
     "path": "assets/icons/honey.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "oceanfish_small_7_inv": {
-    "path": "assets/icons/oceanfish_small_7_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "moon_mushroomhat": {
@@ -867,12 +835,12 @@
     "path": "assets/icons/nightmarefuel.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "oceanfish_small_8_inv": {
-    "path": "assets/icons/oceanfish_small_8_inv.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "dock_kit": {
     "path": "assets/icons/dock_kit.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "ghostlyelixir_slowregen": {
+    "path": "assets/icons/ghostlyelixir_slowregen.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "dreadstone": {
@@ -917,6 +885,10 @@
   },
   "hawaiianshirt": {
     "path": "assets/icons/hawaiianshirt.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
+  "ghostlyelixir_attack": {
+    "path": "assets/icons/ghostlyelixir_attack.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "fertilizer": {
@@ -977,10 +949,6 @@
   },
   "garlic_seeds": {
     "path": "assets/icons/garlic_seeds.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "nightstick": {
-    "path": "assets/icons/nightstick.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "marble": {
@@ -1051,6 +1019,10 @@
     "path": "assets/icons/kelp.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "ghostlyelixir_lunar": {
+    "path": "assets/icons/ghostlyelixir_lunar.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "icepack": {
     "path": "assets/icons/icepack.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -1103,6 +1075,10 @@
     "path": "assets/icons/dug_rock_avocado_bush.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
+  "driftwood_log": {
+    "path": "assets/icons/driftwood_log.png",
+    "source": "DST images.zip/images/inventoryimages2.tex"
+  },
   "fig": {
     "path": "assets/icons/fig.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -1135,10 +1111,6 @@
     "path": "assets/icons/oceanfish_small_4_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "orangemooneye": {
-    "path": "assets/icons/orangemooneye.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "goatmilk": {
     "path": "assets/icons/goatmilk.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
@@ -1151,24 +1123,8 @@
     "path": "assets/icons/dragonfruit_cooked.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
-  "oceanfish_medium_2_inv": {
-    "path": "assets/icons/oceanfish_medium_2_inv.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
   "klaussackkey": {
     "path": "assets/icons/klaussackkey.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "oceanfish_small_6_inv": {
-    "path": "assets/icons/oceanfish_small_6_inv.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "driftwood_log": {
-    "path": "assets/icons/driftwood_log.png",
-    "source": "DST images.zip/images/inventoryimages2.tex"
-  },
-  "oceanfish_medium_3_inv": {
-    "path": "assets/icons/oceanfish_medium_3_inv.png",
     "source": "DST images.zip/images/inventoryimages2.tex"
   },
   "horn": {
@@ -1195,8 +1151,20 @@
     "path": "assets/icons/spider_hider.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "orangestaff": {
+    "path": "assets/icons/orangestaff.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "tillweed": {
+    "path": "assets/icons/tillweed.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "twigs": {
     "path": "assets/icons/twigs.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "oceanfish_small_8_inv": {
+    "path": "assets/icons/oceanfish_small_8_inv.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "torch": {
@@ -1271,8 +1239,8 @@
     "path": "assets/icons/researchlab4.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "pinecone": {
-    "path": "assets/icons/pinecone.png",
+  "plantmeat": {
+    "path": "assets/icons/plantmeat.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "ruinshat": {
@@ -1283,8 +1251,8 @@
     "path": "assets/icons/potato.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "tillweed": {
-    "path": "assets/icons/tillweed.png",
+  "oceanfish_small_5_inv": {
+    "path": "assets/icons/oceanfish_small_5_inv.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "pepper_seeds": {
@@ -1333,10 +1301,6 @@
   },
   "trinket_6": {
     "path": "assets/icons/trinket_6.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "panflute": {
-    "path": "assets/icons/panflute.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "pocketwatch_portal": {
@@ -1395,16 +1359,8 @@
     "path": "assets/icons/treegrowthsolution.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "turf_marsh": {
-    "path": "assets/icons/turf_marsh.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
   "pocketwatch_parts": {
     "path": "assets/icons/pocketwatch_parts.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "wagpunk_bits": {
-    "path": "assets/icons/wagpunk_bits.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "trap_teeth": {
@@ -1423,12 +1379,12 @@
     "path": "assets/icons/shadow_battleaxe.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "spear": {
-    "path": "assets/icons/spear.png",
+  "panflute": {
+    "path": "assets/icons/panflute.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "wagpunkhat": {
-    "path": "assets/icons/wagpunkhat.png",
+  "spear": {
+    "path": "assets/icons/spear.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "slurtleslime": {
@@ -1443,6 +1399,10 @@
     "path": "assets/icons/palmcone_scale.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "orangeamulet": {
+    "path": "assets/icons/orangeamulet.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "potato_cooked": {
     "path": "assets/icons/potato_cooked.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1451,8 +1411,16 @@
     "path": "assets/icons/robin_winter.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "pickaxe": {
+    "path": "assets/icons/pickaxe.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "spore_medium": {
     "path": "assets/icons/spore_medium.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "shieldofterror": {
+    "path": "assets/icons/shieldofterror.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "staff_lunarplant": {
@@ -1461,6 +1429,10 @@
   },
   "petals": {
     "path": "assets/icons/petals.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "oceanfish_small_7_inv": {
+    "path": "assets/icons/oceanfish_small_7_inv.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "shadowheart": {
@@ -1475,8 +1447,12 @@
     "path": "assets/icons/scandata.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "plantmeat": {
-    "path": "assets/icons/plantmeat.png",
+  "pinecone": {
+    "path": "assets/icons/pinecone.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "turf_marsh": {
+    "path": "assets/icons/turf_marsh.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "papyrus": {
@@ -1493,6 +1469,10 @@
   },
   "stash_map": {
     "path": "assets/icons/stash_map.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "trunk_summer": {
+    "path": "assets/icons/trunk_summer.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "tent": {
@@ -1575,6 +1555,10 @@
     "path": "assets/icons/shadowheart_infused.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "onion_seeds": {
+    "path": "assets/icons/onion_seeds.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "rainhat": {
     "path": "assets/icons/rainhat.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1599,6 +1583,10 @@
     "path": "assets/icons/portableblender_item.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
+  "oceanfish_small_9_inv": {
+    "path": "assets/icons/oceanfish_small_9_inv.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
   "seeds": {
     "path": "assets/icons/seeds.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
@@ -1615,12 +1603,12 @@
     "path": "assets/icons/voidcloth_scythe.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "shieldofterror": {
-    "path": "assets/icons/shieldofterror.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
   "pepper": {
     "path": "assets/icons/pepper.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "orangegem": {
+    "path": "assets/icons/orangegem.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "quagmire_tomato": {
@@ -1687,12 +1675,8 @@
     "path": "assets/icons/phlegm.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
-  "pickaxe": {
-    "path": "assets/icons/pickaxe.png",
-    "source": "DST images.zip/images/inventoryimages3.tex"
-  },
-  "trunk_summer": {
-    "path": "assets/icons/trunk_summer.png",
+  "oceanfish_small_6_inv": {
+    "path": "assets/icons/oceanfish_small_6_inv.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "thulecite_pieces": {
@@ -1709,6 +1693,14 @@
   },
   "researchlab2": {
     "path": "assets/icons/researchlab2.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "orangemooneye": {
+    "path": "assets/icons/orangemooneye.png",
+    "source": "DST images.zip/images/inventoryimages3.tex"
+  },
+  "opalpreciousgem": {
+    "path": "assets/icons/opalpreciousgem.png",
     "source": "DST images.zip/images/inventoryimages3.tex"
   },
   "rock_avocado_fruit_ripe": {
@@ -1787,12 +1779,24 @@
     "path": "assets/icons/wx78module_taser.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
+  "wagpunk_bits": {
+    "path": "assets/icons/wagpunk_bits.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
   "woodcarvedhat": {
     "path": "assets/icons/woodcarvedhat.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
+  "wagpunkhat": {
+    "path": "assets/icons/wagpunkhat.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
   "wormlight": {
     "path": "assets/icons/wormlight.png",
+    "source": "DST images.zip/images/inventoryimages4.tex"
+  },
+  "wetgoop": {
+    "path": "assets/icons/wetgoop.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "wx78module_maxhealth2": {
@@ -1817,10 +1821,6 @@
   },
   "wx78module_bee": {
     "path": "assets/icons/wx78module_bee.png",
-    "source": "DST images.zip/images/inventoryimages4.tex"
-  },
-  "wetgoop": {
-    "path": "assets/icons/wetgoop.png",
     "source": "DST images.zip/images/inventoryimages4.tex"
   },
   "yellowstaff": {
@@ -2135,6 +2135,14 @@
     "path": "assets/icons/friedyogurt2hm.png",
     "source": "content/images/inventoryimages/friedyogurt2hm.tex"
   },
+  "frostazure_armor2hm": {
+    "path": "assets/icons/frostazure_armor2hm.png",
+    "source": "content/images/inventoryimages/frostazure_armor2hm.tex"
+  },
+  "frostazure_hat2hm": {
+    "path": "assets/icons/frostazure_hat2hm.png",
+    "source": "content/images/inventoryimages/frostazure_hat2hm.tex"
+  },
   "frostcore2hm": {
     "path": "assets/icons/frostcore2hm.png",
     "source": "content/images/inventoryimages/frostcore2hm.tex"
@@ -2150,6 +2158,22 @@
   "garlic_dryplants2hm": {
     "path": "assets/icons/garlic_dryplants2hm.png",
     "source": "content/images/inventoryimages/garlic_dryplants2hm.tex"
+  },
+  "glass_hammerpick2hm": {
+    "path": "assets/icons/glass_hammerpick2hm.png",
+    "source": "content/images/inventoryimages/glass_hammerpick2hm.tex"
+  },
+  "glass_repair_fluid2hm": {
+    "path": "assets/icons/glass_repair_fluid2hm.png",
+    "source": "content/images/inventoryimages/glass_repair_fluid2hm.tex"
+  },
+  "glass_scythehoe2hm": {
+    "path": "assets/icons/glass_scythehoe2hm.png",
+    "source": "content/images/inventoryimages/glass_scythehoe2hm.tex"
+  },
+  "glass_whip2hm": {
+    "path": "assets/icons/glass_whip2hm.png",
+    "source": "content/images/inventoryimages/glass_whip2hm.tex"
   },
   "green_cap_dryplants2hm": {
     "path": "assets/icons/green_cap_dryplants2hm.png",
@@ -2167,6 +2191,14 @@
     "path": "assets/icons/lanyugui_rod2hm.png",
     "source": "content/images/inventoryimages/lanyugui_rod2hm.tex"
   },
+  "lunar_infuser2hm": {
+    "path": "assets/icons/lunar_infuser2hm.png",
+    "source": "content/images/inventoryimages/lunar_infuser2hm.tex"
+  },
+  "lunar_observatory2hm": {
+    "path": "assets/icons/lunar_observatory2hm.png",
+    "source": "content/images/inventoryimages/lunar_observatory2hm.tex"
+  },
   "megagong": {
     "path": "assets/icons/megagong.png",
     "source": "content/images/inventoryimages/megagong.tex"
@@ -2178,6 +2210,10 @@
   "minotaurhorn_shadow2hm": {
     "path": "assets/icons/minotaurhorn_shadow2hm.png",
     "source": "content/images/inventoryimages/minotaurhorn_shadow2hm.tex"
+  },
+  "moondust2hm": {
+    "path": "assets/icons/moondust2hm.png",
+    "source": "content/images/inventoryimages/moondust2hm.tex"
   },
   "moon_cap_dryplants2hm": {
     "path": "assets/icons/moon_cap_dryplants2hm.png",
@@ -2198,14 +2234,6 @@
   "nirvana_scale2hm": {
     "path": "assets/icons/nirvana_scale2hm.png",
     "source": "content/images/inventoryimages/nirvana_scale2hm.tex"
-  },
-  "omega_armor2hm": {
-    "path": "assets/icons/omega_armor2hm.png",
-    "source": "content/images/inventoryimages/omega_armor2hm.tex"
-  },
-  "omega_hat2hm": {
-    "path": "assets/icons/omega_hat2hm.png",
-    "source": "content/images/inventoryimages/omega_hat2hm.tex"
   },
   "onion_celestial2hm": {
     "path": "assets/icons/onion_celestial2hm.png",
@@ -2230,6 +2258,22 @@
   "pumpkin_dryplants2hm": {
     "path": "assets/icons/pumpkin_dryplants2hm.png",
     "source": "content/images/inventoryimages/pumpkin_dryplants2hm.tex"
+  },
+  "rainbow_glasscutter2hm": {
+    "path": "assets/icons/rainbow_glasscutter2hm.png",
+    "source": "content/images/inventoryimages/rainbow_glasscutter2hm.tex"
+  },
+  "rainbow_hammerpick2hm": {
+    "path": "assets/icons/rainbow_hammerpick2hm.png",
+    "source": "content/images/inventoryimages/rainbow_hammerpick2hm.tex"
+  },
+  "rainbow_moonglassaxe2hm": {
+    "path": "assets/icons/rainbow_moonglassaxe2hm.png",
+    "source": "content/images/inventoryimages/rainbow_moonglassaxe2hm.tex"
+  },
+  "rainbow_scythehoe2hm": {
+    "path": "assets/icons/rainbow_scythehoe2hm.png",
+    "source": "content/images/inventoryimages/rainbow_scythehoe2hm.tex"
   },
   "red_cap_dryplants2hm": {
     "path": "assets/icons/red_cap_dryplants2hm.png",

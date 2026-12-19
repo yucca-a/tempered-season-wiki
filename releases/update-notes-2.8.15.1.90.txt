@@ -1,0 +1,10 @@
+2.8.15.1.90 更新日志：
+
+1. 修复原版蝙蝠 Boss（`bat_boss`）游荡崩溃导致洞穴崩服问题：
+   - 原版 `bat_bossbrain.lua` 非暗影分支调用 `Wander(self.inst, GetWanderPos)` 时漏传 `max_dist`，导致 `bat_boss` 记录出生点后进入 `Wander` 在 `scripts/behaviours/wander.lua:102` 触发 `nil` 算术崩溃；现已在 `bugfix.lua` 为缺失 `maxdist` 的游荡节点补齐默认值 `40`（保留暗影分身 `8` 及官方后续修复）。
+
+2. 修复影人攻击特效 `weaponsparks_thrusting` 永久泄漏并写入存档问题：
+   - `passive_shadow_fx2hm` 命中生成的熔炉特效 `weaponsparks_thrusting` 在生存模式下 `master_postinit` 为空操作，导致 `persists` 保持 `true` 且永不销毁，持续堆积内存和存档体积；现已在非熔炉模式统一设为非持久并在 1 秒后自动销毁，同时自动清理老存档中已残留的泄漏实体。
+
+3. 优化疙瘩树树冠龙虾（`wobster_sheller`）刷新与退场逻辑：
+   - 限制仅非白天刷新、避免树冠范围重复生成，并在白天自动退场（已上钩的龙虾不会被误清）。

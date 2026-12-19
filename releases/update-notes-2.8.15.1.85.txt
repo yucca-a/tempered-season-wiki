@@ -1,0 +1,5 @@
+2.8.15.1.85 热修更新日志：
+
+1. 修复绿洲湖/池塘满鱼存档读档后约 90 秒触发崩档（服务器断开连接）的严重问题：
+   - 修复 2.8.15.1.84 中为 `fishable` 组件持久化战鱼预掷随机值时，满鱼状态下原版 `Fishable:OnSave()` 返回 `nil` 被包装为缺少 `fish` 字段的表，导致读档时 `self.fishleft` 被覆盖为 `nil`，在 `RespawnFish` 定时任务执行时触发 `scripts/components/fishable.lua:49: attempt to compare nil with number` 崩服的问题。
+   - 存盘时为满鱼状态补齐 `data.fish` 数值字段（卸载模组亦不会崩档），并在读档时兼容已损坏的旧存档，自动将缺失 `data.fish` 的 `fishable` 实体恢复至满鱼状态并清理多余刷新任务，同时保留预掷随机值。

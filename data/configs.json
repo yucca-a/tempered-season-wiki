@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.84",
-  "sourceHash": "46a706fa02755c37d2437d95317245755f20d5a3947ef0f4d8182d06c92bb593",
+  "version": "2.8.15.1.91",
+  "sourceHash": "20b24bb8589ebffafcb8378af16d510db3944bef36cfa98286c281d65e54a519",
   "total": 466,
   "configs": [
     {
@@ -76,7 +76,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 425
+          "line": 474
         }
       ]
     },
@@ -113,7 +113,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 430
+          "line": 479
         }
       ]
     },
@@ -275,7 +275,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 434
+          "line": 483
         }
       ]
     },
@@ -414,7 +414,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 434
+          "line": 483
         }
       ]
     },
@@ -450,7 +450,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 423
+          "line": 472
         }
       ]
     },
@@ -482,11 +482,11 @@
         },
         {
           "file": "content/init/assets.lua",
-          "line": 71
+          "line": 93
         },
         {
           "file": "content/init/assets.lua",
-          "line": 90
+          "line": 112
         }
       ]
     },
@@ -554,7 +554,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 710
+          "line": 759
         }
       ]
     },
@@ -591,7 +591,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 338
+          "line": 386
         }
       ]
     },
@@ -619,7 +619,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 700
+          "line": 749
         }
       ]
     },
@@ -647,7 +647,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 702
+          "line": 751
         },
         {
           "file": "content/ray/beye_actions.lua",
@@ -971,7 +971,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 705
+          "line": 754
         }
       ]
     },
@@ -999,7 +999,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 707
+          "line": 756
         }
       ]
     },
@@ -1059,7 +1059,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 478
+          "line": 527
         },
         {
           "file": "content/modworldgenmain.lua",
@@ -1171,7 +1171,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 451
+          "line": 500
         }
       ]
     },
@@ -1255,7 +1255,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 464
+          "line": 513
         }
       ]
     },
@@ -1283,7 +1283,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 453
+          "line": 502
         },
         {
           "file": "content/ray/shengwudamiejve.lua",
@@ -1315,7 +1315,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 456
+          "line": 505
         }
       ]
     },
@@ -1401,11 +1401,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 445
+          "line": 494
         },
         {
           "file": "content/modmain.lua",
-          "line": 601
+          "line": 650
         },
         {
           "file": "content/shadow_nerf.lua",
@@ -2038,7 +2038,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 447
+          "line": 496
         },
         {
           "file": "content/shadow_nerf.lua",
@@ -2249,7 +2249,7 @@
         },
         {
           "file": "content/food/cooking.lua",
-          "line": 296
+          "line": 297
         }
       ]
     },
@@ -2495,7 +2495,7 @@
         },
         {
           "file": "content/init/assets.lua",
-          "line": 72
+          "line": 94
         }
       ]
     },
@@ -2719,19 +2719,19 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 1725
+          "line": 1737
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2070
+          "line": 2087
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4741
+          "line": 4757
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4977
+          "line": 5006
         }
       ]
     },
@@ -2908,7 +2908,7 @@
       "references": [
         {
           "file": "content/common/um_compat_fixes.lua",
-          "line": 155
+          "line": 203
         },
         {
           "file": "content/easy_other/um_patch.lua",
@@ -3029,7 +3029,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3943
+          "line": 3959
         }
       ]
     },
@@ -3057,7 +3057,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2585
+          "line": 2602
         }
       ]
     },
@@ -3118,7 +3118,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4802
+          "line": 4818
         }
       ]
     },
@@ -3219,7 +3219,7 @@
         },
         {
           "file": "content/epic/antlion.lua",
-          "line": 1081
+          "line": 1076
         }
       ]
     },
@@ -3247,7 +3247,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2716
+          "line": 2733
         }
       ]
     },
@@ -3275,7 +3275,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2711
+          "line": 2728
         }
       ]
     },
@@ -3303,7 +3303,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 1969
+          "line": 1986
         }
       ]
     },
@@ -3331,7 +3331,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2199
+          "line": 2216
         }
       ]
     },
@@ -3359,7 +3359,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2415
+          "line": 2432
         }
       ]
     },
@@ -3420,7 +3420,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 2919
+          "line": 2936
         }
       ]
     },
@@ -3448,7 +3448,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3376
+          "line": 3393
         }
       ]
     },
@@ -3476,7 +3476,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 3828
+          "line": 3844
         }
       ]
     },
@@ -3504,7 +3504,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4240
+          "line": 4256
         }
       ]
     },
@@ -3532,7 +3532,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4512
+          "line": 4528
         }
       ]
     },
@@ -3564,7 +3564,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 358
+          "line": 406
         }
       ]
     },
@@ -3592,7 +3592,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 345
+          "line": 393
         }
       ]
     },
@@ -3729,15 +3729,15 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4570
+          "line": 4586
         },
         {
           "file": "content/init/assets.lua",
-          "line": 75
+          "line": 97
         },
         {
           "file": "content/init/assets.lua",
-          "line": 90
+          "line": 112
         }
       ]
     },
@@ -3821,7 +3821,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 347
+          "line": 395
         }
       ]
     },
@@ -4129,7 +4129,7 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 4726
+          "line": 4742
         }
       ]
     },
@@ -4169,7 +4169,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 360
+          "line": 408
         },
         {
           "file": "content/role/wolfgang.lua",
@@ -4321,7 +4321,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 369
+          "line": 417
         }
       ]
     },
@@ -4488,7 +4488,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 16
+          "line": 26
         },
         {
           "file": "content/easy_role/wilson_easy.lua",
@@ -4727,7 +4727,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 370
+          "line": 418
         }
       ]
     },
@@ -4948,7 +4948,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 371
+          "line": 419
         }
       ]
     },
@@ -5187,7 +5187,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 372
+          "line": 420
         }
       ]
     },
@@ -5561,7 +5561,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 373
+          "line": 421
         }
       ]
     },
@@ -5841,7 +5841,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 374
+          "line": 422
         }
       ]
     },
@@ -6045,7 +6045,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 375
+          "line": 423
         }
       ]
     },
@@ -6343,7 +6343,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 376
+          "line": 424
         }
       ]
     },
@@ -6634,7 +6634,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 377
+          "line": 425
         }
       ]
     },
@@ -6662,7 +6662,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 8
+          "line": 18
         }
       ]
     },
@@ -6690,7 +6690,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 25
+          "line": 35
         }
       ]
     },
@@ -6773,7 +6773,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 15
+          "line": 25
         }
       ]
     },
@@ -6801,7 +6801,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 156
+          "line": 166
         }
       ]
     },
@@ -6829,7 +6829,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 157
+          "line": 167
         }
       ]
     },
@@ -6857,7 +6857,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 158
+          "line": 168
         }
       ]
     },
@@ -6885,7 +6885,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 614
+          "line": 624
         },
         {
           "file": "content/role/wigfrid.lua",
@@ -6917,7 +6917,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 639
+          "line": 649
         }
       ]
     },
@@ -6950,7 +6950,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 860
+          "line": 870
         },
         {
           "file": "content/role/wigfrid.lua",
@@ -7010,7 +7010,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 378
+          "line": 426
         }
       ]
     },
@@ -7308,7 +7308,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 379
+          "line": 427
         }
       ]
     },
@@ -7619,7 +7619,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 380
+          "line": 428
         }
       ]
     },
@@ -7967,7 +7967,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 384
+          "line": 432
         }
       ]
     },
@@ -8316,7 +8316,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 385
+          "line": 433
         }
       ]
     },
@@ -8344,7 +8344,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 381
+          "line": 429
         }
       ]
     },
@@ -8540,7 +8540,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 382
+          "line": 430
         }
       ]
     },
@@ -8741,11 +8741,11 @@
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
-          "line": 333
+          "line": 457
         },
         {
           "file": "content/easy_role/wormwood_easy.lua",
-          "line": 1003
+          "line": 1141
         }
       ]
     },
@@ -8773,7 +8773,7 @@
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
-          "line": 1073
+          "line": 1211
         }
       ]
     },
@@ -8801,7 +8801,7 @@
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
-          "line": 1170
+          "line": 1308
         }
       ]
     },
@@ -8829,7 +8829,7 @@
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
-          "line": 1196
+          "line": 1334
         }
       ]
     },
@@ -8857,7 +8857,7 @@
       "references": [
         {
           "file": "content/easy_role/wormwood_easy.lua",
-          "line": 1220
+          "line": 1358
         }
       ]
     },
@@ -8885,7 +8885,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 383
+          "line": 431
         }
       ]
     },
@@ -9025,7 +9025,7 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 422
+          "line": 432
         },
         {
           "file": "content/easy_role/wurt_easy.lua",
@@ -9113,7 +9113,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 386
+          "line": 434
         }
       ]
     },
@@ -9313,7 +9313,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 388
+          "line": 436
         }
       ]
     },
@@ -9341,7 +9341,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 390
+          "line": 438
         }
       ]
     },
@@ -9657,7 +9657,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 391
+          "line": 439
         }
       ]
     },
@@ -9898,7 +9898,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 392
+          "line": 440
         }
       ]
     },
@@ -10067,7 +10067,7 @@
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
-          "line": 296
+          "line": 322
         },
         {
           "file": "content/easy_role/role_common.lua",
@@ -10112,7 +10112,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 364
+          "line": 412
         }
       ]
     },
@@ -10140,7 +10140,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 396
+          "line": 444
         }
       ]
     },
@@ -10316,7 +10316,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 528
+          "line": 577
         },
         {
           "file": "content/scripts/wx78config2hm.lua",
@@ -10357,7 +10357,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 533
+          "line": 582
         },
         {
           "file": "content/role/health.lua",
@@ -10394,7 +10394,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 534
+          "line": 583
         },
         {
           "file": "content/role/sanity.lua",
@@ -10426,7 +10426,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 535
+          "line": 584
         }
       ]
     },
@@ -10469,7 +10469,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 529
+          "line": 578
         },
         {
           "file": "content/role/combat.lua",
@@ -10501,7 +10501,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 530
+          "line": 579
         }
       ]
     },
@@ -10529,7 +10529,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 531
+          "line": 580
         }
       ]
     },
@@ -10557,7 +10557,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 532
+          "line": 581
         }
       ]
     },
@@ -10585,7 +10585,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 536
+          "line": 585
         }
       ]
     },
@@ -10773,7 +10773,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 537
+          "line": 586
         },
         {
           "file": "content/role/leader.lua",
@@ -10805,7 +10805,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 539
+          "line": 588
         }
       ]
     },
@@ -10861,7 +10861,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 543
+          "line": 592
         }
       ]
     },
@@ -10894,7 +10894,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 542
+          "line": 591
         },
         {
           "file": "content/role/death.lua",
@@ -10930,7 +10930,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 545
+          "line": 594
         }
       ]
     },
@@ -10968,7 +10968,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 546
+          "line": 595
         },
         {
           "file": "content/role/riding_terrain.lua",
@@ -11005,7 +11005,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 547
+          "line": 596
         },
         {
           "file": "content/role/recipe_add_material.lua",
@@ -11042,7 +11042,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 549
+          "line": 598
         },
         {
           "file": "content/role/clock_peril.lua",
@@ -11074,7 +11074,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 550
+          "line": 599
         }
       ]
     },
@@ -11102,7 +11102,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 551
+          "line": 600
         }
       ]
     },
@@ -11186,7 +11186,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 554
+          "line": 603
         }
       ]
     },
@@ -11218,7 +11218,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 553
+          "line": 602
         }
       ]
     },
@@ -11488,11 +11488,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 555
+          "line": 604
         },
         {
           "file": "content/role/wickerbottom.lua",
-          "line": 253
+          "line": 371
         },
         {
           "file": "content/tech/prototyper.lua",
@@ -11532,7 +11532,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 556
+          "line": 605
         }
       ]
     },
@@ -11592,7 +11592,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 552
+          "line": 601
         }
       ]
     },
@@ -11652,7 +11652,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 561
+          "line": 610
         },
         {
           "file": "content/role/walter.lua",
@@ -11684,7 +11684,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 561
+          "line": 610
         },
         {
           "file": "content/role/walter.lua",
@@ -11716,7 +11716,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 562
+          "line": 611
         }
       ]
     },
@@ -11748,7 +11748,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 558
+          "line": 607
         }
       ]
     },
@@ -11780,7 +11780,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 557
+          "line": 606
         }
       ]
     },
@@ -11812,7 +11812,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 559
+          "line": 608
         }
       ]
     },
@@ -11840,7 +11840,7 @@
       "references": [
         {
           "file": "content/easy_role/rightaction.lua",
-          "line": 598
+          "line": 624
         },
         {
           "file": "content/easy_role/wanda_easy.lua",
@@ -11848,7 +11848,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 560
+          "line": 609
         }
       ]
     },
@@ -11876,7 +11876,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 544
+          "line": 593
         }
       ]
     },
@@ -12004,7 +12004,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 541
+          "line": 590
         },
         {
           "file": "content/role/norunattack.lua",
@@ -12091,7 +12091,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 540
+          "line": 589
         }
       ]
     },
@@ -12119,7 +12119,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 565
+          "line": 614
         }
       ]
     },
@@ -12147,7 +12147,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 578
+          "line": 627
         }
       ]
     },
@@ -12180,7 +12180,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 567
+          "line": 616
         },
         {
           "file": "content/weather/temperature.lua",
@@ -12222,7 +12222,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 576
+          "line": 625
         },
         {
           "file": "content/role/clock_peril.lua",
@@ -12291,7 +12291,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 577
+          "line": 626
         },
         {
           "file": "content/weather/moonlight.lua",
@@ -12323,7 +12323,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 570
+          "line": 619
         },
         {
           "file": "content/weather/weather.lua",
@@ -12364,7 +12364,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 569
+          "line": 618
         },
         {
           "file": "content/monster/lunarthrall_plant.lua",
@@ -12461,7 +12461,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 568
+          "line": 617
         },
         {
           "file": "content/weather/rain.lua",
@@ -12493,7 +12493,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 571
+          "line": 620
         }
       ]
     },
@@ -12526,7 +12526,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 572
+          "line": 621
         },
         {
           "file": "content/weather/winter.lua",
@@ -12568,7 +12568,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 573
+          "line": 622
         },
         {
           "file": "content/weather/autumn.lua",
@@ -12604,7 +12604,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 512
+          "line": 561
         },
         {
           "file": "content/modworldgenmain.lua",
@@ -12640,7 +12640,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 515
+          "line": 564
         }
       ]
     },
@@ -12696,7 +12696,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 516
+          "line": 565
         }
       ]
     },
@@ -12724,7 +12724,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 514
+          "line": 563
         }
       ]
     },
@@ -12752,7 +12752,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 518
+          "line": 567
         }
       ]
     },
@@ -12785,7 +12785,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 520
+          "line": 569
         },
         {
           "file": "content/tech/moonrockidol.lua",
@@ -12822,7 +12822,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 517
+          "line": 566
         },
         {
           "file": "content/tech/oceanlife.lua",
@@ -12921,7 +12921,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 519
+          "line": 568
         },
         {
           "file": "content/tech/clockwork_guard.lua",
@@ -12958,7 +12958,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 523
+          "line": 572
         },
         {
           "file": "content/modworldgenmain.lua",
@@ -12994,7 +12994,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 524
+          "line": 573
         }
       ]
     },
@@ -13027,7 +13027,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 525
+          "line": 574
         },
         {
           "file": "content/tech/ancient_altar.lua",
@@ -13359,7 +13359,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 521
+          "line": 570
         },
         {
           "file": "content/tech/rocks.lua",
@@ -13391,7 +13391,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 522
+          "line": 571
         }
       ]
     },
@@ -13423,7 +13423,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 581
+          "line": 630
         }
       ]
     },
@@ -13469,7 +13469,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 582
+          "line": 631
         }
       ]
     },
@@ -13515,7 +13515,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 583
+          "line": 632
         }
       ]
     },
@@ -13543,7 +13543,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 584
+          "line": 633
         }
       ]
     },
@@ -13580,7 +13580,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 585
+          "line": 634
         }
       ]
     },
@@ -13617,7 +13617,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 586
+          "line": 635
         }
       ]
     },
@@ -13953,7 +13953,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 587
+          "line": 636
         },
         {
           "file": "content/monster/walrus.lua",
@@ -13961,7 +13961,7 @@
         },
         {
           "file": "content/role/wickerbottom.lua",
-          "line": 257
+          "line": 375
         }
       ]
     },
@@ -13989,7 +13989,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 588
+          "line": 637
         }
       ]
     },
@@ -14017,7 +14017,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 589
+          "line": 638
         }
       ]
     },
@@ -14144,7 +14144,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 592
+          "line": 641
         }
       ]
     },
@@ -14421,7 +14421,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 595
+          "line": 644
         }
       ]
     },
@@ -14449,7 +14449,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 593
+          "line": 642
         }
       ]
     },
@@ -14526,7 +14526,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 594
+          "line": 643
         }
       ]
     },
@@ -14858,11 +14858,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 590
+          "line": 639
         },
         {
           "file": "content/role/wickerbottom.lua",
-          "line": 254
+          "line": 372
         }
       ]
     },
@@ -14890,7 +14890,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 591
+          "line": 640
         }
       ]
     },
@@ -14918,11 +14918,11 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 418
+          "line": 428
         },
         {
           "file": "content/modmain.lua",
-          "line": 598
+          "line": 647
         },
         {
           "file": "content/shadowworld.lua",
@@ -14963,7 +14963,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 607
+          "line": 656
         },
         {
           "file": "content/monster/wall.lua",
@@ -14995,7 +14995,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 608
+          "line": 657
         }
       ]
     },
@@ -15218,7 +15218,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 604
+          "line": 653
         },
         {
           "file": "content/monster/supermonster.lua",
@@ -15445,7 +15445,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 604
+          "line": 653
         },
         {
           "file": "content/monster/supermonster.lua",
@@ -15477,7 +15477,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 605
+          "line": 654
         }
       ]
     },
@@ -15505,7 +15505,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 606
+          "line": 655
         }
       ]
     },
@@ -15533,7 +15533,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 609
+          "line": 658
         }
       ]
     },
@@ -15561,7 +15561,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 610
+          "line": 659
         }
       ]
     },
@@ -15589,7 +15589,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 611
+          "line": 660
         }
       ]
     },
@@ -15617,7 +15617,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 612
+          "line": 661
         }
       ]
     },
@@ -15660,11 +15660,11 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 602
+          "line": 651
         },
         {
           "file": "content/modmain.lua",
-          "line": 619
+          "line": 668
         },
         {
           "file": "content/monster/hound.lua",
@@ -15701,7 +15701,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 620
+          "line": 669
         },
         {
           "file": "content/monster/walrus.lua",
@@ -15738,7 +15738,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 630
+          "line": 679
         },
         {
           "file": "content/monster/chess.lua",
@@ -15774,7 +15774,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 632
+          "line": 681
         }
       ]
     },
@@ -15802,11 +15802,11 @@
       "references": [
         {
           "file": "content/easy_role/wigfrid_easy.lua",
-          "line": 418
+          "line": 428
         },
         {
           "file": "content/modmain.lua",
-          "line": 622
+          "line": 671
         }
       ]
     },
@@ -15834,7 +15834,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 623
+          "line": 672
         }
       ]
     },
@@ -15862,7 +15862,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 633
+          "line": 682
         }
       ]
     },
@@ -15890,7 +15890,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 616
+          "line": 665
         }
       ]
     },
@@ -15918,7 +15918,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 621
+          "line": 670
         }
       ]
     },
@@ -15946,7 +15946,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 680
+          "line": 729
         }
       ]
     },
@@ -15974,7 +15974,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 618
+          "line": 667
         }
       ]
     },
@@ -16002,7 +16002,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 617
+          "line": 666
         }
       ]
     },
@@ -16058,7 +16058,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 624
+          "line": 673
         }
       ]
     },
@@ -16086,7 +16086,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 631
+          "line": 680
         }
       ]
     },
@@ -16119,7 +16119,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 625
+          "line": 674
         },
         {
           "file": "content/monster/crawlingshadow.lua",
@@ -16160,7 +16160,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 626
+          "line": 675
         },
         {
           "file": "content/monster/crawlingshadow.lua",
@@ -16204,7 +16204,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 628
+          "line": 677
         },
         {
           "file": "content/monster/crawlingshadow.lua",
@@ -16241,7 +16241,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 629
+          "line": 678
         },
         {
           "file": "content/monster/ruinsnightmare.lua",
@@ -16278,7 +16278,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 627
+          "line": 676
         },
         {
           "file": "content/monster/shadowleech.lua",
@@ -16310,7 +16310,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 634
+          "line": 683
         }
       ]
     },
@@ -16338,7 +16338,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 642
+          "line": 691
         }
       ]
     },
@@ -16375,11 +16375,11 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 602
+          "line": 651
         },
         {
           "file": "content/modmain.lua",
-          "line": 652
+          "line": 701
         }
       ]
     },
@@ -16407,7 +16407,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 651
+          "line": 700
         }
       ]
     },
@@ -16435,11 +16435,11 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 602
+          "line": 651
         },
         {
           "file": "content/modmain.lua",
-          "line": 637
+          "line": 686
         }
       ]
     },
@@ -16472,7 +16472,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 653
+          "line": 702
         },
         {
           "file": "content/shadowworld.lua",
@@ -16504,7 +16504,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 660
+          "line": 709
         }
       ]
     },
@@ -16532,7 +16532,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 648
+          "line": 697
         },
         {
           "file": "content/shadowworld.lua",
@@ -16564,7 +16564,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 649
+          "line": 698
         }
       ]
     },
@@ -16597,11 +16597,11 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 661
+          "line": 710
         },
         {
           "file": "content/modmain.lua",
-          "line": 663
+          "line": 712
         }
       ]
     },
@@ -16641,7 +16641,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 641
+          "line": 690
         },
         {
           "file": "content/shadow_nerf.lua",
@@ -16677,7 +16677,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 601
+          "line": 650
         }
       ]
     },
@@ -16714,7 +16714,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 650
+          "line": 699
         }
       ]
     },
@@ -16742,7 +16742,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 666
+          "line": 715
         },
         {
           "file": "content/shadowworld.lua",
@@ -16774,7 +16774,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 457
+          "line": 506
         }
       ]
     },
@@ -16806,7 +16806,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 679
+          "line": 728
         }
       ]
     },
@@ -16834,7 +16834,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 636
+          "line": 685
         }
       ]
     },
@@ -16886,7 +16886,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 677
+          "line": 726
         },
         {
           "file": "content/shadowworld.lua",
@@ -16982,7 +16982,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 678
+          "line": 727
         }
       ]
     },
@@ -17020,15 +17020,15 @@
       "references": [
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 5015
+          "line": 5049
         },
         {
           "file": "content/easy_other/easy_equipments.lua",
-          "line": 5015
+          "line": 5049
         },
         {
           "file": "content/modmain.lua",
-          "line": 644
+          "line": 693
         },
         {
           "file": "content/shadowworld.lua",
@@ -17079,7 +17079,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 667
+          "line": 716
         },
         {
           "file": "content/shadowworld.lua",
@@ -17140,7 +17140,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 668
+          "line": 717
         }
       ]
     },
@@ -17187,7 +17187,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 674
+          "line": 723
         }
       ]
     },
@@ -17237,7 +17237,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 675
+          "line": 724
         }
       ]
     },
@@ -17269,7 +17269,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 676
+          "line": 725
         }
       ]
     },
@@ -17492,7 +17492,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 682
+          "line": 731
         },
         {
           "file": "content/monster/secondlevel.lua",
@@ -17576,7 +17576,7 @@
         },
         {
           "file": "content/modmain.lua",
-          "line": 685
+          "line": 734
         },
         {
           "file": "content/monster/chess.lua",
@@ -18745,7 +18745,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 687
+          "line": 736
         },
         {
           "file": "content/monster/secondlevel.lua",
@@ -22894,7 +22894,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 687
+          "line": 736
         },
         {
           "file": "content/monster/secondlevel.lua",
@@ -26152,7 +26152,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 692
+          "line": 741
         },
         {
           "file": "content/ray/shengwuqishilu.lua",
@@ -26434,7 +26434,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 692
+          "line": 741
         },
         {
           "file": "content/ray/shengwuqishilu.lua",
@@ -26571,7 +26571,7 @@
       "references": [
         {
           "file": "content/modmain.lua",
-          "line": 692
+          "line": 741
         },
         {
           "file": "content/ray/shengwuqishilu.lua",

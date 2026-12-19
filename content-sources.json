@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.84",
-  "checkedAt": "2026-12-14",
+  "version": "2.8.15.1.91",
+  "checkedAt": "2026-12-19",
   "targetedRefresh": [
     "role-winona",
     "winona-toolbox",
@@ -133,7 +133,12 @@
     "cartography-desk",
     "boss-lunar-possession",
     "um-compat-equipment",
-    "frostjaw"
+    "frostjaw",
+    "glass-series",
+    "role-wilson",
+    "creature-elites",
+    "creature-terrorclaw",
+    "boss-deerclops"
   ],
   "articles": [
     {
@@ -144,7 +149,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.84"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "configuration",
@@ -170,7 +175,7 @@
         "Host Tick Rate",
         "Ice Flingomatic No Freezing"
       ],
-      "auditedVersion": "2.8.15.1.84"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "faq",
@@ -397,7 +402,7 @@
         "content/modinfo.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.84"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "settings-guide",
@@ -713,7 +718,8 @@
         "content/scripts/prefabs/sword_vortex2hm.lua",
         "content/scripts/components/repairable2hm.lua",
         "content/modmain.lua",
-        "原版 scripts.zip：scripts/tuning.lua"
+        "原版 scripts.zip：scripts/tuning.lua",
+        "content/anim/sword_vortex_art2hm.zip"
       ],
       "configKeys": [
         "enable easy mode",
@@ -721,7 +727,7 @@
         "Construction Amulet Repair Equip",
         "Nightsword Infused"
       ],
-      "auditedVersion": "2.8.15.1.52"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "celestial-onion",
@@ -1938,7 +1944,7 @@
         "fooddata_change",
         "Tackle Receptacle Use Fish Redeem"
       ],
-      "auditedVersion": "2.8.15.1.66"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "living-container",
@@ -1979,7 +1985,7 @@
         "ctrl disable right",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "role-willow",
@@ -2094,7 +2100,7 @@
         "WX-78 Circuit Synergy",
         "WX-78 Moongleam Chassis"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "role-wickerbottom",
@@ -2104,7 +2110,8 @@
         "content/easy_role/wickerbottom_easy.lua",
         "content/role/wickerbottom.lua",
         "content/easy_role/rightselfaction.lua",
-        "content/scripts/prefabs/book_temperature_buff2hm.lua"
+        "content/scripts/prefabs/book_temperature_buff2hm.lua",
+        "content/common/patch.lua"
       ],
       "configKeys": [
         "enable easy mode",
@@ -2126,7 +2133,7 @@
         "plant_change",
         "animal_change"
       ],
-      "auditedVersion": "2.8.15.1.67"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "role-woodie",
@@ -2235,7 +2242,7 @@
         "Wilson Right Dodge",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "role-webber",
@@ -2415,7 +2422,7 @@
         "wormwood",
         "right self need ctrl"
       ],
-      "auditedVersion": "2.8.15.1.45"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "role-wurt",
@@ -2925,7 +2932,6 @@
       "id": "world-admin-control",
       "source": [
         "content/modinfo.lua",
-        "content/modmain.lua",
         "content/modmain.lua"
       ],
       "configKeys": [
@@ -3041,7 +3047,8 @@
       "source": [
         "content/modmain.lua",
         "content/monster/supermonster.lua",
-        "DST scripts.zip/scripts/tuning.lua"
+        "DST scripts.zip/scripts/tuning.lua",
+        "content/common/hardmode.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3049,7 +3056,7 @@
         "rangesupermonster",
         "specialsupermonster"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "creature-walls",
@@ -3451,7 +3458,7 @@
         "notboss_speed",
         "notboss_attackspeed"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "creature-lurking-nightmare",
@@ -3560,7 +3567,8 @@
         "content/extra/extra.lua",
         "DST scripts.zip/scripts/prefabs/deerclops.lua",
         "DST scripts.zip/scripts/components/deerclopsspawner.lua",
-        "DST scripts.zip/scripts/tuning.lua"
+        "DST scripts.zip/scripts/tuning.lua",
+        "content/common/um_compat_fixes.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3575,7 +3583,7 @@
         "lunar shadow items",
         "Shadow World"
       ],
-      "auditedVersion": "2.8.14.97.4"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "boss-antlion",
@@ -3585,7 +3593,8 @@
         "DST scripts.zip/scripts/prefabs/antlion.lua",
         "DST scripts.zip/scripts/prefabs/antlion_spawner.lua",
         "DST scripts.zip/scripts/tuning.lua",
-        "content/role/riding_terrain.lua"
+        "content/role/riding_terrain.lua",
+        "content/scripts/prefabs/antlion_sandfx2hm.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3600,7 +3609,7 @@
         "Turf-Raiser Helm Plant Tree Cone",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.76"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "boss-bearger",
@@ -3737,7 +3746,7 @@
         "原版 scripts.zip：scripts/components/sharkboimanager.lua",
         "原版 scripts.zip：scripts/tuning.lua",
         "content/role/riding_terrain.lua",
-        "content/common/omega_set.lua",
+        "content/common/frostazure_set.lua",
         "content/common/patch.lua"
       ],
       "configKeys": [
@@ -3747,14 +3756,15 @@
         "Shadow World",
         "riding_terrain"
       ],
-      "auditedVersion": "2.8.15.1.84"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "boss-shadow-chess",
       "source": [
         "content/epic/shadowchesspieces.lua",
         "原版 scripts.zip：scripts/prefabs/shadowchesspieces.lua",
-        "原版 scripts.zip：scripts/tuning.lua"
+        "原版 scripts.zip：scripts/tuning.lua",
+        "content/common/hardmode.lua"
       ],
       "configKeys": [
         "enable hard mode",
@@ -3763,7 +3773,7 @@
         "Shadow World",
         "enable easy mode"
       ],
-      "auditedVersion": "2.8.15.1.62"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "boss-eyes",
@@ -4436,13 +4446,14 @@
         "content/scripts/umperformance2hm.lua",
         "content/scripts/umtornado2hm.lua",
         "content/scripts/umcompatguard2hm.lua",
-        "content/scripts/umcompatprofiles2hm.lua"
+        "content/scripts/umcompatprofiles2hm.lua",
+        "content/common/um_compat_fixes.lua"
       ],
       "configKeys": [
         "um_patch",
         "um_weather_particles2hm"
       ],
-      "auditedVersion": "2.8.15.0.23"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "deeply-buried-compatibility",
@@ -4597,7 +4608,7 @@
         "content/scripts/prefabs/saddle_bramble2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "bearger-plush",
@@ -4685,10 +4696,11 @@
       "source": [
         "content/common/winged_backpack.lua",
         "content/scripts/prefabs/winged_backpack2hm.lua",
-        "content/init/hover.lua"
+        "content/init/hover.lua",
+        "content/scripts/bootlegnonslip2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.67"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "fried-yogurt",
@@ -4709,25 +4721,25 @@
     {
       "id": "frosttooth",
       "source": [
-        "content/common/omega_set.lua",
-        "content/scripts/omegaset2hm.lua",
+        "content/common/frostazure_set.lua",
+        "content/scripts/frostazureset2hm.lua",
         "content/scripts/prefabs/frosttooth2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.76"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "omega-set",
       "source": [
-        "content/common/omega_set.lua",
-        "content/scripts/omegaset2hm.lua",
-        "content/scripts/prefabs/omega_hat2hm.lua",
-        "content/scripts/prefabs/omega_armor2hm.lua",
+        "content/common/frostazure_set.lua",
+        "content/scripts/frostazureset2hm.lua",
+        "content/scripts/prefabs/frostazure_hat2hm.lua",
+        "content/scripts/prefabs/frostazure_armor2hm.lua",
         "content/scripts/bootlegnonslip2hm.lua",
         "content/epic/sharkboi.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "ancient-headdress",
@@ -4749,7 +4761,7 @@
         "content/monster/common.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.76"
+      "auditedVersion": "2.8.15.1.91"
     },
     {
       "id": "sweet-dream",
@@ -4833,7 +4845,76 @@
         "content/scripts/prefabs/eyeturret_safefire2hm.lua"
       ],
       "configKeys": [],
-      "auditedVersion": "2.8.15.1.81"
+      "auditedVersion": "2.8.15.1.91"
+    },
+    {
+      "id": "glass-series",
+      "source": [
+        "content/common/lunar_observatory.lua",
+        "content/scripts/lunarobservatory2hm.lua",
+        "content/scripts/prefabs/lunar_observatory2hm.lua",
+        "content/scripts/prefabs/lunar_infuser2hm.lua",
+        "content/scripts/prefabs/moondust2hm.lua",
+        "content/scripts/prefabs/glass_repair_fluid2hm.lua",
+        "content/scripts/prefabs/glass_whip2hm.lua",
+        "content/scripts/prefabs/glass_hammerpick2hm.lua",
+        "content/scripts/prefabs/rainbow_hammerpick2hm.lua",
+        "content/scripts/prefabs/glass_scythehoe2hm.lua",
+        "content/scripts/prefabs/rainbow_scythehoe2hm.lua",
+        "content/scripts/prefabs/rainbow_glasscutter2hm.lua",
+        "content/scripts/prefabs/rainbow_moonglassaxe2hm.lua"
+      ],
+      "configKeys": [],
+      "auditedVersion": "2.8.15.1.91"
+    },
+    {
+      "id": "update-2-8-15-1-91",
+      "source": [
+        "workshop/update-notes-2.8.15.1.91.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-90",
+      "source": [
+        "workshop/update-notes-2.8.15.1.90.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-89",
+      "source": [
+        "workshop/update-notes-2.8.15.1.89.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-88",
+      "source": [
+        "workshop/update-notes-2.8.15.1.88.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-87",
+      "source": [
+        "workshop/update-notes-2.8.15.1.87.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-86",
+      "source": [
+        "workshop/update-notes-2.8.15.1.86.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-1-85",
+      "source": [
+        "workshop/update-notes-2.8.15.1.85.txt"
+      ],
+      "configKeys": []
     },
     {
       "id": "update-2-8-15-1-84",
