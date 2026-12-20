@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.91",
-  "checkedAt": "2026-12-19",
+  "version": "2.8.15.1.92",
+  "checkedAt": "2026-12-20",
   "targetedRefresh": [
     "role-winona",
     "winona-toolbox",
@@ -4866,6 +4866,13 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.1.91"
+    },
+    {
+      "id": "update-2-8-15-1-92",
+      "source": [
+        "workshop/update-notes-2.8.15.1.92.txt"
+      ],
+      "configKeys": []
     },
     {
       "id": "update-2-8-15-1-91",

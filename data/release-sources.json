@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.1.91",
-  "checkedAt": "2026-12-19",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.91 source. Each article retains its own review version.",
+  "version": "2.8.15.1.92",
+  "checkedAt": "2026-12-20",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.1.92 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -2477,8 +2477,8 @@
       "bytes": 3955
     },
     "content/common/common.lua": {
-      "sha256": "55d274b71f72099ef16041d37eb162f37950d6f4850432699c095ffe3b7b6af6",
-      "bytes": 80763
+      "sha256": "118b4878cc1d15c6a65de106d3d2542b849c264f42953b430ef054dd458e2157",
+      "bytes": 81350
     },
     "content/common/crashlands_fish.lua": {
       "sha256": "3b6883308ff03c8acfe962be160966d631b96d67f79e4c46415688d0d4bd40eb",
@@ -2517,8 +2517,8 @@
       "bytes": 8481
     },
     "content/common/lunar_observatory.lua": {
-      "sha256": "2d639eef8f66fdc4171bdbdc0cc78ec076bbd9eda9defc78d384d52f04a28186",
-      "bytes": 19952
+      "sha256": "3ef3b45580c2e57bd30663b0e5ab19bf47bd2a04912f4d2dea61e2463d828e68",
+      "bytes": 20859
     },
     "content/common/monster_nightvision.lua": {
       "sha256": "df36aea9b4ca26b10708dcb1b0b3fd68d86f6772e66f9d1f8622b7e0d90ecba7",
@@ -2529,8 +2529,8 @@
       "bytes": 13824
     },
     "content/common/patch.lua": {
-      "sha256": "8dcf2755043486a1f4e27947f54c586c01d464d1531a2362703bcbeb90b96b9e",
-      "bytes": 64276
+      "sha256": "c5e3d1a253fbcb8069e9b4ac21c75cc62bfe260520769834b9de792ad86ac6eb",
+      "bytes": 85630
     },
     "content/common/plush_toys.lua": {
       "sha256": "38a9e5f2384a95bcb8b76c44966e119f95357c453dff0d4f6d09febfceff994a",
@@ -2557,8 +2557,8 @@
       "bytes": 19945
     },
     "content/common/um_compat_fixes.lua": {
-      "sha256": "ca2a59b8ae5939c5e2bc15c37bbc53d57788e868f493085b757db499b8aa78cc",
-      "bytes": 37706
+      "sha256": "399faf4e0efa48471bcc1319689e0ae14eee2724b39834b959cf1a8f797a1767",
+      "bytes": 43662
     },
     "content/common/walter_wixie_slingshot.lua": {
       "sha256": "36616b23448bc3661de3031d6283985a726f46857c4949bc88f9737bae2b672f",
@@ -2573,8 +2573,8 @@
       "bytes": 5946
     },
     "content/common/wx78_mode.lua": {
-      "sha256": "e98f1db8c0a1cc126fda0a05970df12cbe86a8fe9a1c6046ea086f0213a24a6f",
-      "bytes": 881
+      "sha256": "590b64d2673e74509ef27134acf21de95d2c0d036d326c7d0a04d967cd864c0e",
+      "bytes": 9306
     },
     "content/common/wx78_recovery.lua": {
       "sha256": "f9638e2a6f458d61c7b151750bbdb79d1dd9e3f300dfc4ca314d1acab247bcb2",
@@ -2745,8 +2745,8 @@
       "bytes": 21017
     },
     "content/easy_role/wx78_easy.lua": {
-      "sha256": "957f4db3b2a180aa4ac4083f6b7a58722f38f7f58ac4b19ad5d5ebb290ac0c2c",
-      "bytes": 17534
+      "sha256": "27919f745f8850e4b419fada324cdeaff35ad2e9b6e81dd6094ca835a304cb76",
+      "bytes": 14499
     },
     "content/epic/alterguardian.lua": {
       "sha256": "7c0ca112725c52acf2e8abfb950dcff4a53d8c20d7039182f3112e1467aca505",
@@ -2857,7 +2857,7 @@
       "bytes": 808
     },
     "content/modinfo.lua": {
-      "sha256": "20b24bb8589ebffafcb8378af16d510db3944bef36cfa98286c281d65e54a519",
+      "sha256": "484537e659ed92ff0a11522ad95158a69a2e9a77fcefd4ee2f195ce43fc6026b",
       "bytes": 178504
     },
     "content/modmain.lua": {
@@ -3001,8 +3001,8 @@
       "bytes": 22035
     },
     "content/role/wickerbottom.lua": {
-      "sha256": "f7993691b83da23e13306e400105a82eb2b7248829d0a91ec166c04624e519bc",
-      "bytes": 26797
+      "sha256": "46c2dd3c97ff72637000543b805d302ad921af056b4a254cbbe93d7140be0ff7",
+      "bytes": 27699
     },
     "content/role/wigfrid.lua": {
       "sha256": "2be95bcd56b881cf890f05a861d49d656cd03f00b0df754421c200002883720a",
@@ -3189,8 +3189,8 @@
       "bytes": 9663
     },
     "content/scripts/lunarobservatory2hm.lua": {
-      "sha256": "51711448f081bd774adc1cc66c9741d8ddd5b73f9112da8ee448efb1d77e06b7",
-      "bytes": 30682
+      "sha256": "830e9de3c70b032298d9d3bc23b09472c179e783bb8569412bddd71e68c0f42c",
+      "bytes": 31768
     },
     "content/scripts/mannequinfollowercompat2hm.lua": {
       "sha256": "d4c9a8bc1183bfae680a15d8f285ad24bb65c51dee04f88f2e21e800648e167f",
@@ -3337,12 +3337,12 @@
       "bytes": 5540
     },
     "content/scripts/prefabs/lunar_infuser2hm.lua": {
-      "sha256": "d06c8b0368b9f9b58774113b718315c1a94acd660380f2c8fa314f676cbf0204",
-      "bytes": 9660
+      "sha256": "54a0ff8d1f449dc8d06611e668d502012f6bbb0f289ef5ab632d81e6a932452b",
+      "bytes": 10123
     },
     "content/scripts/prefabs/lunar_observatory2hm.lua": {
-      "sha256": "a9a52ecc39f5581beab1ea3e6201e2737797cc0dda10900d693f9f616a43d5a6",
-      "bytes": 6084
+      "sha256": "7ba7016d7ed4731a90abc583ab677b445c2c09ca9141d8fecb02dd1c170e7fb1",
+      "bytes": 6239
     },
     "content/scripts/prefabs/magician_private_container2hm.lua": {
       "sha256": "17d79da29f43777de6ca63dec0615531a057cd3fa542e00eeeb459f348a627f2",
@@ -3573,8 +3573,8 @@
       "bytes": 34728
     },
     "content/scripts/wx78draftpower2hm.lua": {
-      "sha256": "665cd228e59a8663d7805c5660ce4c510ab6acc153f6db942188c83e0c674a96",
-      "bytes": 19427
+      "sha256": "7c183330af55d2cb0309dcb6404fee2d801e153de9aab0d25b191c9348df3cb3",
+      "bytes": 19481
     },
     "content/scripts/zenith_surface/ocean_wave_rules.lua": {
       "sha256": "090646c132cfd28fdb2eb0453779d191a2c48163ea7baae89e812e905bec6770",
@@ -3585,8 +3585,8 @@
       "bytes": 76070
     },
     "content/shadowworld.lua": {
-      "sha256": "a7295503e8d62cd6ee55109d1f92741408d2fdd338f90b0ac9304aa2b0882c21",
-      "bytes": 97363
+      "sha256": "ce8f2c60cec5ab6873a241fcfbca15af96a08c1b1bffde2de92547c8e5697092",
+      "bytes": 97401
     },
     "content/tech/ancient_altar.lua": {
       "sha256": "b5b603c5d82947ca1380ee329c8139c1fc71fb4fb7669e276c6b3c43d35832ae",

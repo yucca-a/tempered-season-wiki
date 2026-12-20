@@ -1,6 +1,6 @@
 {
-  "version": "2.8.15.1.91",
-  "sourceHash": "20b24bb8589ebffafcb8378af16d510db3944bef36cfa98286c281d65e54a519",
+  "version": "2.8.15.1.92",
+  "sourceHash": "484537e659ed92ff0a11522ad95158a69a2e9a77fcefd4ee2f195ce43fc6026b",
   "total": 466,
   "configs": [
     {
@@ -479,6 +479,10 @@
         {
           "file": "content/common/common.lua",
           "line": 16
+        },
+        {
+          "file": "content/common/wx78_mode.lua",
+          "line": 18
         },
         {
           "file": "content/init/assets.lua",
@@ -4156,6 +4160,10 @@
       "line": 710,
       "references": [
         {
+          "file": "content/common/wx78_mode.lua",
+          "line": 18
+        },
+        {
           "file": "content/easy_role/winona_electrical.lua",
           "line": 5
         },
@@ -4403,6 +4411,10 @@
       "roleParent": "wilson_easy",
       "line": 720,
       "references": [
+        {
+          "file": "content/common/wx78_mode.lua",
+          "line": 18
+        },
         {
           "file": "content/easy_role/skilltree_common.lua",
           "line": 203
@@ -5531,6 +5543,10 @@
       "roleParent": "WX-78 Easy",
       "line": 814,
       "references": [
+        {
+          "file": "content/common/wx78_mode.lua",
+          "line": 19
+        },
         {
           "file": "content/easy_role/wx78_easy.lua",
           "line": 239
@@ -11492,7 +11508,7 @@
         },
         {
           "file": "content/role/wickerbottom.lua",
-          "line": 371
+          "line": 415
         },
         {
           "file": "content/tech/prototyper.lua",
@@ -13576,7 +13592,7 @@
       "references": [
         {
           "file": "content/food/oceanfish.lua",
-          "line": 429
+          "line": 430
         },
         {
           "file": "content/modmain.lua",
@@ -13961,7 +13977,7 @@
         },
         {
           "file": "content/role/wickerbottom.lua",
-          "line": 375
+          "line": 419
         }
       ]
     },
@@ -14862,7 +14878,7 @@
         },
         {
           "file": "content/role/wickerbottom.lua",
-          "line": 372
+          "line": 416
         }
       ]
     },
