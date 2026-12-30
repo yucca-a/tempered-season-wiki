@@ -3,7 +3,7 @@ chcp 65001 >nul
 setlocal
 title Klei 饥荒双活动免油猴一键自动领皮肤工具 (by Yucca)
 set "YUCCA_SELF=%~f0"
-set "YUCCA_VER=3.0.0"
+set "YUCCA_VER=3.1.0"
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$app=Join-Path $env:LOCALAPPDATA 'yucca-klei-auto'; [void](New-Item -ItemType Directory -Force -Path $app); $raw=[IO.File]::ReadAllText($env:YUCCA_SELF,[Text.Encoding]::UTF8); $m1='::YUCCA_PS1_BEGIN::'; $m2='::YUCCA_JS_BEGIN::'; $i1=$raw.LastIndexOf($m1); $i2=$raw.LastIndexOf($m2); $ps1=$raw.Substring($i1+$m1.Length,$i2-$i1-$m1.Length).Trim(); $js=$raw.Substring($i2+$m2.Length).Trim(); [IO.File]::WriteAllText((Join-Path $app 'runner.ps1'),$ps1,(New-Object Text.UTF8Encoding($true))); $jsPath=Join-Path $app 'findersfeast-auto.user.js'; $w=$true; if(Test-Path $jsPath){$h=[IO.File]::ReadAllText($jsPath,[Text.Encoding]::UTF8); if($h.Substring(0,[Math]::Min(600,$h.Length)) -match '@version\s+([\d.]+)'){if([version]$Matches[1] -gt [version]$env:YUCCA_VER){$w=$false}}}; if($w){[IO.File]::WriteAllText($jsPath,$js,(New-Object Text.UTF8Encoding($false)))}"
 if errorlevel 1 (
   echo 释放脚本失败，请将本文件放到普通文件夹后再双击运行。
@@ -464,7 +464,7 @@ while ($true) {
   $v = Get-LocalVersion
   Write-Host ''
   Write-Host "当前脚本版本：v$v" -ForegroundColor Cyan
-  Write-Host "  [1] 圣诞寻宝盛宴 Finder's Feast (12/2 ~ 12/29 全自动，接口直连不受缩放影响)"
+  Write-Host "  [1] 圣诞寻宝盛宴 Finder's Feast (12/2 ~ 12/30 全自动，接口直连不受缩放影响)"
   Write-Host '  [2] 吾等静候 · 收音机解密 (44 阶段 · 5000 科雷点全自动)'
   Write-Host '  [3] 检查并拉取 GitHub 最新版脚本'
   Write-Host '  [0] 退出'
@@ -486,13 +486,13 @@ while ($true) {
 // ==UserScript==
 // @name         Klei Finder's Feast 自动解谜领皮肤
 // @namespace    https://findersfeast.klei.com/
-// @version      3.0.0
+// @version      3.1.0
 // @author       Yucca
 // @homepage     https://space.bilibili.com/5140315
 // @homepageURL  https://space.bilibili.com/5140315
 // @updateURL    https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js
 // @downloadURL  https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js
-// @description  科雷双活动自动解谜领皮肤/科雷点：1) 圣诞寻宝盛宴 Finder's Feast (12/2~12/29 全28天+隐藏印章册，直连服务端接口，彻底不受屏幕分辨率/缩放/遮挡影响)；2) 吾等静候收音机解密 (44阶段 5000科雷点，含可视化面板)
+// @description  科雷双活动自动解谜领皮肤/科雷点：1) 圣诞寻宝盛宴 Finder's Feast (12/2~12/30 全29天+隐藏印章册，直连服务端接口，彻底不受屏幕分辨率/缩放/遮挡影响)；2) 吾等静候收音机解密 (44阶段 5000科雷点，含可视化面板)
 // @match        https://findersfeast.klei.com/*
 // @match        https://exspectamus.dontstarvetogether.com/*
 // @grant        none
@@ -502,7 +502,7 @@ while ($true) {
 (function () {
   'use strict';
 
-  const SCRIPT_VERSION = '3.0.0';
+  const SCRIPT_VERSION = '3.1.0';
   const GITHUB_LATEST_API = 'https://api.github.com/repos/yucca-a/tempered-season-wiki/releases/latest';
   const GITHUB_LATEST_DOWNLOAD = 'https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js';
 
@@ -638,6 +638,8 @@ while ($true) {
       spiderQueen: '346367431114',
       spiderQueenDone: '368354195093',
       spiderFromDec8: '774587567',
+      woby: '376435684895',
+      monsterMeats: '4698723475 6723457454 3279346011 8743684573 4623745784 2436327632',
       hiddenBook: '3056278456965',
     };
 
@@ -670,6 +672,7 @@ while ($true) {
       wx: 25,
       wes: 26,
       webber: 27,
+      walter: 28,
     };
 
     const SPEEDS = { slow: ['慢速', 600], normal: ['标准', 220], fast: ['极速', 80] };
@@ -1354,6 +1357,33 @@ while ($true) {
           await clickId(ITEMS.spiderQueen);
         },
       },
+      {
+        id: 'dec30',
+        label: '12/30 沃比吃怪物肉 (6)',
+        giftId: '3163774381',
+        rawCount: () => splitIds(ITEMS.monsterMeats).filter(
+          (id) => hasMark(id, 'A9CE6348D241') || hasMark(id, 'AD04C3A68AD2'),
+        ).length,
+        run: async function () {
+          const isUneaten = (id) => hasMark(id, 'A9CE6348D241') || hasMark(id, 'AD04C3A68AD2');
+          const targets = splitIds(ITEMS.monsterMeats).filter(isUneaten);
+          if (!targets.length) return;
+          if (getEl(ITEMS.woby)) {
+            log('12/30 先点击小沃比...');
+            await clickId(ITEMS.woby);
+          }
+          for (let i = 0; i < targets.length; i++) {
+            const id = targets[i];
+            if (stopFlag || getEl(this.giftId)) return;
+            log(`12/30 喂第 ${i + 1}/${targets.length} 块怪物肉...`);
+            for (let attempt = 0; attempt < 2; attempt++) {
+              if (stopFlag || getEl(this.giftId) || !isUneaten(id)) break;
+              if (attempt > 0 && getEl(ITEMS.woby)) await clickId(ITEMS.woby);
+              await clickId(id);
+            }
+          }
+        },
+      },
     ];
 
     function isTaskDone(index) {
@@ -1478,7 +1508,7 @@ while ($true) {
         }
         if (stopFlag) log('已手动停止');
         else if (failed.length) log(`执行结束，以下任务未完成：${failed.join('、')}`);
-        else log('全部 12/2 ~ 12/29 任务已完成 ✔ 可在科雷交易记录核对奖励');
+        else log('全部 12/2 ~ 12/30 任务已完成 ✔ 可在科雷交易记录核对奖励');
         return { ok: !stopFlag && failed.length === 0, failed };
       } catch (err) {
         log(`出错：${err.message}`);
