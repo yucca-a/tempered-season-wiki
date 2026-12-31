@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         Klei Finder's Feast 自动解谜领皮肤
 // @namespace    https://findersfeast.klei.com/
-// @version      3.2.0
+// @version      3.3.0
 // @author       Yucca
 // @homepage     https://space.bilibili.com/5140315
 // @homepageURL  https://space.bilibili.com/5140315
 // @updateURL    https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js
 // @downloadURL  https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js
-// @description  科雷双活动自动解谜领皮肤/科雷点：1) 圣诞寻宝盛宴 Finder's Feast (12/2~12/31 全30天+隐藏印章册，直连服务端接口，彻底不受屏幕分辨率/缩放/遮挡影响)；2) 吾等静候收音机解密 (44阶段 5000科雷点，含可视化面板)
+// @description  科雷双活动自动解谜领皮肤/科雷点：1) 圣诞寻宝盛宴 Finder's Feast (12/2~1/1 全31天完结版+隐藏印章册，直连服务端接口，彻底不受屏幕分辨率/缩放/遮挡影响)；2) 吾等静候收音机解密 (44阶段 5000科雷点，含可视化面板)
 // @match        https://findersfeast.klei.com/*
 // @match        https://exspectamus.dontstarvetogether.com/*
 // @grant        none
@@ -17,7 +17,7 @@
 (function () {
   'use strict';
 
-  const SCRIPT_VERSION = '3.2.0';
+  const SCRIPT_VERSION = '3.3.0';
   const GITHUB_LATEST_API = 'https://api.github.com/repos/yucca-a/tempered-season-wiki/releases/latest';
   const GITHUB_LATEST_DOWNLOAD = 'https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js';
 
@@ -158,6 +158,18 @@
       watchTools: '287221105',
       watches: '6957606182 1649856703 1632879539 1762347842 6324567327',
       wandaDone: '964970221',
+      survivors: [
+        ['14623673', '温蒂'],
+        ['3734574681', '沃尔特'],
+        ['521763724', '沃尔夫冈'],
+        ['368354195093', '韦伯'],
+        ['34632574', 'WX-78'],
+        ['3747848', '伍迪'],
+        ['553723474', '韦斯'],
+        ['964970221', '旺达'],
+        ['2635261374325', '薇洛'],
+      ],
+      wilsonDone: '237478041101',
       hiddenBook: '3056278456965',
     };
 
@@ -192,6 +204,7 @@
       webber: 27,
       walter: 28,
       wanda: 29,
+      wilson: 30,
     };
 
     const SPEEDS = { slow: ['慢速', 600], normal: ['标准', 220], fast: ['极速', 80] };
@@ -926,6 +939,22 @@
           }
         },
       },
+      {
+        id: 'jan1',
+        label: '1/1 终章·拜访9位角色',
+        giftId: '63748522021',
+        rawCount: () => (getEl(ITEMS.wilsonDone) ? 0 : ITEMS.survivors.length),
+        run: async function () {
+          if (getEl(ITEMS.wilsonDone) || getEl(this.giftId)) return;
+          for (let i = 0; i < ITEMS.survivors.length; i++) {
+            const [id, name] = ITEMS.survivors[i];
+            if (stopFlag || getEl(this.giftId) || getEl(ITEMS.wilsonDone)) return;
+            if (!getEl(id)) continue;
+            log(`1/1 终章：拜访第 ${i + 1}/9 位角色（${name}）...`);
+            await clickId(id);
+          }
+        },
+      },
     ];
 
     function isTaskDone(index) {
@@ -1050,7 +1079,7 @@
         }
         if (stopFlag) log('已手动停止');
         else if (failed.length) log(`执行结束，以下任务未完成：${failed.join('、')}`);
-        else log('全部 12/2 ~ 12/31 任务已完成 ✔ 可在科雷交易记录核对奖励');
+        else log('全部 12/2 ~ 1/1 共 31 天任务已圆满通关 ✔ 可在科雷交易记录核对奖励');
         return { ok: !stopFlag && failed.length === 0, failed };
       } catch (err) {
         log(`出错：${err.message}`);
