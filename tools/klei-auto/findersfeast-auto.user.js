@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         Klei Finder's Feast 自动解谜领皮肤
 // @namespace    https://findersfeast.klei.com/
-// @version      3.1.0
+// @version      3.2.0
 // @author       Yucca
 // @homepage     https://space.bilibili.com/5140315
 // @homepageURL  https://space.bilibili.com/5140315
 // @updateURL    https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js
 // @downloadURL  https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js
-// @description  科雷双活动自动解谜领皮肤/科雷点：1) 圣诞寻宝盛宴 Finder's Feast (12/2~12/30 全29天+隐藏印章册，直连服务端接口，彻底不受屏幕分辨率/缩放/遮挡影响)；2) 吾等静候收音机解密 (44阶段 5000科雷点，含可视化面板)
+// @description  科雷双活动自动解谜领皮肤/科雷点：1) 圣诞寻宝盛宴 Finder's Feast (12/2~12/31 全30天+隐藏印章册，直连服务端接口，彻底不受屏幕分辨率/缩放/遮挡影响)；2) 吾等静候收音机解密 (44阶段 5000科雷点，含可视化面板)
 // @match        https://findersfeast.klei.com/*
 // @match        https://exspectamus.dontstarvetogether.com/*
 // @grant        none
@@ -17,7 +17,7 @@
 (function () {
   'use strict';
 
-  const SCRIPT_VERSION = '3.1.0';
+  const SCRIPT_VERSION = '3.2.0';
   const GITHUB_LATEST_API = 'https://api.github.com/repos/yucca-a/tempered-season-wiki/releases/latest';
   const GITHUB_LATEST_DOWNLOAD = 'https://github.com/yucca-a/tempered-season-wiki/releases/latest/download/findersfeast-auto.user.js';
 
@@ -155,6 +155,9 @@
       spiderFromDec8: '774587567',
       woby: '376435684895',
       monsterMeats: '4698723475 6723457454 3279346011 8743684573 4623745784 2436327632',
+      watchTools: '287221105',
+      watches: '6957606182 1649856703 1632879539 1762347842 6324567327',
+      wandaDone: '964970221',
       hiddenBook: '3056278456965',
     };
 
@@ -188,6 +191,7 @@
       wes: 26,
       webber: 27,
       walter: 28,
+      wanda: 29,
     };
 
     const SPEEDS = { slow: ['慢速', 600], normal: ['标准', 220], fast: ['极速', 80] };
@@ -899,6 +903,29 @@
           }
         },
       },
+      {
+        id: 'dec31',
+        label: '12/31 旺达修钟表 (5)',
+        giftId: '32764853410',
+        rawCount: () => {
+          if (getEl(ITEMS.wandaDone) || hasAnyHash('E6C912154ADB')) return 0;
+          return splitIds(ITEMS.watches).filter((id) => hasMark(id, 'EBA6F4CFBB44')).length;
+        },
+        run: async function () {
+          for (let round = 0; round < 8; round++) {
+            if (stopFlag || getEl(this.giftId) || getEl(ITEMS.wandaDone) || hasAnyHash('E6C912154ADB')) return;
+            const watch = splitIds(ITEMS.watches).find((id) => hasMark(id, 'EBA6F4CFBB44'));
+            if (!watch) return;
+            if (getEl(ITEMS.watchTools)) {
+              log(`12/31 拿取修表工具（第 ${round + 1} 轮）...`);
+              await clickId(ITEMS.watchTools);
+              if (stopFlag || getEl(this.giftId) || getEl(ITEMS.wandaDone)) return;
+            }
+            log(`12/31 修理旺达的钟表（剩 ${this.rawCount()} 块）...`);
+            await clickId(watch);
+          }
+        },
+      },
     ];
 
     function isTaskDone(index) {
@@ -1023,7 +1050,7 @@
         }
         if (stopFlag) log('已手动停止');
         else if (failed.length) log(`执行结束，以下任务未完成：${failed.join('、')}`);
-        else log('全部 12/2 ~ 12/30 任务已完成 ✔ 可在科雷交易记录核对奖励');
+        else log('全部 12/2 ~ 12/31 任务已完成 ✔ 可在科雷交易记录核对奖励');
         return { ok: !stopFlag && failed.length === 0, failed };
       } catch (err) {
         log(`出错：${err.message}`);
