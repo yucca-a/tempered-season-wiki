@@ -2047,9 +2047,37 @@
     "path": "assets/icons/sb_shark.png",
     "source": "DST images.zip/images/scrapbook_icons3.tex"
   },
+  "ancient_armorruins2hm": {
+    "path": "assets/icons/ancient_armorruins2hm.png",
+    "source": "content/images/inventoryimages/ancient_armorruins2hm.tex"
+  },
   "ancient_headdress2hm": {
     "path": "assets/icons/ancient_headdress2hm.png",
     "source": "content/images/inventoryimages/ancient_headdress2hm.tex"
+  },
+  "ancient_multitool2hm": {
+    "path": "assets/icons/ancient_multitool2hm.png",
+    "source": "content/images/inventoryimages/ancient_multitool2hm.tex"
+  },
+  "ancient_ruinshat2hm": {
+    "path": "assets/icons/ancient_ruinshat2hm.png",
+    "source": "content/images/inventoryimages/ancient_ruinshat2hm.tex"
+  },
+  "ancient_ruins_bat2hm": {
+    "path": "assets/icons/ancient_ruins_bat2hm.png",
+    "source": "content/images/inventoryimages/ancient_ruins_bat2hm.tex"
+  },
+  "ancient_yellowamulet2hm": {
+    "path": "assets/icons/ancient_yellowamulet2hm.png",
+    "source": "content/images/inventoryimages/ancient_yellowamulet2hm.tex"
+  },
+  "bamboo_lunchbox2hm": {
+    "path": "assets/icons/bamboo_lunchbox2hm.png",
+    "source": "content/images/inventoryimages/bamboo_lunchbox2hm.tex"
+  },
+  "bamboo_lunchbox2hm_open": {
+    "path": "assets/icons/bamboo_lunchbox2hm_open.png",
+    "source": "content/images/inventoryimages/bamboo_lunchbox2hm_open.tex"
   },
   "bearger_plush2hm": {
     "path": "assets/icons/bearger_plush2hm.png",
@@ -2106,6 +2134,14 @@
   "crabking_kit2hm": {
     "path": "assets/icons/crabking_kit2hm.png",
     "source": "content/images/inventoryimages/crabking_kit2hm.tex"
+  },
+  "deerclops_hide2hm": {
+    "path": "assets/icons/deerclops_hide2hm.png",
+    "source": "content/images/inventoryimages/deerclops_hide2hm.tex"
+  },
+  "deerclops_plush2hm": {
+    "path": "assets/icons/deerclops_plush2hm.png",
+    "source": "content/images/inventoryimages/deerclops_plush2hm.tex"
   },
   "devil_heart2hm": {
     "path": "assets/icons/devil_heart2hm.png",
@@ -2215,6 +2251,10 @@
     "path": "assets/icons/moondust2hm.png",
     "source": "content/images/inventoryimages/moondust2hm.tex"
   },
+  "moonshroomsoup2hm": {
+    "path": "assets/icons/moonshroomsoup2hm.png",
+    "source": "content/images/inventoryimages/moonshroomsoup2hm.tex"
+  },
   "moon_cap_dryplants2hm": {
     "path": "assets/icons/moon_cap_dryplants2hm.png",
     "source": "content/images/inventoryimages/moon_cap_dryplants2hm.tex"
@@ -2279,9 +2319,17 @@
     "path": "assets/icons/red_cap_dryplants2hm.png",
     "source": "content/images/inventoryimages/red_cap_dryplants2hm.tex"
   },
+  "rocky_hat2hm": {
+    "path": "assets/icons/rocky_hat2hm.png",
+    "source": "content/images/inventoryimages/rocky_hat2hm.tex"
+  },
   "saddle_bramble2hm": {
     "path": "assets/icons/saddle_bramble2hm.png",
     "source": "content/images/inventoryimages/saddle_bramble2hm.tex"
+  },
+  "scrap_gear_bat2hm": {
+    "path": "assets/icons/scrap_gear_bat2hm.png",
+    "source": "content/images/inventoryimages/scrap_gear_bat2hm.tex"
   },
   "smallcandy2hm": {
     "path": "assets/icons/smallcandy2hm.png",
@@ -2298,6 +2346,14 @@
   "smallplantmeat_dried2hm": {
     "path": "assets/icons/smallplantmeat_dried2hm.png",
     "source": "content/images/inventoryimages/smallplantmeat_dried2hm.tex"
+  },
+  "spice_sour2hm": {
+    "path": "assets/icons/spice_sour2hm.png",
+    "source": "content/images/inventoryimages/spice_sour2hm.tex"
+  },
+  "spice_sour2hm_over": {
+    "path": "assets/icons/spice_sour2hm_over.png",
+    "source": "content/images/inventoryimages/spice_sour2hm_over.tex"
   },
   "sweetdream2hm": {
     "path": "assets/icons/sweetdream2hm.png",
@@ -2334,6 +2390,30 @@
   "wobblygong": {
     "path": "assets/icons/wobblygong.png",
     "source": "content/images/inventoryimages/wobblygong.tex"
+  },
+  "zhendumpling2hm": {
+    "path": "assets/icons/zhendumpling2hm.png",
+    "source": "content/images/inventoryimages/zhendumpling2hm.tex"
+  },
+  "zhenmeatbun2hm": {
+    "path": "assets/icons/zhenmeatbun2hm.png",
+    "source": "content/images/inventoryimages/zhenmeatbun2hm.tex"
+  },
+  "zhennoodles2hm": {
+    "path": "assets/icons/zhennoodles2hm.png",
+    "source": "content/images/inventoryimages/zhennoodles2hm.tex"
+  },
+  "zhenshaobing2hm": {
+    "path": "assets/icons/zhenshaobing2hm.png",
+    "source": "content/images/inventoryimages/zhenshaobing2hm.tex"
+  },
+  "zhenshaomai2hm": {
+    "path": "assets/icons/zhenshaomai2hm.png",
+    "source": "content/images/inventoryimages/zhenshaomai2hm.tex"
+  },
+  "zhenwonton2hm": {
+    "path": "assets/icons/zhenwonton2hm.png",
+    "source": "content/images/inventoryimages/zhenwonton2hm.tex"
   },
   "frostshrine2hm": {
     "path": "assets/icons/frostshrine2hm.png",

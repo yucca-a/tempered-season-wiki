@@ -1,0 +1,14 @@
+2.8.15.1.94 更新日志：
+
+1. 敲石虾切手崩服修复（combat.lua:1185）：
+   - 为 `Combat:DoAttack` 统一增加非武器物品兜底校验，修复开采石虾途中切换为手杖等无 `weapon` 组件物品时触发空引用崩服的问题，同时保留投掷物与远程武器正常逻辑。
+
+2. 淬炼服务端 CPU 与定时任务优化：
+   - 优化 `tech/prototyperlevel.lua`：缓存科技键名、移除无条件 `GetPosition()` 分配、合并科技树遍历，并对 `Builder:OnUpdate` 中的周期评估增加 4 帧节流（手动调用与覆盖科技站保持即时刷新）。
+   - 优化 `playerprox2hm` 与 `shadowworld.lua`：同帧缓存玩家坐标与存活状态、错峰初始延迟、休眠/limbo 状态下不再挂起定时任务并随 `enterlimbo`/`exitlimbo` 动态停启；`hasshadow` 改为 O(1) 哈希集合并优先过滤组件；调整暗影分身与月台远距检测周期。
+   - 清理高频热分配与闲置定时任务：`Combat:GetAttacked_Internal` 仅在存在监听者时派发 `GetAttacked_Internal2hm`；修复 `removeleaveinventory2hm`、启迪之冠与暗影陷阱的定时任务生命周期。
+
+3. 永不妥协（UM Beta 6.1.0）服务端深度性能优化与泄漏修复：
+   - 缓存 `Map:GetClosestTileDist` 并随 `Map:SetTile` 精准失效；空闲时按需解包 `TheSim:FindEntities` 包装（仅在 `UMSimTempOverride.fn` 激活时挂回）。
+   - `locomotor` 烈焰荨麻与荆棘扫描按当前分片醒着植物数量 O(1) 跳过（洞穴/无植物区域零扫描）；`um_heatwaves` 非夏季停更；`umripples` 非积水静止实体跳过重复地皮查询；`temperature` 消除非椒龙帽实体每帧表分配并按地皮缓存熔岩热源。
+   - 优化 `boss_resistance`（非列表 Boss 与单人分片跳过范围搜索）、`boatphysics`（合并并加标签过滤 `FindEntities`）、`raindome`（无龙卷风时跳过地面物品扫描）、`terrorized`（数值未变不重复写网络变量），并修复 `um_shoveentity` 移除监听目标写错及 `UMShovePhysics` 强引用泄漏。

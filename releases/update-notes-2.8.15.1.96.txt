@@ -1,0 +1,8 @@
+2.8.15.1.96 更新日志：
+
+1. 沃托姆停跑崩服修复（`common/um_compat_fixes.lua`）：
+   - 修复 `AddSliderToCaneCheck` 通过 `debug.setupvalue` 替换 `run_wathom.onexit` 的 `HoldingCane` 闭包在特定兼容环境下上值置空导致的地面世界崩溃；对 `init/init_wathom.lua` 改为直接向 `caneprefabs` 表追加滑行手杖，对 `scripts/prefabs/wathom.lua` 增加防重复包装与安全回退校验。
+
+2. 玩家标签扩展热路径性能优化（`common/patch.lua`）：
+   - 服务端改用 O(1) 哈希索引（`proxy_tags`）维护副实体标签，消除每次 `player:HasTag` 的 `table.contains` 线性扫描、副实体遍历及重复 `net_entity:value()` C++ 桥接调用；客户端同步缓存已解析的副实体引用。
+   - `HasTags` / `HasAllTags` / `HasOneOfTags` / `HasAnyTag` 不定参调用改为 `select("#", ...)` 零表分配遍历，降低 GC 压力。

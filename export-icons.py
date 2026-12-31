@@ -332,6 +332,21 @@ labels.update({
     '涅槃龙鳞套装': 'nirvana_hat2hm',
     '暗影兽首': 'charles_shadowfang2hm',
     '浮木': 'driftwood_log',
+    '酸酸粉': 'spice_sour2hm',
+    '臻-水饺': 'zhendumpling2hm',
+    '臻-肉包': 'zhenmeatbun2hm',
+    '臻-烧卖': 'zhenshaomai2hm',
+    '臻-汤面': 'zhennoodles2hm',
+    '臻-馄饨': 'zhenwonton2hm',
+    '臻-烧饼': 'zhenshaobing2hm',
+    '月菇浓汤': 'moonshroomsoup2hm',
+    '竹编餐盒': 'bamboo_lunchbox2hm',
+    '独眼鹿玩偶': 'deerclops_plush2hm',
+    '鹿皮': 'deerclops_hide2hm',
+    '虾头': 'rocky_hat2hm',
+    '废料齿轮棒': 'scrap_gear_bat2hm',
+    '远古多用镐斧': 'ancient_multitool2hm',
+    '远古魔光护符': 'ancient_yellowamulet2hm',
 })
 labels.update(aliases)
 labels.update({'恐惧-警告表':'pocketwatch_weapon','织影夜莓':'devil_heart2hm','天体洋葱':'onion_celestial2hm','防滑·出逃腿靴':'bootleg_2hm','永恒·出逃腿靴':'bootleg2hm','薇诺娜的器械箱':'winona_toolbox2hm'})

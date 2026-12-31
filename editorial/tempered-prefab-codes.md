@@ -14,6 +14,7 @@
 | --- | --- |
 | antlion_sandfx2hm.lua | antlion_sandfx2hm |
 | backpackicon2hm.lua | backpackicon2hm |
+| bamboo_lunchbox2hm.lua | bamboo_lunchbox2hm |
 | battlesongbuffs.lua | buff_attackbuff、buff_kitespeed |
 | beargerrangeattackfx2hm.lua | beargerswipefx2hm、mutatedbeargerswipefx2hm |
 | blank2hm.lua | blank2hm |
@@ -28,7 +29,9 @@
 | crabking_feeze2hm.lua | crabking_feeze2hm、crabking_ring_fx2hm |
 | crabking_kit2hm.lua | crabking_kit2hm |
 | crashlands_fish2hm.lua | bonkagong、jackagong、wobblygong、megagong、megagong_lure、lanyugui_rod2hm |
+| cuisinebuffs2hm.lua | buff_sour2hm、buff_zhenwei2hm |
 | deer2hm.lua | deer_blue2hm、deer_red2hm |
+| deerclops_plush2hm.lua | deerclops_plush2hm、deerclops_hide2hm |
 | nightberry_fuelweaver2hm.lua | nightberry_fuelweaver2hm |
 | nirvana_armor2hm.lua | nirvana_armor2hm |
 | nirvana_hat2hm.lua | nirvana_hat2hm |
@@ -42,7 +45,7 @@
 | dynamicarmor_indicator2hm.lua | dynamicarmor_indicator2hm |
 | electrical_shock2hm.lua | shockstundebuff、shockstundebuffimmunity |
 | eyeturret_safefire2hm.lua | eyeturret_safefire2hm |
-| food2hm.lua | carrotcake2hm、carrotcake2hm_spice_chili、carrotcake2hm_spice_garlic、carrotcake2hm_spice_salt、carrotcake2hm_spice_sugar、smallcandy2hm、smallcandy2hm_spice_chili、smallcandy2hm_spice_garlic、smallcandy2hm_spice_salt、smallcandy2hm_spice_sugar、tropicalbouillabaisse2hm、tropicalbouillabaisse2hm_spice_chili、tropicalbouillabaisse2hm_spice_garlic、tropicalbouillabaisse2hm_spice_salt、tropicalbouillabaisse2hm_spice_sugar |
+| food2hm.lua | carrotcake2hm、smallcandy2hm、tropicalbouillabaisse2hm、driedveggieporridge2hm、honeyjerky2hm、driedveggiemeatpie2hm、friedyogurt2hm、fruitbowl2hm、sweetdream2hm、zhendumpling2hm、zhenmeatbun2hm、zhenshaomai2hm、zhennoodles2hm、zhenwonton2hm、zhenshaobing2hm、moonshroomsoup2hm（均支持酸酸粉等调味料） |
 | frostazure_armor2hm.lua | frostazure_armor2hm |
 | frostazure_hat2hm.lua | frostazure_hat2hm |
 | frostcore2hm.lua | frostcore2hm |
@@ -85,9 +88,11 @@
 | rainbow_hammerpick2hm.lua | rainbow_hammerpick2hm |
 | rainbow_moonglassaxe2hm.lua | rainbow_moonglassaxe2hm |
 | rainbow_scythehoe2hm.lua | rainbow_scythehoe2hm |
+| rocky_hat2hm.lua | rocky_hat2hm |
 | ruinsnightmare_horn_attack2hm.lua | ruinsnightmare_horn_attack2hm |
 | ruinsnightmare_horn_circular_attack_2hm.lua | ruinsnightmare_horn_circular_attack_2hm |
 | saddle_bramble2hm.lua | saddle_bramble2hm |
+| scrap_gear_bat2hm.lua | scrap_gear_bat2hm |
 | shadow_teleport2hm.lua | shadow_teleport_in2hm、shadow_teleport_out2hm |
 | shadowbank_container2hm.lua | shadowbank_container2hm |
 | shadowbank_remote2hm.lua | shadowbank_remote2hm |
@@ -102,6 +107,7 @@
 | sharkboi_icefx2hm.lua | sharkboi_icefx2hm |
 | slingshotammo_moonglass_walter2hm.lua | slingshotammo_moonglass_walter2hm、slingshotammo_moonglass_walter2hm_proj、slingshotammo_moonglass_walter2hm_proj_secondary |
 | spiderbag2hm.lua | spiderbag2hm |
+| spice_sour2hm.lua | spice_sour2hm |
 | stalker_shield2hm.lua | stalker_shield2hm、stalker_shield2hm1、stalker_shield2hm2、stalker_shield2hm3、stalker_shield2hm4 |
 | sword_vortex2hm.lua | sword_vortex2hm |
 | tempering_shrine2hm.lua | tempering_shrine2hm、tempering_shrine2hm_placer |

@@ -1,0 +1,6 @@
+2.8.15.2.3 更新日志：
+
+1. 适配永不妥协测试版（2026-12-27 更新）沃尔特与维希弹药体系改动，修复开服/进服崩溃：
+   - 兼容妥测新增的 `um_slingshotammo_*` 配方与抛射体命名，修复 `walter_easy.lua` 在模组加载阶段索引旧弹药配方导致单机一进就崩、专服无法启动的问题。
+   - 兼容妥测 `UMCommonFns.GetWixieSlingshotAmmo` 抛射体解析与正式版 `_secondary` 后缀，同时保留淬炼的沃尔特/维希机制与妥测新改动（含原版玻璃弹/蜂蜜弹与沃尔特新技能树）。
+   - 更新 `walter_wixie_slingshot.lua` 弹药隔离表、`slingshotammo_moonglass_walter2hm` 妥测抛射体变体、`role/walter.lua` 抛射体伤害匹配，以及妥测内置汉化的 `UM_SLINGSHOTAMMO_*` 弹药名称与配方描述。
