@@ -1,0 +1,266 @@
+{
+  "cover": {
+    "path": "assets/black-death/cover.png",
+    "width": 256,
+    "height": 235,
+    "source": "workshop/black_death_continued/preview.jpg"
+  },
+  "cover-icon": {
+    "path": "assets/black-death/cover-icon.png",
+    "width": 96,
+    "height": 96,
+    "source": "server_mods/black_death_continued/modicon.tex"
+  },
+  "tiddlewade": {
+    "path": "assets/black-death/tiddlewade.png",
+    "width": 64,
+    "height": 64,
+    "source": "server_mods/black_death_continued/images/avatars/avatar_tiddlewade.tex"
+  },
+  "tiddlevirus": {
+    "path": "assets/black-death/tiddlevirus.png",
+    "width": 64,
+    "height": 64,
+    "source": "server_mods/black_death_continued/images/crafting_menu_avatars/tiddlevirus.tex"
+  },
+  "tiddle_medicine": {
+    "path": "assets/black-death/tiddle_medicine.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "armor_tiddlesapron": {
+    "path": "assets/black-death/armor_tiddlesapron.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "chesspiece_tiddler": {
+    "path": "assets/black-death/chesspiece_tiddler.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "chesspiece_tiddler_moonglass": {
+    "path": "assets/black-death/chesspiece_tiddler_moonglass.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "chesspiece_tiddler_stone": {
+    "path": "assets/black-death/chesspiece_tiddler_stone.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "hat_tiddlevirus": {
+    "path": "assets/black-death/hat_tiddlevirus.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_medicine1": {
+    "path": "assets/black-death/tiddle_medicine1.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_medicine2": {
+    "path": "assets/black-death/tiddle_medicine2.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_medicine3": {
+    "path": "assets/black-death/tiddle_medicine3.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_medicine4": {
+    "path": "assets/black-death/tiddle_medicine4.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "ms_tiddle_broom_survivor": {
+    "path": "assets/black-death/ms_tiddle_broom_survivor.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "ms_tiddleward_doctor": {
+    "path": "assets/black-death/ms_tiddleward_doctor.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "swap_tiddleperfumer": {
+    "path": "assets/black-death/swap_tiddleperfumer.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "swap_tiddleperfumer_heal": {
+    "path": "assets/black-death/swap_tiddleperfumer_heal.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "swap_tiddleperfumer_med": {
+    "path": "assets/black-death/swap_tiddleperfumer_med.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "swap_tiddleperfumer_pot": {
+    "path": "assets/black-death/swap_tiddleperfumer_pot.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "swap_tiddleperfumer_tree": {
+    "path": "assets/black-death/swap_tiddleperfumer_tree.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_airfreshener": {
+    "path": "assets/black-death/tiddle_airfreshener.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_broom": {
+    "path": "assets/black-death/tiddle_broom.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_detector": {
+    "path": "assets/black-death/tiddle_detector.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_fakecure": {
+    "path": "assets/black-death/tiddle_fakecure.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_plaguerat": {
+    "path": "assets/black-death/tiddle_plaguerat.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_realcure": {
+    "path": "assets/black-death/tiddle_realcure.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_sponge": {
+    "path": "assets/black-death/tiddle_sponge.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddle_zombiebrain": {
+    "path": "assets/black-death/tiddle_zombiebrain.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlebungus_cap": {
+    "path": "assets/black-death/tiddlebungus_cap.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlebungus_cap_cooked": {
+    "path": "assets/black-death/tiddlebungus_cap_cooked.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlecannon": {
+    "path": "assets/black-death/tiddlecannon.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlecure": {
+    "path": "assets/black-death/tiddlecure.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlelog": {
+    "path": "assets/black-death/tiddlelog.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddleperfumer": {
+    "path": "assets/black-death/tiddleperfumer.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddleperfumer_heal": {
+    "path": "assets/black-death/tiddleperfumer_heal.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddleperfumer_med": {
+    "path": "assets/black-death/tiddleperfumer_med.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddleperfumer_pot": {
+    "path": "assets/black-death/tiddleperfumer_pot.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddleperfumer_tree": {
+    "path": "assets/black-death/tiddleperfumer_tree.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlesoap": {
+    "path": "assets/black-death/tiddlesoap.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlestick": {
+    "path": "assets/black-death/tiddlestick.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddleward": {
+    "path": "assets/black-death/tiddleward.png",
+    "width": 62,
+    "height": 62,
+    "source": "server_mods/black_death_continued/images/inventoryimages/tiddlevirus_inventoryimages.tex"
+  },
+  "tiddlepighouse": {
+    "path": "assets/black-death/tiddlepighouse.png",
+    "width": 64,
+    "height": 64,
+    "source": "server_mods/black_death_continued/images/map_icons/tiddlepighouse.tex"
+  },
+  "tiddletree": {
+    "path": "assets/black-death/tiddletree.png",
+    "width": 64,
+    "height": 64,
+    "source": "server_mods/black_death_continued/images/map_icons/tiddletree.tex"
+  }
+}

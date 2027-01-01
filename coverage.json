@@ -1,0 +1,380 @@
+{
+  "articles": 424,
+  "configs": 466,
+  "choices": 3414,
+  "targetedRefresh": {
+    "version": "2.8.15.2.5",
+    "articles": [
+      "role-winona",
+      "winona-toolbox",
+      "winona-electrical-upgrades",
+      "role-walter",
+      "walter",
+      "walter-moonglass-rounds",
+      "role-wendy",
+      "anti-slip-boots",
+      "eternal-boots",
+      "infused-lunar-sword",
+      "infused-nightsword",
+      "infused-glass-cutter",
+      "possessed-magician-hat",
+      "upgraded-beefalo-bell",
+      "shadow-beef-bell",
+      "creature-beefalo-bonding",
+      "equipment-slot-swapping",
+      "getting-started",
+      "configuration",
+      "faq",
+      "combat",
+      "armor",
+      "world-exchange",
+      "shadow-nexus",
+      "containers",
+      "fuel-cooking",
+      "food-values",
+      "dragonfly-furnace",
+      "survival-modes",
+      "difficulty-rating",
+      "clock-danger",
+      "upgraded-tents",
+      "world-shadow",
+      "world-ancient-statues",
+      "turf-raiser-helm",
+      "eyeturret",
+      "um-performance-compatibility",
+      "tackle-station",
+      "right-click-actions",
+      "role-wigfrid",
+      "world-random-size",
+      "trap",
+      "world-autumn",
+      "deeply-buried-compatibility",
+      "knobbly-tree",
+      "environment-temperature-sources",
+      "thermal-stone-wateringcan",
+      "cursed-item-retention",
+      "world-player-temperature",
+      "about",
+      "creature-walls",
+      "role-wonkey",
+      "revival-curse",
+      "world-ancient-altar",
+      "dread-alarming-clock",
+      "role-wanda",
+      "shadowweaver-nightberry",
+      "boss-fuelweaver",
+      "devil-fruit",
+      "boss-ancient-guardian",
+      "skill-keybindings",
+      "frost-shrine",
+      "celestial-onion",
+      "role-wx78",
+      "shadow-manipulator",
+      "role-wortox",
+      "role-webber",
+      "world-moon-island",
+      "new-hambat",
+      "eyebrella",
+      "world-shadow-companions",
+      "dried-berries",
+      "resource-regrowth",
+      "tempered-prefab-codes",
+      "mod-interface",
+      "mechanic-extra-stats",
+      "role-wurt",
+      "role-wes",
+      "role-willow",
+      "bearger-plush",
+      "freeze-dried-food",
+      "dried-veggie-porridge",
+      "role-wixie",
+      "enlightened-crown",
+      "dried-vegetables",
+      "role-wormwood",
+      "role-wickerbottom",
+      "boss-celestial-champion",
+      "world-seasons",
+      "leafy-meat-dried",
+      "honey-jerky",
+      "dried-veggie-meat-pie",
+      "vortex-sword",
+      "alchemy-engine",
+      "zenith-world",
+      "winged-backpack",
+      "fried-yogurt",
+      "fruit-bowl",
+      "night-vision",
+      "horn-enchant",
+      "frosttooth",
+      "omega-set",
+      "frost-core",
+      "boss-frostjaw-combat",
+      "boss-shadow-chess",
+      "ancient-headdress",
+      "doom-spear",
+      "sweet-dream",
+      "zenith-ancient-boat",
+      "creature-bees",
+      "creature-pigman",
+      "um-item-compatibility",
+      "boss-bearger",
+      "mannequin-followers",
+      "world-shadow-target",
+      "tempering-shrine",
+      "bramble-saddle",
+      "crashlands-fish",
+      "riding-danger",
+      "boss-antlion",
+      "mechanic-epic-ruin",
+      "creature-combat-calm",
+      "attack-interval",
+      "random-seeds",
+      "lanyugui-rod",
+      "nirvana-set",
+      "boss-dragonfly",
+      "multitool",
+      "cartography-desk",
+      "boss-lunar-possession",
+      "um-compat-equipment",
+      "frostjaw",
+      "glass-series",
+      "role-wilson",
+      "creature-elites",
+      "creature-terrorclaw",
+      "boss-deerclops",
+      "lunar-observatory",
+      "zhenwei-cuisine",
+      "bamboo-lunchbox",
+      "deerclops-plush",
+      "rocky-hat",
+      "scrap-gear-bat",
+      "thulecite-club",
+      "soul-bottle",
+      "cracked-ageless-watch"
+    ],
+    "count": 146
+  },
+  "sourceAuditVersions": {
+    "2.8.15.2.5": 27,
+    "2.8.15.0.23": 15,
+    "2.8.15.1.76": 11,
+    "2.8.15.0.25": 12,
+    "2.8.15.1.62": 4,
+    "2.8.14.97.4": 99,
+    "2.8.15.1.60": 6,
+    "2.8.15.1.67": 9,
+    "2.8.15.1.84": 4,
+    "2.8.15.0.34": 15,
+    "2.8.15.1.66": 5,
+    "2.8.15.1.81": 7,
+    "2.8.15.1.83": 2,
+    "2.8.15.1.45": 5,
+    "2.8.15.1.91": 13,
+    "2.8.15.1.19": 3,
+    "2.8.15.0.46": 3,
+    "2.8.15.1.82": 1,
+    "2.8.15.1.52": 4
+  },
+  "groups": 20,
+  "images": 612,
+  "itemAudit": {
+    "version": "2.8.15.2.5",
+    "articles": 80,
+    "items": 78,
+    "missing": []
+  },
+  "entityAudit": {
+    "version": "2.8.15.2.5",
+    "articles": 69,
+    "characters": 25,
+    "buildings": 24,
+    "bosses": 20,
+    "missing": []
+  },
+  "lifeAudit": {
+    "version": "2.8.15.2.5",
+    "articles": 60,
+    "food": 27,
+    "creatures": 33,
+    "missing": []
+  },
+  "notedSettings": 466,
+  "implementationDifferences": [
+    {
+      "key": "Portable Crock Pot Multi",
+      "label": "便携烹饪锅批量调味",
+      "status": "mismatch"
+    },
+    {
+      "key": "luck value",
+      "label": "幸运值机制改动",
+      "status": "mismatch"
+    },
+    {
+      "key": "Scalemail Parry Freezable",
+      "label": "鳞甲抵抗持续冰冻",
+      "status": "mismatch"
+    },
+    {
+      "key": "Minotaurhorn Enchant",
+      "label": "守卫者角附魔",
+      "status": "mismatch"
+    },
+    {
+      "key": "Boulderbough",
+      "label": "巨石枝削弱",
+      "status": "mismatch"
+    },
+    {
+      "key": "Wilson Tech Bonus",
+      "label": "威尔逊科技增强",
+      "status": "mismatch"
+    },
+    {
+      "key": "Equip Balloon Increase Speed",
+      "label": "气球装备增加移速和耐久",
+      "status": "mismatch"
+    },
+    {
+      "key": "Wigfrid Ride Right Dodge",
+      "label": "薇格弗德骑乘时右键冲刺",
+      "status": "mismatch"
+    },
+    {
+      "key": "Warly Eat Food Double Health Sanity",
+      "label": "沃利食物双倍生命理智",
+      "status": "mismatch"
+    },
+    {
+      "key": "Warly Right Self Horticulture Abridged",
+      "label": "沃利右键自身动作园艺学简编版CD",
+      "status": "mismatch"
+    },
+    {
+      "key": "Walter Right Dodge Longer",
+      "label": "沃尔特骑乘时连续右键冲刺",
+      "status": "mismatch"
+    },
+    {
+      "key": "Walter Ride Better",
+      "label": "骑乘沃比获得保护",
+      "status": "inactive"
+    },
+    {
+      "key": "Walter press Ctrl can't Dodge",
+      "label": "沃尔特按ctrl禁止滑铲",
+      "status": "inactive"
+    },
+    {
+      "key": "wurt_merm_stronger",
+      "label": "鱼人堡垒材料增加",
+      "status": "mismatch"
+    },
+    {
+      "key": "Wanda Dread Watch",
+      "label": "恐惧-警告表(暗影心房升级)",
+      "status": "mismatch"
+    },
+    {
+      "key": "Wonkey Run Wait Time",
+      "label": "芜猴助跑时间缩短",
+      "status": "mismatch"
+    },
+    {
+      "key": "enter gift 2",
+      "label": "新人礼物",
+      "status": "mismatch"
+    },
+    {
+      "key": "death_danger",
+      "label": "死亡险境",
+      "status": "mismatch"
+    },
+    {
+      "key": "Items collect danger",
+      "label": "快捷收集存放功能险境",
+      "status": "mismatch"
+    },
+    {
+      "key": "beefalo Dodge",
+      "label": "骑牛冲刺虚弱",
+      "status": "mismatch"
+    },
+    {
+      "key": "delay_leave",
+      "label": "延迟下线",
+      "status": "mismatch"
+    },
+    {
+      "key": "moonrockidol",
+      "label": "暗影之门",
+      "status": "mismatch"
+    },
+    {
+      "key": "birds_change",
+      "label": "鸟类改动",
+      "status": "mismatch"
+    },
+    {
+      "key": "oceanfish_change",
+      "label": "鱼类改动",
+      "status": "mismatch"
+    },
+    {
+      "key": "beefalo",
+      "label": "牦牛改动",
+      "status": "mismatch"
+    },
+    {
+      "key": "UM Widow",
+      "label": "寡妇加强",
+      "status": "mismatch"
+    },
+    {
+      "key": "oceanshadow",
+      "label": "恐怖利爪加强",
+      "status": "mismatch"
+    },
+    {
+      "key": "toadstool",
+      "label": "毒菌蟾蜍加强",
+      "status": "mismatch"
+    },
+    {
+      "key": "poor_armor",
+      "label": "劣质装甲",
+      "status": "mismatch"
+    },
+    {
+      "key": "pig_boss",
+      "label": "猪猪boss",
+      "status": "mismatch"
+    },
+    {
+      "key": "boss_damagetake",
+      "label": "BOSS受到伤害",
+      "status": "mismatch"
+    },
+    {
+      "key": "boss_damagetake2",
+      "label": "BOSS损失血量",
+      "status": "mismatch"
+    },
+    {
+      "key": "boss_notenemyregen",
+      "label": "BOSS攻击禁止敌疗",
+      "status": "mismatch"
+    },
+    {
+      "key": "notboss_damagetake",
+      "label": "非BOSS受到伤害",
+      "status": "mismatch"
+    },
+    {
+      "key": "notboss_damagetake2",
+      "label": "非BOSS损失血量",
+      "status": "mismatch"
+    }
+  ],
+  "unlinkedSettings": []
+}

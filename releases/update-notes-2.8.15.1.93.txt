@@ -1,0 +1,6 @@
+2.8.15.1.93 更新日志：
+
+1. 客户端准星崩溃修复（reticule.lua:176）：
+   - 在客户端为所有 `reticule` 组件统一补充相机监听去重与彻底清理，修复原版 `Reticule` 重复注册 `TheCamera` 监听、销毁后残留回调导致 `UpdatePosition` 空引用崩溃的问题，并补齐原版漏绑的 `OnRemoveEntity`。
+   - 修复虹能刀（`rainbow_glasscutter2hm`）在玩家死亡、变鬼魂或骑牛时未关闭跳劈与准星的问题，现会实时同步隐藏并支持复活/下牛后恢复。
+   - 修复虹能刀、玻璃刀、亮茄剑、末日长矛、女武神长矛在卸下/掉落时若 `IsHolding` 已为假，可能残留失效 `playercontroller.reticule` 引用的问题，并补齐目标计算中的玩家有效性校验。
