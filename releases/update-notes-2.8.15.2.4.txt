@@ -1,4 +1,0 @@
-2.8.15.2.4 更新日志：
-
-1. 修复荒野求生录「花粉症」在蜂王死亡或蜂王巢再生时崩服的问题：
-   - `wildernesshayfever2hm` 监听世界事件 `wildernesshayfeverqueen2hm` 时，回调首参为事件源 `TheWorld` 而非玩家实体，直接访问 `inst.components.wildernesshayfever2hm` 导致 `attempt to index field 'wildernesshayfever2hm' (a nil value)` 崩溃。现改为绑定组件自身并补充 `OnRemoveFromEntity` 清理。

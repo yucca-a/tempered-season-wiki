@@ -1,4 +1,0 @@
-2.8.15.1.97 更新日志：
-
-1. 冰魄霜牙 / 涅槃龙鳞堆叠模组兼容崩服修复（`stackable_replica.lua:99`）：
-   - 修复 `frosttooth2hm` 与 `nirvana_scale2hm` 将 `stackable.maxsize` 硬编码为字面量 `20` 的问题，改为读取 `TUNING.STACK_SIZE_MEDITEM`，避免与修改堆叠上限的模组（如「防卡好多招」等）联用时因 `STACK_SIZE_CODES[20]` 为空触发算术崩服。
