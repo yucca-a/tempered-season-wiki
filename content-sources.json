@@ -1,5 +1,5 @@
 {
-  "version": "2.8.15.2.5",
+  "version": "2.8.15.2.7",
   "checkedAt": "2027-01-01",
   "targetedRefresh": [
     "role-winona",
@@ -4941,6 +4941,20 @@
       ],
       "configKeys": [],
       "auditedVersion": "2.8.15.2.5"
+    },
+    {
+      "id": "update-2-8-15-2-7",
+      "source": [
+        "workshop/update-notes-2.8.15.2.7.txt"
+      ],
+      "configKeys": []
+    },
+    {
+      "id": "update-2-8-15-2-6",
+      "source": [
+        "workshop/update-notes-2.8.15.2.6.txt"
+      ],
+      "configKeys": []
     },
     {
       "id": "update-2-8-15-2-5",

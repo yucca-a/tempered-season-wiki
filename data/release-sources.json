@@ -1,7 +1,7 @@
 {
-  "version": "2.8.15.2.5",
+  "version": "2.8.15.2.7",
   "checkedAt": "2027-01-01",
-  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.2.5 source. Each article retains its own review version.",
+  "method": "Cumulative targeted articles and their source fingerprints in the 2.8.15.2.7 source. Each article retains its own review version.",
   "articles": [
     {
       "id": "getting-started",
@@ -2624,8 +2624,8 @@
       "bytes": 3679
     },
     "content/common/food_util.lua": {
-      "sha256": "65e97100b340cf846f05a5fafa07dc3fd6c16b35d4f81924308f9bf1b1eae098",
-      "bytes": 24484
+      "sha256": "2318b63bc06dd60f44f665e4676aebca231983df610b74bc1b27fbad697b3a1f",
+      "bytes": 34085
     },
     "content/common/frostazure_set.lua": {
       "sha256": "1990bd3d9f81cac42d957d1f276361fac11c84b590a9965fa5d7575a4c58142c",
@@ -2868,8 +2868,8 @@
       "bytes": 79420
     },
     "content/easy_role/wortox_easy.lua": {
-      "sha256": "2008c67b4266139a0627ddb2e02182c624fa535ff606e264c60b029a3a41a87e",
-      "bytes": 18360
+      "sha256": "b914403318c0bfed39f943b480f7eb524aa29859fc12b7d712debf44581c955a",
+      "bytes": 18377
     },
     "content/easy_role/wurt_easy.lua": {
       "sha256": "738eeb8c6dee92762d749a8acaee9a73cc46f725af1ab79820b38956bfd55573",
@@ -2988,7 +2988,7 @@
       "bytes": 808
     },
     "content/modinfo.lua": {
-      "sha256": "c05dccc4992efd0d6287fa41d57980bffe46706952620a7208e969b1d1d822e6",
+      "sha256": "bf0c89645eb2d67be00a187804af4b9ae7a8436cbee533106beb3033d34203f7",
       "bytes": 178923
     },
     "content/modmain.lua": {
@@ -3284,8 +3284,8 @@
       "bytes": 19126
     },
     "content/scripts/foodsdata2hm.lua": {
-      "sha256": "6b2a3a77b1e44933e2c6d42020f8ccdd82b64808cbd530b736630bf7467abbef",
-      "bytes": 30882
+      "sha256": "f98bc0448681531d763c891765e1879611a0ed3ecd9b1344d741b048c64a48f9",
+      "bytes": 30736
     },
     "content/scripts/frostazureset2hm.lua": {
       "sha256": "0386be4775b36a8bfdefbbaf9d316073603fad528ddb265a1840bae3a1db5103",
@@ -3320,8 +3320,8 @@
       "bytes": 9663
     },
     "content/scripts/lunarobservatory2hm.lua": {
-      "sha256": "4257a1341160bdc25fcc2f4e0c1c3fe6128897c78a539834351f4b67d5acf7d8",
-      "bytes": 34042
+      "sha256": "3cc0c348add508388a18c88b137e4fbdcb0607de8cb8e0d917c6d5a6abfec2ca",
+      "bytes": 34060
     },
     "content/scripts/mannequinfollowercompat2hm.lua": {
       "sha256": "d4c9a8bc1183bfae680a15d8f285ad24bb65c51dee04f88f2e21e800648e167f",
@@ -3356,8 +3356,8 @@
       "bytes": 817
     },
     "content/scripts/prefabs/bamboo_lunchbox2hm.lua": {
-      "sha256": "fc07ddc49f02f371b39d234b517941e0db478dc69723b1cf602244ee4f4c0fce",
-      "bytes": 3401
+      "sha256": "cfc918c671df8f39e4eb5cd3eb81daab17c5950e552cddc3e3e2a4f38b84c907",
+      "bytes": 3409
     },
     "content/scripts/prefabs/battlesongbuffs.lua": {
       "sha256": "512fc77e4af9eef466b019ea882c8ed6b7589e94fdc75dca8b7ee9f7b36ea645",
